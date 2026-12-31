@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "把浏览器中的下载交给 Aditech Download"
+ },
+ "link": {
+  "message": "用 Aditech 下载"
+ },
+ "on": {
+  "message": "把下载发送到 Aditech"
+ },
+ "open": {
+  "message": "程序已打开，随时可用"
+ },
+ "closed": {
+  "message": "程序未打开，暂时由浏览器自行下载"
+ },
+ "small": {
+  "message": "小于 1 MB 的文件由浏览器下载"
+ }
+}

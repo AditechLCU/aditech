@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "ブラウザーのダウンロードを Aditech Download に渡します"
+ },
+ "link": {
+  "message": "Aditech でダウンロード"
+ },
+ "on": {
+  "message": "ダウンロードを Aditech に送る"
+ },
+ "open": {
+  "message": "ソフトは起動中です"
+ },
+ "closed": {
+  "message": "ソフトが起動していないため、ブラウザーがダウンロードします"
+ },
+ "small": {
+  "message": "1 MB 未満はブラウザーに任せる"
+ }
+}

@@ -1,0 +1,4 @@
+TH SarabunPSK | Regular | fonts/th-sarabun-psk/THSarabunPSK-Regular.ttf | Thai,Latn | OFL-1.1 | fonts/th-sarabun-psk/OFL.txt | 6d90ebc8a0dfa0026bc16549b5416152ca0d0329b442132250033ef2ea5a341a | DIP and SIPA, Thailand, version 2.0 (2016)
+TH SarabunPSK | Bold | fonts/th-sarabun-psk/THSarabunPSK-Bold.ttf | Thai,Latn | OFL-1.1 | fonts/th-sarabun-psk/OFL.txt | 6bba5b84910bc6b541a30eda4a828414a8c017941a223a4348216a7a33f9fb56 | DIP and SIPA, Thailand, version 2.0 (2016)
+TH SarabunPSK | Italic | fonts/th-sarabun-psk/THSarabunPSK-Italic.ttf | Thai,Latn | OFL-1.1 | fonts/th-sarabun-psk/OFL.txt | 3efa545e1bcc5839ae56da4c8b7b3ce559757258e75a2fb4bd53bcb28a141b1b | DIP and SIPA, Thailand, version 2.0 (2016)
+TH SarabunPSK | Bold Italic | fonts/th-sarabun-psk/THSarabunPSK-BoldItalic.ttf | Thai,Latn | OFL-1.1 | fonts/th-sarabun-psk/OFL.txt | f218ba5cb2f32364b69fc87f8e2608f6232841303b52ea0f4dc81e78f6f11bd5 | DIP and SIPA, Thailand, version 2.0 (2016)

@@ -1,0 +1,9 @@
+[package]
+name = "ecu-kwp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-transport = { path = "../ecu-transport" }
+thiserror = { workspace = true }

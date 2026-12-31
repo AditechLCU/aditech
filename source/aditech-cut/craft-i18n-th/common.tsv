@@ -1,0 +1,3289 @@
+# Thai catalog by Aditech.
+@id	language.name	ไทย
+	Shapes	รูปร่าง
+	Rectangle	สี่เหลี่ยม
+	Rounded Rectangle	สี่เหลี่ยมมุมมน
+	Oval	วงรี
+	Triangle	สามเหลี่ยม
+	Diamond	เพชร
+	Line	เส้น
+	Arrow	ลูกศร
+	Star	ดาว
+	Heart	หัวใจ
+	Text Box	กล่องข้อความ
+	Stroke Options	ตัวเลือกจังหวะ
+	Solid	เส้นทึบ
+	Dashed	เส้นประ
+	Dotted	เส้นจุด
+	Custom	กำหนดเอง
+	No Color	ไม่มีสี
+	Alignment	การจัดตำแหน่ง
+	Inside	ด้านใน
+	Center	กึ่งกลาง
+	Outside	ด้านนอก
+	Caps	หมวก
+	Butt / Flat	ก้น/แบน
+	Round	มน
+	Round Cap	ปลายมน
+	Square	จัตุรัส
+	Corners	มุม
+	Miter	มุมแหลม
+	Round Join	รอยต่อมน
+	Bevel	ขอบลาด
+	Miter limit	ขีด จำกัด ตุ้มปี่
+	Opacity	ความทึบ
+	Open paths use centered strokes	เส้นทางที่เปิดใช้จังหวะที่กึ่งกลาง
+	Dashed line	เส้นประ
+	Dash / gap lengths × stroke width	เส้นประ / ความยาวช่องว่าง × ความกว้างเส้นขีด
+	Dash / gap lengths in document units	ความยาวขีดและช่องว่างในหน่วยของเอกสาร
+	Dash	แดช
+	Gap	ช่องว่าง
+	Dash {n}	ขีด {n}
+	Gap {n}	ช่อง {n}
+	Dash offset	แดชออฟเซ็ต
+	Align dashes	จัดขีดให้ลงตัว
+	Exact dash and gap lengths	ความยาวขีดและช่องว่างตามจริง
+	Align dashes to corners and path ends	จัดขีดให้ลงตัวกับมุมและปลายเส้น
+	Use finite lengths and a positive pattern total	ใช้ความยาวจำกัดและรูปแบบผลรวมที่เป็นบวก
+	Shape properties	คุณสมบัติรูปร่าง
+	Appearance	ลักษณะ
+	Shape	รูปทรง
+	Fill	เติม
+	Stroke	เส้นขอบ
+	Fill color	เติมสี
+	Stroke color	สีเส้นขีด
+	Stroke width	ความหนาเส้นขอบ
+	Stroke style	สไตล์เส้นขอบ
+	Set shape fill type	กำหนดประเภทการเติมรูปร่าง
+	Set shape stroke type	กำหนดประเภทเส้นโครงร่าง
+	W	ว
+	Width	ความกว้าง
+	H	สูง
+	Height	ความสูง
+	Corner radius	รัศมีมุม
+	Top Left	ซ้ายบน
+	Top Right	ขวาบน
+	Bottom Right	ล่างขวา
+	Bottom Left	ล่างซ้าย
+	Sides	ด้านข้าง
+	Star ratio	อัตราส่วนดาว
+	Weight	ความหนา
+	Radius	รัศมี
+	Mode	โหมด
+	Path	พาธ
+	Pixels	พิกเซล
+	Arrowheads	หัวลูกศร
+	Start	เริ่ม
+	End	ปลาย
+	Length	ความยาว
+	Concavity	ความเว้า
+	Set as default	ตั้งเป็นค่าเริ่มต้น
+	Use these settings for new arrows	ใช้การตั้งค่านี้กับลูกศรใหม่
+	Unconstrained	ไม่จำกัด
+	Fixed Size	ขนาดคงที่
+	Outer Radius	รัศมีนอก
+	Inner Radius	รัศมีใน
+	Proportional	ตามสัดส่วน
+	From Center	จากศูนย์
+	Fixed Size W	ความกว้างคงที่
+	Fixed Size H	ความสูงคงที่
+	Proportional W	สัดส่วนกว้าง
+	Proportional H	สัดส่วนสูง
+	Add beside	เพิ่มข้าง ๆ
+	Add above	เพิ่มด้านบน
+	Add right	เพิ่มด้านขวา
+	Add below	เพิ่มด้านล่าง
+	Add left	เพิ่มด้านซ้าย
+	Brush Preset picker	เครื่องมือเลือกแปรงที่ตั้งไว้ล่วงหน้า
+	Size	ขนาด
+	Restore to original size	คืนขนาดเดิม
+	Hardness	ความแข็ง
+	Brush Settings…	การตั้งค่าแปรง…
+	New Brush Preset	พรีเซ็ตแปรงใหม่
+	Brush Preset Options	ตัวเลือกพรีเซ็ตแปรง
+	New Brush Preset…	พรีเซ็ตแปรงใหม่…
+	Rename Brush…	เปลี่ยนชื่อแปรง…
+	Delete Brush…	ลบแปรง…
+	Brush Name	ชื่อแปรง
+	Brush Stroke	รอยแปรง
+	Brush Tip	ปลายแปรง
+	Show Search Bar	แสดงช่องค้นหา
+	Show Recent Brushes	แสดงแปรงล่าสุด
+	Recent brushes	แปรงล่าสุด
+	Import Brushes…	นำเข้าแปรง…
+	Pattern Fill	เติมลวดลาย
+	Pattern	ลวดลาย
+	No patterns	ไม่มีลวดลาย
+	Snap to Origin	สแน็ปไปที่จุดเริ่มต้น
+	Angle	มุม
+	Scale	ปรับขนาด
+	Link with Layer	เชื่อมโยงกับเลเยอร์
+	Foreground	เบื้องหน้า
+	Background	พื้นหลัง
+	Corner {i} of {n}	มุม {i} จาก {n}
+	radius {radius}	รัศมี {radius}
+	Straight	ตรง
+	Curved	โค้ง
+	Linear	เชิงเส้น
+	Radial	แนวรัศมี
+	Reflected	สะท้อนออกมา
+	Gradient Fill	สีพื้นแบบไล่สี
+	Style	สไตล์
+	Reverse	กลับทิศ
+	Dither	ดิเธอร์
+	Align with layer	จัดแนวกับเลเยอร์
+	Reset Alignment	รีเซ็ตการจัดตำแหน่ง
+	Gradient Options	ตัวเลือกการไล่ระดับสี
+	Gradient Map	แผนที่ไล่ระดับสี
+	Gradient stops	การไล่ระดับสีหยุด
+	Preset	พรีเซ็ต
+	Click below the ramp to add a stop.	คลิกใต้แถบเพื่อเพิ่มจุดสี
+	Import .GRD	นำเข้า .GRD
+	Gradient	ไล่สี
+	Gradient line	เส้นการไล่สี
+	Elliptical ratio	อัตราส่วนวงรี
+	Paths	พาธ
+	Path list	รายการเส้น
+	Draw with the Pen tool (P) or make a work path from a selection.	วาดด้วยเครื่องมือปากกา (P) หรือสร้างเส้นทางการทำงานจากส่วนที่เลือก
+	Work Path	เส้นทางการทำงาน
+	Fill path with foreground color	เติมเส้นทางด้วยสีพื้นหน้า
+	Stroke path with brush	เส้นทางสโตรกด้วยแปรง
+	Load path as a selection	โหลดเส้นทางเป็นตัวเลือก
+	Make work path from selection	สร้างเส้นทางการทำงานจากการคัดเลือก
+	Add vector mask	เพิ่มมาสก์เวกเตอร์
+	Create new path	สร้างเส้นทางใหม่
+	Delete current path	ลบเส้นปัจจุบัน
+	Delete Vector Mask	ลบเวกเตอร์มาสก์
+	Make Selection…	ทำการเลือก…
+	Fill Path…	เติมเส้นทาง…
+	Stroke Path…	เส้นทางโรคหลอดเลือดสมอง…
+	Save Path…	บันทึกเส้น…
+	Duplicate Path…	ทำสำเนาเส้น…
+	Rename Path…	เปลี่ยนชื่อเส้นทาง…
+	Delete Path	ลบเส้นทาง
+	Picture source	แหล่งรูปภาพ
+	None	ไม่มี
+	Insert…	แทรก…
+	Tile picture as texture	ปูรูปซ้ำเป็นพื้นผิว
+	Offset X	เลื่อน X
+	Offset Y	เลื่อน Y
+	Scale X	สเกล X
+	Scale Y	สเกล Y
+	Top left	บนซ้าย
+	Top	บน
+	Top right	บนขวา
+	Left	ซ้าย
+	Right	ขวา
+	Bottom left	ล่างซ้าย
+	Bottom	ล่าง
+	Bottom right	ล่างขวา
+	Mirror type	แบบสะท้อน
+	Horizontal	แนวนอน
+	Vertical	แนวตั้ง
+	Both	ทั้งสองอย่าง
+	Offset left	เลื่อนซ้าย
+	Offset right	เลื่อนขวา
+	Offset top	เลื่อนบน
+	Offset bottom	เลื่อนล่าง
+	Rotate with shape	หมุนไปกับรูปร่าง
+	Transparency	ความโปร่งใส
+	X	เอ็กซ์
+	X position	ตำแหน่ง X
+	Use relative positioning for reference point	ใช้ตำแหน่งสัมพัทธ์กับจุดอ้างอิง
+	Y	ย
+	Y position	ตำแหน่ง Y
+	Maintain aspect ratio	รักษาอัตราส่วนภาพ
+	Horizontal skew	เอียงแนวนอน
+	Vertical skew	เอียงแนวตั้ง
+	Reference point	จุดอ้างอิง
+	Interpolation	การแก้ไข
+	Bicubic	ไบคิวบิค
+	Bilinear	ไบลิเนียร์
+	Nearest Neighbor	เพื่อนบ้านที่ใกล้ที่สุด
+	Show Reference Point	แสดงจุดอ้างอิง
+	Commit transform	ยอมรับการเปลี่ยนแปลง
+	Cancel transform	ยกเลิกการแปลง
+	Commit warp	ใช้การบิดรูป
+	Cancel warp	ยกเลิกการบิดรูป
+	Reset warp	คืนค่าการบิดรูป
+	Switch between free transform and warp modes	สลับระหว่างโหมดการแปลงอิสระและโหมดวาร์ป
+	Free Transform	แปลงอิสระ
+	Whole box	ทั้งกล่อง
+	Top left corner	มุมซ้ายบน
+	Top right corner	มุมขวาบน
+	Bottom right corner	มุมขวาล่าง
+	Bottom left corner	มุมซ้ายล่าง
+	Top edge	ขอบบน
+	Right edge	ขอบขวา
+	Bottom edge	ขอบล่าง
+	Left edge	ขอบซ้าย
+	Rotate	หมุน
+	Angle:	มุม:
+	W:	กว้าง:
+	H:	สูง:
+	Skew	เอียง
+	Distort	บิดเบี้ยว
+	Perspective	เปอร์สเปกทีฟ
+	Warp	บิด
+	Rotate 180°	หมุน 180°
+	Rotate 90° Clockwise	หมุน 90° ตามเข็มนาฬิกา
+	Rotate 90° Counter Clockwise	หมุน 90° ทวนเข็มนาฬิกา
+	Flip Horizontal	พลิกแนวนอน
+	Flip Vertical	พลิกแนวตั้ง
+	Place	วาง
+	Cancel	ยกเลิก
+	Rotate Object	หมุนวัตถุ
+	Split Warp Horizontally	แยก Warp ในแนวนอน
+	Split Warp Vertically	แยก Warp ในแนวตั้ง
+	Split Warp Crosswise	แยก Warp ตามขวาง
+	Remove Warp Split	ลบ Warp Split
+	Toggle Guides	เปิดปิดเส้นไกด์
+	Crop	ครอป
+	Crop To…	ครอปเป็น…
+	Crop ratio	สัดส่วนครอป
+	Ratio	อัตราส่วน
+	W x H x Resolution	กว้าง x สูง x ความละเอียด
+	Original Ratio	อัตราส่วนเดิม
+	1 : 1 (Square)	1 : 1 (จัตุรัส)
+	Front Image	ภาพด้านหน้า
+	New Crop Preset…	ใหม่ Crop Preset…
+	Delete Crop Preset…	ลบค่าที่ตั้งไว้ครอบตัด…
+	Resolution	ความละเอียด
+	Resolution unit	หน่วยความละเอียด
+	Swaps height and width	สลับความสูงและความกว้าง
+	Clear	ล้าง
+	Straighten	ปรับเอียง
+	Straighten the image by drawing a line on it	ปรับภาพให้ตรงโดยลากเส้นลงไป
+	Set the overlay options for the Crop tool	ตั้งค่าตัวเลือกการซ้อนทับสำหรับเครื่องมือครอบตัด
+	Rule of Thirds	กฎข้อที่สาม
+	Grid	ตาราง
+	Diagonal	เส้นทแยงมุม
+	Golden Ratio	อัตราส่วนทองคำ
+	Golden Spiral	เกลียวทอง
+	Auto Show Overlay	การแสดงภาพซ้อนทับอัตโนมัติ
+	Always Show Overlay	แสดงภาพซ้อนทับเสมอ
+	Never Show Overlay	ไม่ต้องแสดงภาพซ้อนทับ
+	Cycle Overlay	การซ้อนทับวงจร
+	Cycle Orientation	การวางแนววงจร
+	Set additional Crop options	ตั้งค่าตัวเลือกการครอบตัดเพิ่มเติม
+	Use Classic Mode	ใช้โหมดคลาสสิก
+	Show Cropped Area	แสดงพื้นที่ครอบตัด
+	Auto Center Preview	ดูตัวอย่างศูนย์อัตโนมัติ
+	Enable Crop Shield	เปิดใช้งานครอบตัดโล่
+	Color	สี
+	Match Canvas	จับคู่ผ้าใบ
+	Custom…	กำหนดเอง…
+	Crop Shield color	สีของครอบตัดโล่
+	Auto Adjust Opacity	ปรับความทึบอัตโนมัติ
+	Delete Cropped Pixels	ลบพิกเซลที่ครอบตัด
+	Background (default)	พื้นหลัง (ค่าเริ่มต้น)
+	Content-Aware Fill	การเติมการรับรู้เนื้อหา
+	Selection	ส่วนที่เลือก
+	Transparent (default)	โปร่งใส (ค่าเริ่มต้น)
+	Reset the crop box, image rotation, and aspect ratio settings	รีเซ็ตกรอบครอป การหมุนภาพ และอัตราส่วน
+	Displays pop-up help for the fill methods	แสดงความช่วยเหลือแบบป๊อปอัปสำหรับวิธีการเติม
+	Fill options	ตัวเลือกการเติม
+	Background (default):	พื้นหลัง (ค่าเริ่มต้น):
+	Fill the expanded area with your background color or transparent pixels	เติมพื้นที่ที่ขยายด้วยสีพื้นหลังหรือพิกเซลโปร่งใส
+	Content-aware fill	เติมตามเนื้อหา
+	Sample content from part of the image and use it to fill a small area	สุ่มเนื้อหาจากส่วนหนึ่งของภาพเพื่อเติมพื้นที่เล็ก ๆ
+	Show Grid	แสดงกริด
+	Show a grid over the crop area	แสดงกริดบนพื้นที่ครอป
+	Commit current crop operation	ยืนยันการครอป
+	Cancel current crop operation	ยกเลิกการครอป
+	Brushes	แปรง
+	Enable {name}	Enable {name}
+	Lock: {name}	ล็อก: {name}
+	Lock: keep these settings when picking another preset	ล็อค: เก็บการตั้งค่าเหล่านี้ไว้เมื่อเลือกค่าที่ตั้งไว้ล่วงหน้าอื่น
+	Unlock: picking a preset replaces these settings	ปลดล็อค: การเลือกค่าที่ตั้งล่วงหน้าจะแทนที่การตั้งค่าเหล่านี้
+	Stroke preview	ตัวอย่างเส้นขอบ
+	Create new brush from these settings	สร้างแปรงใหม่จากการตั้งค่าเหล่านี้
+	Reset the brush to the defaults	รีเซ็ตแปรงเป็นค่าเริ่มต้น
+	Update the current brush with these settings	อัปเดตแปรงปัจจุบันด้วยการตั้งค่าเหล่านี้
+	Control:	การควบคุม:
+	Fade steps	ขั้นตอนจางลง
+	Response curve	เส้นโค้งการตอบสนอง
+	Flow	ปริมาณ
+	Smoothing	ปรับให้เรียบ
+	Smoothing options	ตัวเลือกความเรียบ
+	Set additional smoothing options	ตั้งค่าตัวเลือกการปรับให้เรียบเพิ่มเติม
+	Pulled String Mode	โหมดสายดึง
+	Stroke Catch-up	จังหวะจับขึ้น
+	Catch-up on Stroke End	ติดตามเรื่อง Stroke End
+	Adjust for Zoom	ปรับเพื่อซูม
+	Pressure controls opacity	แรงกดคุมความทึบ
+	Pressure controls size	แรงกดคุมขนาด
+	Build-up	สร้างขึ้น
+	Enable airbrush-style build-up effects	เปิดใช้งานเอฟเฟกต์การสร้างแบบแอร์บรัช
+	Auto Erase	ลบอัตโนมัติ
+	Set the brush angle	ตั้งมุมแปรง
+	Brush	แปรง
+	Pencil	ดินสอ
+	Block	บล็อก
+	Load Brush	โหลดแปรง
+	Clean Brush	แปรงทำความสะอาด
+	Load the brush after each stroke	ใส่แปรงหลังการปัดแต่ละครั้ง
+	Clean the brush after each stroke	ทำความสะอาดแปรงหลังการแปรงแต่ละครั้ง
+	Wet	เปียก
+	Load	โหลด
+	Mix	ผสม
+	Set flow rate for stroke	การไหลของสีในแต่ละเส้น
+	Sample All Layers	ตัวอย่างเลเยอร์ทั้งหมด
+	{width} × {height}	{width} × {height}
+	Draw shape	วาดรูปทรง
+	Ellipse	วงรี
+	Polygon	รูปหลายเหลี่ยม
+	Custom Shape	รูปทรงกำหนดเอง
+	Create Rectangle	สร้างสี่เหลี่ยมผืนผ้า
+	Create Rounded Rectangle	สร้างสี่เหลี่ยมมุมมน
+	Create Ellipse	สร้างวงรี
+	Create Triangle	สร้างรูปสามเหลี่ยม
+	Create Polygon	สร้างรูปหลายเหลี่ยม
+	Create Star	สร้างรูปดาว
+	Link radii	รัศมีลิงก์
+	Star Ratio	อัตราส่วนดาว
+	The shape's position is out of range	ตำแหน่งรูปทรงอยู่นอกขอบเขต
+	{field} must be between 1 and {max} pixels	{field} ต้องอยู่ระหว่าง 1 ถึง {max} พิกเซล
+	Set painting symmetry options	ตั้งค่าตัวเลือกสมมาตรของการวาดภาพ
+	Symmetry Off	ปิดสมมาตร
+	Dual Axis	แกนคู่
+	Radial...	รัศมี...
+	Selected Path	เส้นที่เลือก
+	Transform Symmetry	แปลงสมมาตร
+	Hide Symmetry	ซ่อนสมมาตร
+	Show Symmetry	แสดงสมมาตร
+	Symmetry	สมมาตร
+	Rotation handle	ปุ่มหมุน
+	Artboards	อาร์ตบอร์ด
+	Artboard {index}, {width} by {height} at {x}, {y}	อาร์ตบอร์ด {index} ขนาด {width} × {height} ที่ {x}, {y}
+	Top left handle	ปุ่มจับซ้ายบน
+	Top handle	ปุ่มจับด้านบน
+	Top right handle	ปุ่มจับขวาบน
+	Right handle	ปุ่มจับด้านขวา
+	Bottom right handle	ปุ่มจับขวาล่าง
+	Bottom handle	ปุ่มจับด้านล่าง
+	Bottom left handle	ปุ่มจับซ้ายล่าง
+	Left handle	ปุ่มจับด้านซ้าย
+	New Artboard	อาร์ตบอร์ดใหม่
+	Move Artboard	ย้ายอาร์ตบอร์ด
+	Resize Artboard	ปรับขนาดอาร์ตบอร์ด
+	Artboard	อาร์ตบอร์ด
+	Make Portrait	สร้างภาพบุคคล
+	Make Landscape	ทำภูมิทัศน์
+	White	ขาว
+	Black	ดำ
+	Transparent	โปร่งใส
+	Other…	อื่นๆ…
+	Artboard Background Color	สีพื้นหลังอาร์ตบอร์ด
+	Align	จัดตำแหน่ง
+	Distribute Widths	กระจายตามความกว้าง
+	Distribute Heights	กระจายตามความสูง
+	Artboard commands	คำสั่งอาร์ตบอร์ด
+	Path Options	ตัวเลือกพาธ
+	Thickness	ความหนา
+	Default	ค่าเริ่มต้น
+	Rubber Band	เส้นยืด
+	Path being drawn	เส้นที่กำลังวาด
+	Anchor {i} of {n}	จุดยึด {i} จาก {n}
+	Open path. Enter or Escape ends it; Direct Selection moves its anchors with the arrow keys.	เส้นเปิด Enter หรือ Escape เพื่อจบ ใช้เครื่องมือเลือกโดยตรงกับปุ่มลูกศรเพื่อย้ายจุด
+	Open path. Arrow keys move the newest anchor. Enter or Escape ends the path.	เส้นเปิด ปุ่มลูกศรย้ายจุดล่าสุด Enter หรือ Escape เพื่อจบ
+	In handle	แขนขาเข้า
+	Out handle	แขนขาออก
+	Slices	ชิ้น
+	Slices are locked (View › Lock Slices)	ชิ้นถูกล็อค (ดู › ล็อคชิ้น)
+	New Slice	สไลซ์ใหม่
+	Move Slice	ย้ายสไลซ์
+	Resize Slice	ปรับขนาดสไลซ์
+	Slice	ตัดแบ่ง
+	Hide Auto Slices	ซ่อนชิ้นอัตโนมัติ
+	Slice commands	คำสั่งสไลซ์
+	Slice Options	ตัวเลือกชิ้น
+	Slice Type	ชนิดสไลซ์
+	Image	รูปภาพ
+	No Image	ไม่มีภาพ
+	HTML Text	ข้อความ HTML
+	Name	ชื่อ
+	Target	เป้าหมาย
+	Message Text	ข้อความแจ้ง
+	Text	ข้อความ
+	Slice Background Color	สีพื้นหลังสไลซ์
+	Middle	กลาง
+	Baseline	เส้นฐาน
+	Matte	ด้าน
+	Divide Slice	แบ่งสไลซ์
+	Divide Horizontally Into	แบ่งแนวนอนเป็น
+	Divide Vertically Into	แบ่งแนวตั้งเป็น
+	Divide By	แบ่งตาม
+	slices, evenly spaced	สไลซ์ ระยะเท่ากัน
+	per slice	ต่อสไลซ์
+	Value	ค่า
+	Ruler	ไม้บรรทัด
+	Length {length}, angle {angle}°	ความยาว {length} มุม {angle}°
+	Use Measurement Scale	ใช้มาตราส่วนการวัด
+	Straighten Layer	ปรับเลเยอร์ให้ตรง
+	Delete	ลบ
+	Delete {name}?	ลบ {name} ไหม
+	Delete {things}? {names}	ลบ{things}ไหม {names}
+	Damaged file	ไฟล์เสีย
+	“{name}” has damaged data. Open it anyway?	“{name}” มีข้อมูลเสีย จะเปิดเลยไหม
+	Open Anyway	เปิดเลย
+	File changed	ไฟล์เปลี่ยนไป
+	“{name}” was changed by another app after it was opened or saved here.	“{name}” ถูกโปรแกรมอื่นแก้หลังจากเปิดหรือบันทึกที่นี่
+	Replace it with this document, or cancel and use Save As to keep both.	แทนที่ด้วยเอกสารนี้ หรือยกเลิกแล้วใช้บันทึกเป็นเพื่อเก็บทั้งสอง
+	Replace	แทนที่
+	Save As…	บันทึกเป็น…
+	Replace file	แทนที่ไฟล์
+	“{name}” already exists. Replace it?	“{name}” มีอยู่แล้ว แทนที่มัน?
+	Delete mask	ลบมาสก์
+	Delete vector mask	ลบมาสก์เวกเตอร์
+	Delete the vector mask?	ลบเวกเตอร์มาสก์ใช่ไหม
+	Confirm	ยืนยัน
+	Apply	ใช้
+	Unsaved changes	การเปลี่ยนแปลงที่ไม่ได้บันทึก
+	Do you want to save the changes you made to “{name}” before closing?	คุณต้องการบันทึกการเปลี่ยนแปลงที่คุณทำกับ “{name}” ก่อนปิดหรือไม่
+	Do you want to save the changes you made to “{name}” before quitting?	คุณต้องการบันทึกการเปลี่ยนแปลงที่คุณทำกับ “{name}” ก่อนที่จะออกหรือไม่
+	Revert “{name}” to the last saved version? Your changes will be lost.	เปลี่ยนกลับ “{name}” เป็นเวอร์ชันที่บันทึกไว้ล่าสุดหรือไม่ การเปลี่ยนแปลงของคุณจะหายไป
+	Save	บันทึก
+	Don't Save	ไม่บันทึก
+	Revert	กลับไปฉบับที่บันทึกไว้
+	Apply to All	นำไปใช้กับทั้งหมด
+	Recover Unsaved Work	กู้งานที่ยังไม่ได้บันทึก
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	“{name}” มีงานที่ยังไม่ได้บันทึกจากครั้งก่อน บันทึกอัตโนมัติไว้เมื่อ {age}
+	Recover	กู้คืน
+	Discard	ละทิ้ง
+	Password-protected	ป้องกันด้วยรหัสผ่าน
+	Not Now	ไว้ทีหลัง
+@plural	{n} session has unsaved changes:|{n} sessions have unsaved changes:	มีงานที่ยังไม่ได้บันทึก {n} งาน:
+	Continue in Background	ทำต่อในเบื้องหลัง
+	Zoom	ซูม
+	Fit in View	พอดีในมุมมอง
+	Updating preview	กำลังอัปเดตตัวอย่าง
+	Preview failed: {error}	ดูตัวอย่างไม่ได้: {error}
+	Preview unavailable	ไม่มีตัวอย่าง
+	Close	ปิด
+	{title} menu	เมนู {title}
+	Restore {title} defaults	คืนค่าเริ่มต้นของ {title}
+	Float	ลอย
+	Enable	เปิดใช้งาน
+	Actions	การดำเนินการ
+	Resize panels	ปรับขนาดแผง
+	Show {pane}	แสดง {pane}
+	Hide {pane}	ซ่อน {pane}
+	Panels	แผง
+	Resize panel window	ปรับขนาดหน้าต่างแผง
+	Move tab group	ย้ายกลุ่มแท็บ
+	Move panel column	ย้ายคอลัมน์พาเนล
+	Collapse column to icons	ยุบคอลัมน์เป็นไอคอน
+	Expand column	ขยายคอลัมน์
+	Show in two columns	แสดงสองคอลัมน์
+	Show in one column	แสดงคอลัมน์เดียว
+	Move panel window	ย้ายหน้าต่างแผง
+	Close panel window	ปิดหน้าต่างแผง
+	Panel Menu	เมนูแผง
+	Close {name}	ปิด {name}
+	Choose a workspace	เลือกพื้นที่ทำงาน
+	Workspace	พื้นที่ทำงาน
+	Pane options	ตัวเลือกพาเนล
+	Undock Panel	ปลดแผงให้ลอย
+	Undock Panel Group	แยกกลุ่มแผงออก
+	Close Panel	ปิดแผง
+	Close Panel Group	ปิดกลุ่มแผง
+	Tools	เครื่องมือ
+	Edit Toolbar	แก้ไขแถบเครื่องมือ
+	Search Tools	ค้นหาเครื่องมือ
+	All Tools	เครื่องมือทั้งหมด
+	Drag tools to or from the toolbar.	ลากเครื่องมือเข้าหรือออกจากแถบเครื่องมือ
+	Restore Defaults	คืนค่าเริ่มต้น
+	On toolbar	อยู่บนแถบเครื่องมือ
+	This tool is already on the toolbar. To remove it, drag it from the toolbar into this list.	เครื่องมือนี้อยู่บนแถบเครื่องมือแล้ว ถ้าจะเอาออก ให้ลากจากแถบเครื่องมือมาไว้ในรายการนี้
+	Tear Off Group	ดึงกลุ่มออก
+	Drawer Menu	เมนูลิ้นชัก
+	No character style	ไม่มีสไตล์ตัวละคร
+	Click to apply, {key}-click to clear overrides, double-click for Style Options	คลิกเพื่อใช้ {key}-คลิกเพื่อล้างการแทนที่ ดับเบิลคลิกเพื่อดูตัวเลือกสไตล์
+	Alt	ข้อความแทน
+	Select text to apply a character style	เลือกข้อความเพื่อใช้ลักษณะอักขระ
+	Clear Override	ล้างการแทนที่
+	Redefine style by current selection	กำหนดสไตล์ใหม่โดยการเลือกปัจจุบัน
+	Style Options…	ตัวเลือกสไตล์…
+	Duplicate style	สไตล์ที่ซ้ำกัน
+	Create new style (from the selected type)	สร้างสไตล์ใหม่ (จากประเภทที่เลือก)
+	Delete style	ลบสไตล์
+	Duplicate Style	ทำสำเนาสไตล์
+	Delete Style	ลบสไตล์
+	Redefine Style	กำหนดสไตล์ใหม่
+	{name}, overridden	{name} มีการแก้ทับ
+	Find text	ค้นหาข้อความ
+	Searching… {s}/{p}	กำลังค้นหา… {s}/{p}
+	No matches	ไม่พบรายการที่ตรงกัน
+	{c} of {n}{more}	{c} จาก {n}{more}
+	Find options	ตัวเลือกการค้นหา
+	Whole words only	ทั้งคำเท่านั้น
+	Case-sensitive	ตรงตามตัวพิมพ์ใหญ่-เล็ก
+	Close (Esc)	ปิด (Esc)
+	Show replace	แสดงการแทนที่
+	Find and Replace	ค้นหาและแทนที่
+	Find	ค้นหา
+	Go To	ไปที่
+	Find what:	สิ่งที่ค้นหา:
+	Replace with:	แทนที่ด้วย:
+	Match case	ตรงตามตัวพิมพ์ใหญ่-เล็ก
+	Whole words	ทั้งคำ
+	Find whole words only	ค้นหาทั้งคำเท่านั้น
+	Use wildcards	ใช้อักขระตัวแทน
+	Search Options	ตัวเลือกการค้นหา
+	Match prefix	ตรงตอนต้นคำ
+	Match suffix	ตรงตอนท้ายคำ
+	Ignore punctuation characters	ไม่สนเครื่องหมายวรรคตอน
+	Ignore white-space characters	ไม่สนช่องว่าง
+	Regular expressions	นิพจน์ทั่วไป
+	Special	พิเศษ
+	Find Next	ค้นหาถัดไป
+	Replace & Find	แทนที่แล้วค้นหา
+	Replace…	แทนที่…
+	Replace All	แทนที่ทั้งหมด
+	All done. We made {n} replacements.	เสร็จแล้ว แทนที่ {n} แห่ง
+	{app} can't find “{text}”.	{app} หา “{text}” ไม่พบ
+	Highlight All	เน้นทั้งหมด
+	Clear Highlighting	ล้างการเน้น
+	Paragraph Mark	เครื่องหมายจบย่อหน้า
+	Tab Character	แท็บ
+	Any Character	อักขระใดก็ได้
+	Any Digit	ตัวเลขใดก็ได้
+	Any Letter	ตัวอักษรใดก็ได้
+	Em Dash	ขีดยาว (Em)
+	En Dash	ขีดกลาง (En)
+	Nonbreaking Hyphen	ยัติภังค์ไม่ตัดบรรทัด
+	Nonbreaking Space	ช่องว่างไม่ตัดบรรทัด
+	Optional Hyphen	ยัติภังค์เผื่อเลือก
+	White Space	ช่องว่าง
+	Section Break	ตัวแบ่งส่วน
+	Manual Line Break	ขึ้นบรรทัดเอง
+	Find What Text	ข้อความที่ค้นหา
+	Clipboard Contents	เนื้อหาในคลิปบอร์ด
+	Column Break	ตัวแบ่งคอลัมน์
+	Field	ช่อง
+	Graphic	กราฟิก
+	Manual Page Break	ขึ้นหน้าเอง
+	Beginning of Word	ต้นคำ
+	End of Word	ท้ายคำ
+	Expression	นิพจน์
+	Next	ถัดไป
+	Previous	ก่อนหน้า
+	The Find what text is longer than {max} characters	ข้อความค้นหายาวเกิน {max} ตัวอักษร
+	A ( needs a closing )	( ต้องมี ) ปิด
+	A ) has no ( before it	) ไม่มี ( อยู่ก่อนหน้า
+	A [ needs a closing ]	[ ต้องมี ] ปิด
+	This is not a valid regular expression	รูปแบบค้นหาไม่ถูกต้อง
+	Tabs	แท็บ
+	Default tab stops:	ระยะแท็บเริ่มต้น:
+	Tab stop position:	ตำแหน่งแท็บ:
+	Position	ตำแหน่ง
+	Leader	เส้นนำ
+	Decimal	ทศนิยม
+	Bar	แท่ง
+	Set	ตั้ง
+	Clear All	ล้างทั้งหมด
+	Tab stops to be cleared:	แท็บที่จะล้าง:
+	(none)	(ไม่มี)
+	Anti-aliasing method	วิธีการต่อต้านนามแฝง
+	Text orientation	แนวข้อความ
+	Sharp	คม
+	Crisp	กรอบ
+	Strong	แข็งแรง
+	Smooth	เรียบเนียน
+	Windows LCD	วินโดว์จอแอลซีดี
+	Windows	หน้าต่าง
+	Horizontal type	ประเภทแนวนอน
+	Vertical type	ประเภทแนวตั้ง
+	Check Spelling	ตรวจสอบการสะกด
+	Not in Dictionary:	ไม่ได้อยู่ในพจนานุกรม:
+	Repeated Word:	คำซ้ำ:
+	Delete Repeated Word	ลบคำซ้ำ
+	Change To:	เปลี่ยนเป็น:
+	Suggestions:	คำแนะนำ:
+	Check All Layers	ตรวจสอบทุกเลเยอร์
+	Spell check complete.	ตรวจตัวสะกดเสร็จแล้ว
+	Done	เสร็จสิ้น
+	Ignore	ข้าม
+	Ignore All	ละเว้นทั้งหมด
+	Change	เปลี่ยน
+	Change All	เปลี่ยนทั้งหมด
+	Add	เพิ่ม
+	Character	ตัวอักษร
+	Font family	ตระกูลฟอนต์
+	Font size	ขนาดฟอนต์
+	Leading	ระยะบรรทัด
+	Auto	อัตโนมัติ
+	Kerning	ช่องไฟระหว่างคู่อักษร
+	Metrics	ตามฟอนต์
+	Optical	ตามรูปอักษร
+	Other	อื่นๆ
+	Tracking	ติดตาม
+	Leading (set to the font size × auto-leading when Auto)	นำหน้า (ตั้งค่าเป็นขนาดตัวอักษร × นำหน้าอัตโนมัติเมื่ออัตโนมัติ)
+	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	การจัดช่องไฟ: เมตริก ออปติคัล หรือค่าในหน่วย 1/1000 em (Alt+←/→ ที่เครื่องหมายรูปหมวก)
+	Tracking (1/1000 em)	การติดตาม (1/1000 em)
+	Vertical scale	สเกลแนวตั้ง
+	Horizontal scale	ขนาดแนวนอน
+	Baseline shift	การเปลี่ยนแปลงพื้นฐาน
+	Text color	สีข้อความ
+	Faux Bold	ตัวหนาเทียม
+	Faux Italic	ตัวเอียงเทียม
+	Variable font axes	แกนของฟอนต์ปรับได้
+	All Caps	ตัวพิมพ์ใหญ่ทั้งหมด
+	Small Caps	ตัวพิมพ์ใหญ่ขนาดเล็ก
+	Superscript	ตัวยก
+	Subscript	ตัวห้อย
+	Underline	ขีดเส้นใต้
+	Strikethrough	ขีดฆ่า
+	Standard Ligatures	ลิเกเจอร์มาตรฐาน
+	Contextual Alternates	ตัวอักษรเปลี่ยนตามบริบท
+	Discretionary Ligatures	ตัวอักษรควบตามต้องการ
+	Swash	ตัวหางตวัด
+	Stylistic Alternates	ตัวอักษรรูปแบบอื่น
+	Titling Alternates	ตัวอักษรสำหรับหัวเรื่อง
+	Ordinals	ลำดับ
+	Fractions	เศษส่วน
+	Digits	ตัวเลข
+	Language	ภาษา
+	Rotation	การหมุน
+	Anti-aliasing	ลบรอยหยัก
+	Set Font Height Reference	ตั้งวิธีวัดความสูงฟอนต์
+	Cap Height	ความสูงปลายเส้น
+	Variable Font	ฟอนต์ตัวแปร
+	Columns	คอลัมน์
+	Number:	จำนวน:
+	Spacing:	ระยะห่าง:
+	Number must be a whole number from {min} to {max}	ต้องเป็นจำนวนเต็มตั้งแต่ {min} ถึง {max}
+	Spacing must be from {min} to {max}	ระยะห่างต้องอยู่ระหว่าง {min} ถึง {max}
+	Presets	ค่าที่ตั้งล่วงหน้า
+	Width and spacing	ความกว้างและระยะห่าง
+	Width:	ความกว้าง:
+	Equal column width	ความกว้างคอลัมน์เท่ากัน
+	More Columns…	คอลัมน์เพิ่มเติม…
+	Preview	ตัวอย่าง
+	Apply to:	ใช้กับ:
+	Selected text	ข้อความที่เลือก
+	Notes	โน้ต
+	Click to add notes	คลิกเพื่อเพิ่มบันทึกย่อ
+	No notes.	ไม่มีบันทึกย่อ
+	Toggle text orientation	สลับการวางแนวข้อความ
+	Set font style	ตั้งลักษณะตัวอักษร
+	Set font size	ตั้งขนาดตัวอักษร
+	Create warped text	สร้างข้อความบิดเบี้ยว
+	Toggle Character and Paragraph panels	เปิดปิดพาเนลอักขระและย่อหน้า
+	Left Tab	แท็บซ้าย
+	Center Tab	แท็บกึ่งกลาง
+	Right Tab	แท็บขวา
+	Decimal Tab	แท็บทศนิยม
+	Bar Tab	แท็บเส้นตั้ง
+	First Line Indent	เยื้องบรรทัดแรก
+	Hanging Indent	เยื้องแบบห้อย
+	Left Indent	เยื้องซ้าย
+	Right Indent	เยื้องขวา
+	{kind} at {position}	{kind} ที่ {position}
+	Tab Selector: {kind}	ตัวเลือกแท็บ: {kind}
+	Text start	ต้นข้อความ
+	Text end	ท้ายข้อความ
+	Text on path	ข้อความตามพาธ
+	Insert Hyperlink	แทรกลิงก์
+	Edit Hyperlink	แก้ไขไฮเปอร์ลิงก์
+	Link to:	ลิงก์ไปที่:
+	Existing File or Web Page	ไฟล์หรือเว็บเพจที่มีอยู่
+	Place in This Document	ตำแหน่งในเอกสารนี้
+	E-mail Address	ที่อยู่อีเมล
+	Text to display:	ข้อความที่แสดง:
+	Address:	ที่อยู่:
+	E-mail address:	ที่อยู่อีเมล:
+	Subject:	เรื่อง:
+	Select a place in this document:	เลือกตำแหน่งในเอกสารนี้:
+	ScreenTip:	คำแนะนำบนจอ:
+	Highlight click	ไฮไลต์เมื่อคลิก
+	Remove Link	เอาลิงก์ออก
+	Link	ลิงค์
+	Paragraph	ย่อหน้า
+	Direction	ทิศทาง
+	Left align text	จัดข้อความชิดซ้าย
+	Center text	ข้อความตรงกลาง
+	Right align text	จัดข้อความชิดขวา
+	Justify last left	จัดชิดขอบซ้ายสุดท้าย
+	Justify last centered	จัดชิดขอบสุดท้ายให้อยู่กึ่งกลาง
+	Justify last right	ชิดขวาสุดท้าย
+	Justify all	ให้เหตุผลทั้งหมด
+	Automatic paragraph direction	ทิศทางของย่อหน้าอัตโนมัติ
+	Left-to-right paragraph direction	ทิศทางของย่อหน้าจากซ้ายไปขวา
+	Right-to-left paragraph direction	ทิศทางของย่อหน้าจากขวาไปซ้าย
+	Indent left margin	เยื้องขอบด้านซ้าย
+	Indent right margin	เยื้องระยะขอบขวา
+	Indent first line	เยื้องบรรทัดแรก
+	Add space before paragraph	เพิ่มช่องว่างก่อนย่อหน้า
+	Add space after paragraph	เพิ่มช่องว่างหลังย่อหน้า
+	Hyphenate	ตัดคำด้วยยัติภังค์
+	Align text to the top	ข้อความชิดบน
+	Center text vertically	ข้อความกลางแนวตั้ง
+	Align text to the bottom	ข้อความชิดล่าง
+	Bulleted list	รายการหัวข้อย่อย
+	Numbered list	รายการลำดับเลข
+	Line spacing	ระยะห่างบรรทัด
+	Paragraph spacing	ระยะห่างย่อหน้า
+	Character spacing	ระยะห่างอักขระ
+	Bold	หนา
+	Italic	เอียง
+	Style name	ชื่อสไตล์
+	Include {attribute}	รวม{attribute}
+	General	ทั่วไป
+	Justify	จัดเต็มบรรทัด
+	Justify low	เต็มแนวแบบเบา
+	Distributed	กระจายเต็มแนว
+	Indentation	การเยื้อง
+	Before text	ก่อนข้อความ
+	After text	หลังข้อความ
+	First line	บรรทัดแรก
+	Hanging	แขวน
+	By	ทีละ
+	Spacing	ระยะห่าง
+	Spacing before	ระยะก่อน
+	Spacing after	ระยะหลัง
+	Single	เส้นเดียว
+	1.5 lines	1.5 บรรทัด
+	Double	สองเส้น
+	Multiple	หลายรายการ
+	Exactly	พอดี
+	At	ณ
+	Tabs…	แท็บ…
+	At least	อย่างน้อย
+	Sample Text	ข้อความตัวอย่าง
+	{field} must be from {min} to {max}	{field} ต้องอยู่ระหว่าง {min} ถึง {max}
+	Indents and Spacing	การเยื้องและระยะห่าง
+	Line and Page Breaks	ตัวแบ่งบรรทัดและหน้า
+	Asian Typography	การพิมพ์แบบเอเชีย
+	Direction:	ทิศทาง:
+	Left-to-right	ซ้ายไปขวา
+	Right-to-left	ขวาไปซ้าย
+	Don't add space between paragraphs of the same style	ไม่เว้นระยะระหว่างย่อหน้าสไตล์เดียวกัน
+	Widow/Orphan control	ป้องกันบรรทัดกำพร้า
+	Keep with next	อยู่ติดกับย่อหน้าถัดไป
+	Keep lines together	ให้บรรทัดอยู่ด้วยกัน
+	Page break before	ขึ้นหน้าใหม่ก่อนหน้า
+	Don't hyphenate	ไม่ใส่ยัติภังค์
+	Line breaking	การขึ้นบรรทัด
+	Character Spacing	ระยะห่างอักขระ
+	Allow hanging punctuation	ให้เครื่องหมายวรรคตอนล้นขอบ
+	{name}, recording	{name} กำลังบันทึก
+	Recording	กำลังบันทึก
+	Include in playback	รวมไว้ในการเล่น
+	Show dialog during playback	แสดงกล่องโต้ตอบระหว่างการเล่น
+@plural	{n} action|{n} actions	{n} แอ็กชัน
+	Stop playing/recording	หยุดเล่น/บันทึก
+	Begin recording	เริ่มการบันทึก
+	Play selection	เลือกเล่น
+	Create new set	สร้างชุดใหม่
+	Create new action	สร้างการกระทำใหม่
+	Button Mode	โหมดปุ่ม
+	Action	แอ็กชัน
+	Save Set…	บันทึกชุด…
+	New Action…	แอคชั่นใหม่…
+	New Set…	ชุดใหม่…
+	Duplicate Set	ทำสำเนาชุด
+	Delete Set	ลบชุด
+	Set Options…	ตั้งตัวเลือก…
+	Play	เล่น
+	Record	อัด
+	Duplicate	ทำสำเนา
+	Action Options…	ตัวเลือกแอ็กชัน…
+	Batch…	แบทช์…
+	Keyboard Shortcuts	ปุ่มลัด
+	Shift	เลื่อน
+	Command	คำสั่ง
+	Ctrl	กดปุ่ม Ctrl
+	Clear All Actions	ลบแอ็กชันทั้งหมด
+	Clear all actions?	ลบแอ็กชันทั้งหมดไหม
+	Reset Actions	คืนค่าแอ็กชัน
+	Replace the current actions?	แทนที่แอ็กชันปัจจุบันไหม
+	Append	ต่อท้าย
+	Replace Actions	แทนที่แอ็กชัน
+	Minimum	ขยายส่วนมืด
+	Maximum	ขยายส่วนสว่าง
+	{from} to {to}	{from} ถึง {to}
+	{name} X	{name} X
+	{name} Y	{name} Y
+	Alt text	ข้อความแสดงแทน
+	Mark as decorative	กำหนดว่าเป็นของตกแต่ง
+@plural	+{n} more|+{n} more	อีก {n}
+	Make all settings the same	ทำให้การตั้งค่าทั้งหมดเหมือนกัน
+	Slider	แถบเลื่อน
+	{field} slider	แถบเลื่อน{field}
+	Mixed	ผสม
+	An integer between {low} and {high} is required. Closest value inserted.	ต้องเป็นจำนวนเต็มระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
+	A value between {low} and {high} is required. Closest value inserted.	ต้องเป็นค่าระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
+	A number between {low} and {high} is required. Closest value inserted.	ต้องเป็นตัวเลขระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
+	Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted.	ใส่ตัวเลขไม่ถูกต้อง ต้องเป็นจำนวนเต็มระหว่าง {low} ถึง {high} ใส่ค่าเดิมคืนแล้ว
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	ใส่ตัวเลขไม่ถูกต้อง ต้องอยู่ระหว่าง {low} ถึง {high} ใส่ค่าเดิมคืนแล้ว
+	Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted.	ตัวเลขไม่ถูกต้อง ต้องอยู่ระหว่าง {low} ถึง {high} ใส่ค่าเดิมให้แล้ว
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	ใส่ตัวเลขไม่ถูกต้อง ต้องอยู่ระหว่าง {low} ถึง {high} คืนค่าล่าสุดที่ใช้ได้แล้ว
+	picked	เลือกไว้
+	Offline	ออฟไลน์
+	Unreadable	อ่านไม่ได้
+	Preview failed	แสดงตัวอย่างไม่สำเร็จ
+	Select {name}	เลือก {name}
+	Rating of {name}	ดาวของ {name}
+	Smaller Thumbnails	ภาพย่อเล็กลง
+	Larger Thumbnails	ภาพย่อใหญ่ขึ้น
+	Up	ขึ้น
+	Down	ลง
+	Page Up	เลื่อนหน้าขึ้น
+	Page Down	เลื่อนหน้าลง
+	Enter	ป้อน
+	Escape	Escape
+	Tab	แท็บ
+	Space	ปริภูมิสี
+	Backspace	Backspace
+	Insert	แทรก
+	Home	หน้าแรก
+	Hold {chord}	กด {chord} ค้าง
+	Toolbar	แถบเครื่องมือ
+	Options	ตัวเลือก
+	Status	สถานะ
+	More	เพิ่มเติม
+	Align and distribute	จัดตำแหน่งและกระจาย
+	Show the whole path	แสดงที่อยู่เต็ม
+	Normal	ปกติ
+	Fixed Ratio	อัตราส่วนคงที่
+	Show	แสดง
+	Document Sizes	ขนาดเอกสาร
+	Document Profile	โปรไฟล์เอกสาร
+	Document Dimensions	ขนาดเอกสาร
+	Measurement Scale	สเกลการวัด
+	Scratch Sizes	ขนาดรอยขีดข่วน
+	Efficiency	ประสิทธิภาพ
+	Timing	เวลา
+	Current Tool	เครื่องมือปัจจุบัน
+	Layer Count	จำนวนเลเยอร์
+	Doc: {flat}/{layered}	เอกสาร: {flat}/{layered}
+	{width} x {height} ({resolution} ppi)	{width} x {height} ({resolution} ppi)
+	{time} left	เหลืออีก {time}
+	Close {tab}	ปิด {tab}
+	{tab}, modified	{tab} มีการแก้ไข
+	More tabs	แท็บเพิ่มเติม
+	Search	ค้นหา
+	More options	ตัวเลือกเพิ่มเติม
+	Choose…	เลือก…
+	Pick a date	เลือกวันที่
+	Year	ปี
+	Month	เดือน
+	Day	วัน
+	Today	วันนี้
+	Search icons	ค้นหาไอคอน
+	All	ทั้งหมด
+	No icons match your search.	ไม่พบไอคอนที่ค้นหา
+	No errors	ไม่มีข้อผิดพลาด
+	Info	ข้อมูล
+	Warning	คำเตือน
+	Error	เกิดข้อผิดพลาด
+@plural	{n} error|{n} errors	{n} ข้อผิดพลาด
+@plural	{n} warning|{n} warnings	{n} คำเตือน
+	Success	สำเร็จ
+	No events.	ไม่มีเหตุการณ์
+	All Events	เหตุการณ์ทั้งหมด
+	Warnings and Errors	คำเตือนและข้อผิดพลาด
+	Errors Only	เฉพาะข้อผิดพลาด
+	Undo History	ประวัติการเลิกทำ
+@plural	Undo {n} Action|Undo {n} Actions	เลิกทำ {n} รายการ
+	No findings	ไม่พบอะไร
+	Clipped to the layer below	ครอบตัดตามเลเยอร์ด้านล่าง
+	Small	เล็ก
+	Medium	กลาง
+	Large	ใหญ่
+	Visibility {row}	การแสดงผล {row}
+	Lock {row}	ล็อก {row}
+	Red	แดง
+	Orange	ส้ม
+	Yellow	เหลือง
+	Green	เขียว
+	Seafoam	ซีโฟม
+	Blue	น้ำเงิน
+	Indigo	สีคราม
+	Magenta	บานเย็น
+	Fuchsia	บานเย็น
+	Violet	สีม่วง
+	Gray	เทา
+	Expand {row}	ขยาย {row}
+	Collapse {row}	ยุบ {row}
+	Expand (Alt-click: all groups)	ขยาย (Alt-คลิก: ทุกกลุ่ม)
+	Collapse (Alt-click: all groups)	ยุบ (Alt-คลิก: ทุกกลุ่ม)
+	More ({row})	เพิ่มเติม ({row})
+	Menu	เมนู
+	Menu bar	แถบเมนู
+	Search menus	เมนูค้นหา
+	No matching commands	ไม่มีคำสั่งที่ตรงกัน
+	Edit	แต่งรูป
+	Tab Group	กลุ่มแท็บ
+	Move Panel To	ย้ายพาเนลไปที่
+	Auto-Collapse Iconic Panels	พับแผงไอคอนเอง
+	Minimize	ย่อหน้าต่าง
+	Expand	กาง
+	Collapse to Icons	ยุบเป็นไอคอน
+	Expand Panels	กางแผง
+	Close Tab Group	ปิดกลุ่มแท็บ
+	Maximize Frame	ขยายแผงเต็มที่
+	Restore Frame	คืนค่าเฟรม
+	Show All Menu Items	แสดงรายการเมนูทั้งหมด
+	Commands	คำสั่ง
+	Unrated	ยังไม่ให้ดาว
+	Empty	ว่าง
+	Show all	แสดงทั้งหมด
+	Inverted	กลับด้าน
+	{name}, modified	{name} แก้ไขแล้ว
+	Global	ทั่วโลก
+	Spot	จุด
+	{label} options	ตัวเลือก {label}
+	Dismiss	ปิด
+	…and {n} more	…และอีก {n}
+	The app	โปรแกรม
+	Preferences saved	บันทึกการตั้งค่าแล้ว
+	Preferences can't be saved	ไม่สามารถบันทึกการตั้งค่าได้
+	Some preferences were reset	บางการตั้งค่าถูกคืนเป็นค่าเริ่มต้น
+	Couldn't save preferences: {error}. Retrying…	ไม่สามารถบันทึกการตั้งค่า: {error} กำลังลองอีกครั้ง…
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} จะลองบันทึกต่อไป ถ้าบันทึกไม่สำเร็จ การตั้งค่าที่เปลี่ยนจะหายเมื่อปิดโปรแกรม
+	Preferences were reset; the unreadable file was kept as {path}.	คืนค่าเริ่มต้นทั้งหมดแล้ว ไฟล์ที่อ่านไม่ได้เก็บไว้ที่ {path}
+	Preferences won't be saved: {reason}	การตั้งค่าจะไม่ถูกบันทึก: {reason}
+	Reset Columns	คืนค่าคอลัมน์
+	No metadata found	ไม่พบข้อมูลรูป
+	No fields match	ไม่มีช่องที่ตรง
+	Show {row}	แสดง {row}
+	Agent	เอเจนต์
+	Model	รุ่น
+	Stop	หยุด
+	Code	รหัส
+	Working…	กำลังทำงาน…
+	Stopped.	หยุดแล้ว
+	Allow	อนุญาต
+	Deny	ไม่อนุญาต
+	Try again	Try again
+	Compared with {name}	เทียบกับ {name}
+	Not a copy of this presentation: slides are matched by position.	ไม่ใช่สำเนาของงานนำเสนอนี้ จึงจับคู่สไลด์ตามลำดับ
+	Inserted	แทรกแล้ว
+	Deleted	ลบแล้ว
+	Changed	เปลี่ยนแล้ว
+	Accept	ยอมรับ
+	Reject	คัดออก
+	No differences left.	ไม่มีจุดต่างเหลือแล้ว
+	End Review	จบการตรวจทาน
+	Join	รวม
+	Try Again	ลองใหม่
+	Reply	ตอบกลับ
+	Add a comment	เพิ่มความคิดเห็น
+	Post	โพสต์
+	Delete thread	ลบเธรด
+	Resolve	ทำเสร็จแล้ว
+	Reopen	เปิดใหม่
+	{n} comments	{n} ข้อคิดเห็น
+	Create {what}	สร้าง{what}
+	Change {what}	เปลี่ยน{what}
+	signature	ลายเซ็น
+	initials	ชื่อย่อ
+	Type	ข้อความ
+	Draw	วาด
+	Scan	สแกน
+	Type text	พิมพ์ข้อความ
+	Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved.	เลือกรูปภาพ PNG หรือ JPEG (ไม่เกิน 4 MiB) ความโปร่งใสจะคงไว้
+	Browse…	เรียกดู…
+	Choose an image	เลือกรูปภาพ
+	Undo	เลิกทำ
+	Title	ชื่อรูป
+	Description	คำอธิบาย
+	Rename	เปลี่ยนชื่อ
+	Active	ใช้งานอยู่
+	Merged	รวมแล้ว
+	Open	เปิด
+@plural	{n} reply|{n} replies	การตอบกลับ {n} รายการ
+	Search comments	ค้นหาความคิดเห็น
+	Page	หน้า
+	Author	ผู้เขียน
+	Date	วันที่
+	Add a reply	เพิ่มการตอบกลับ
+	Set status	ตั้งสถานะ
+	Resolved	เสร็จแล้ว
+	Copy text	คัดลอกข้อความ
+	Mark with checkmark	ทำเครื่องหมายถูก
+	Remove checkmark	เอาเครื่องหมายถูกออก
+	Marked	ทำเครื่องหมายแล้ว
+	Locked	ล็อคแล้ว
+	Unknown author	ไม่ทราบผู้เขียน
+	Page {label}	หน้า {label}
+	Slide {label}	สไลด์ {label}
+	Comment	ความคิดเห็น
+	No color	ไม่มีสี
+	No comments match.	ไม่มีความคิดเห็นที่ตรงกัน
+	Filter comments	กรองความคิดเห็น
+	Checkmark	เครื่องหมายถูก
+	Checked	เลือกอยู่
+	Unchecked	ไม่ได้เลือก
+	Pages	หน้า
+	Collapse all pages	ยุบทุกหน้า
+	Expand all pages	ขยายทุกหน้า
+	Accepted	ยอมรับแล้ว
+	Rejected	คัดออกแล้ว
+	Cancelled	ยกเลิกแล้ว
+	Completed	เสร็จสมบูรณ์
+	No comments yet.	ยังไม่มีความคิดเห็น
+	Sort by	เรียงตาม
+	Highlight	ส่วนสว่าง
+	Select	เลือก
+	Colors	สี
+	Line width	ความหนาเส้น
+	Note	โน้ต
+	Text box	กล่องข้อความ
+	Callout	คำบรรยายภาพ
+	Attachment	ไฟล์แนบ
+	Squiggly	เส้นหยัก
+	Insert text	แทรกข้อความ
+	Replace text	แทนที่ข้อความ
+	Drawing	ภาพวาด
+	Polyline	เส้นหลายช่วง
+	Cloud	ก้อนเมฆ
+	Pink	ชมพู
+	Purple	ม่วง
+	Light blue	ฟ้าอ่อน
+	Kind	ชนิด
+	Vertical guide	เส้นไกด์แนวตั้ง
+	Horizontal guide	เส้นไกด์แนวนอน
+	{distance} left of centre	ห่างซ้ายของกลาง {distance}
+	{distance} right of centre	ห่างขวาของกลาง {distance}
+	{distance} above centre	เหนือกลาง {distance}
+	{distance} below centre	ใต้กลาง {distance}
+	Centre	กึ่งกลาง
+	Open path	เส้นเปิด
+	{width} × {height} at {x}, {y}	{width} × {height} ที่ {x}, {y}
+	Diameter:	เส้นผ่านศูนย์กลาง:
+	Hardness:	ความแข็ง:
+	Opacity:	ความทึบ:
+	Density:	ความหนาแน่น:
+	Flow:	การไหล:
+	Move bar	ย้ายแถบ
+	Hide bar	ซ่อนแถบ
+	Reset bar position	รีเซ็ตตำแหน่งแถบ
+	Pin bar position	ปักตำแหน่งแถบ
+	Crop frame	กรอบครอป
+	Whole frame	ทั้งกรอบ
+	Crop corner, top left	มุมครอปซ้ายบน
+	Crop corner, top right	มุมครอปขวาบน
+	Crop corner, bottom right	มุมครอปขวาล่าง
+	Crop corner, bottom left	มุมครอปซ้ายล่าง
+	Crop edge, top	ขอบครอปบน
+	Crop edge, right	ขอบครอปขวา
+	Crop edge, bottom	ขอบครอปล่าง
+	Crop edge, left	ขอบครอปซ้าย
+	Rotation compass	เข็มทิศการหมุน
+	Horizontal ruler	ไม้บรรทัดแนวนอน
+	Vertical ruler	ไม้บรรทัดแนวตั้ง
+	Ruler origin	จุดเริ่มไม้บรรทัด
+	Ruler units	หน่วยไม้บรรทัด
+	Reset Zero Point	คืนจุดศูนย์
+	Horizontal scroll bar	แถบเลื่อนแนวนอน
+	Vertical scroll bar	แถบเลื่อนแนวตั้ง
+	Scroll left	เลื่อนซ้าย
+	Scroll right	เลื่อนขวา
+	Scroll up	เลื่อนขึ้น
+	Scroll down	เลื่อนลง
+	Zoom direction	ทิศการซูม
+	Zoom In	ซูมเข้า
+	Zoom Out	ซูมออก
+	Resize Windows to Fit	ปรับขนาด Windows ให้พอดี
+	Zoom All Windows	ซูมทุกหน้าต่าง
+	Zoom all open document windows when using the Zoom Tool	ซูมทุกหน้าต่างเอกสารเมื่อใช้เครื่องมือซูม
+	Scrubby Zoom	สครับบี้ซูม
+	Click and drag left to zoom out or right to zoom in continuously.	คลิกแล้วลากไปซ้ายเพื่อซูมออก ไปขวาเพื่อซูมเข้าต่อเนื่อง
+	Scroll All Windows	เลื่อนทุกหน้าต่างพร้อมกัน
+	Rotate All Windows	หมุนทุกหน้าต่าง
+	Scroll all open document windows when using the hand tool	เลื่อนทุกหน้าต่างเอกสารเมื่อใช้เครื่องมือมือ
+	Rotation Angle	มุมหมุน
+	Reset View	รีเซ็ตมุมมอง
+	Fit Screen	พอดีกับหน้าจอ
+	Fill Screen	เติมหน้าจอ
+	Document preview	ตัวอย่างเอกสาร
+	View {n}	มุมมอง {n}
+	Update available	มีรุ่นใหม่
+	Update	อัปเดต
+	Update and Restart	อัปเดตและรีสตาร์ท
+	Saving your work…	กำลังบันทึกงาน…
+	Download	ดาวน์โหลด
+	Later	ภายหลัง
+	What's New	มีอะไรใหม่
+	All releases are listed at	ดูทุกรุ่นได้ที่
+	by {developer}	โดย {developer}
+	Installing…	กำลังติดตั้ง…
+	Check for Updates	ตรวจสอบการอัปเดต
+	Checking for updates…	กำลังตรวจสอบการอัปเดต…
+	{app} {running} is the newest version.	{app} {running} เป็นรุ่นล่าสุดแล้ว
+	The update check failed.	ตรวจหารุ่นใหม่ไม่ได้
+	Check Again	ตรวจสอบอีกครั้ง
+	Check Now	ตรวจตอนนี้
+	Updates have not been checked yet.	ยังไม่ได้ตรวจสอบการอัปเดต
+	Release Notes	บันทึกประจำรุ่น
+	CPU Rendering	การเรนเดอร์ซีพียู
+	Timeline	ไทม์ไลน์
+	Clips	คลิป
+	Snap in Timeline (S)	สแนปในไทม์ไลน์ (S)
+	Linked Selection	เลือกคลิปที่ผูกกันไปด้วย
+	Add Marker (M)	เพิ่มมาร์กเกอร์ (M)
+	Timeline Display Settings	ตั้งค่าการแสดงไทม์ไลน์
+	Track Color	สีแทร็ก
+	Toggle Track Lock	สลับการล็อกแทร็ก
+	Toggle track targeting	สลับแทร็กเป้าหมาย
+	Toggle Sync Lock	สลับการล็อกซิงก์
+	Toggle Track Output	สลับการแสดงแทร็ก
+	Mute Track	ปิดเสียงแทร็ก
+	Solo Track	ฟังแทร็กเดียว
+	Drop media here to create sequence.	ลากสื่อมาวางที่นี่เพื่อสร้างซีเควนซ์
+	Overview	ภาพรวม
+	Source patch	ช่องต้นทาง
+	Time scroll bar	แถบเลื่อนเวลา
+	Move Playhead	ย้ายหัวเล่น
+	Drag to change the height of {track}	ลากเพื่อปรับความสูงของ {track}
+	Drag the top edge to change the height of {track}	ลากขอบบนเพื่อปรับความสูงของ {track}
+	Toggle the height of {track}	สลับความสูงของ {track}
+	Drag to change the width of the track headers	ลากเพื่อปรับความกว้างหัวแทร็ก
+	Video and audio tracks	แทร็กวิดีโอและเสียง
+	Drag to change how the room is shared between video and audio tracks	ลากเพื่อแบ่งพื้นที่ระหว่างแทร็กวิดีโอกับแทร็กเสียง
+	Iris	ม่านตา
+	Caribbean	ฟ้าแคริบเบียน
+	Lavender	ม่วงลาเวนเดอร์
+	Cerulean	ฟ้าเข้ม
+	Forest	เขียวป่า
+	Rose	ชมพูกุหลาบ
+	Mango	มะม่วง
+	Teal	เขียวอมฟ้า
+	Tan	น้ำตาลอ่อน
+	Brown	น้ำตาล
+	Toggle effect	เปิดปิดเอฟเฟกต์
+	Show graphs	แสดงกราฟ
+	Reset Parameter	รีเซ็ตพารามิเตอร์
+	Outgoing	ภาพที่ออกไป
+	Incoming	ภาพที่เข้ามา
+	Roll	เลื่อนขึ้น
+	Exit Trim Mode	ออกจากโหมดปรับรอยตัด
+	Play Around Edit	เล่นรอบรอยตัด
+	Trim Backward	เลื่อนรอยตัดไปซ้าย
+	Trim Backward Many	เลื่อนรอยตัดไปซ้ายทีละมาก
+	Trim Forward	เลื่อนรอยตัดไปขวา
+	Trim Forward Many	เลื่อนรอยตัดไปขวาทีละมาก
+	Apply Default Transitions	ใส่ทรานซิชันมาตรฐาน
+	Destinations	ปลายทาง
+	Send exports here with Send to Queue, then start the queue.	กด ส่งเข้าคิว เพื่อเพิ่มงานส่งออกที่นี่ แล้วเริ่มคิว
+	Ready	พร้อม
+	Encoding {n}%	กำลังเข้ารหัส {n}%
+	Failed: {e}	ไม่สำเร็จ: {e}
+	Retry	ลองอีกครั้ง
+	Remove	เอาออก
+	Start Queue	เริ่มคิว
+	Clear Finished	ล้างงานที่เสร็จ
+	Show finished jobs	แสดงงานที่เสร็จแล้ว
+	No background jobs.	ไม่มีงานเบื้องหลัง
+	Timecode	รหัสเวลา
+	Frames	เฟรม
+	Feet + Frames 16mm	ฟุต + เฟรม 16 มม.
+	Feet + Frames 35mm	ฟุต + เฟรม 35 มม.
+	Audio Samples	แซมเปิลเสียง
+	Seconds	วินาที
+	Enter a time.	ใส่เวลา
+	Current Time	เวลาปัจจุบัน
+	Media Time	เวลาในสื่อ
+	Duration	ระยะเวลา
+	In/Out Duration	ระยะจากจุดเข้าถึงออก
+	Remaining	เวลาที่เหลือ
+	Program	โปรแกรม
+	Source	ต้นทาง
+	Active Monitor	จอที่ใช้อยู่
+	Add a timecode row	เพิ่มแถวไทม์โค้ด
+	Remove Row	ลบแถว
+	Sequence Display	การแสดงซีเควนซ์
+	Row options	ตัวเลือกแถว
+	(gap)	(ช่องว่าง)
+	at the media limit	สุดขอบสื่อแล้ว
+	Previous: {name}	ก่อนหน้า: {name}
+	Next: {name}	ถัดไป: {name}
+	Slip: {frames} frame	เลื่อนเนื้อคลิป: {frames} เฟรม
+	Slip: {frames} frames	เลื่อนเนื้อคลิป: {frames} เฟรม
+	Marker	มาร์กเกอร์
+	Name:	ชื่อ:
+	Comments:	ความเห็น:
+	Time:	เวลา:
+	Duration:	ระยะเวลา:
+	Marker Color:	สีมาร์กเกอร์:
+	Author:	ผู้เขียน:
+	Type:	ข้อความ:
+	Comment Marker	มาร์กเกอร์ความเห็น
+	Chapter Marker	มาร์กเกอร์แบ่งบท
+	Segmentation Marker	มาร์กเกอร์แบ่งช่วง
+	Web Link	ลิงก์เว็บ
+	Open Link	เปิดลิงก์
+	Add Color	เพิ่มสี
+	Notes:	หมายเหตุ:
+	Edit Marker @ {time}	แก้ไขมาร์กเกอร์ที่ {time}
+	End of {name}	จุดจบของ {name}
+	Edit Value Graph	แก้กราฟค่า
+	Edit Speed Graph	แก้กราฟความเร็ว
+	Show Selected Properties (else all animated properties)	แสดงเฉพาะคุณสมบัติที่เลือก (ไม่เลือก: แสดงทุกตัวที่มีแอนิเมชัน)
+	Show Reference Graph	แสดงกราฟอ้างอิง
+	Auto-zoom graph height	ปรับความสูงกราฟอัตโนมัติ
+	Fit selection to view	แสดงส่วนที่เลือกให้พอดี
+	Fit all graphs to view	แสดงกราฟทั้งหมดให้พอดี
+	Separate Dimensions	แยกแกน
+	Convert selected keyframes to Hold	เปลี่ยนคีย์เฟรมที่เลือกเป็นแบบค้างค่า
+	Convert selected keyframes to Linear	เปลี่ยนคีย์เฟรมที่เลือกเป็นเส้นตรง
+	Convert selected keyframes to Auto Bezier	เปลี่ยนคีย์เฟรมที่เลือกเป็น Auto Bezier
+	Work Area	ช่วงทำงาน
+	Work Area Start	จุดเริ่มพื้นที่ทำงาน
+	Work Area End	จุดจบพื้นที่ทำงาน
+	In Point	จุดเข้า
+	Out Point	จุดออก
+	In to Out	จุดเข้าถึงจุดออก
+	Generating waveform…	กำลังสร้างคลื่นเสียง…
+	(no audio)	(ไม่มีเสียง)
+	Mark In (I)	ตั้งจุดเข้า (I)
+	Mark Out (O)	ตั้งจุดออก (O)
+	Go to In (Shift+I)	ไปจุดเข้า (Shift+I)
+	Step Back 1 Frame (Left)	ถอย 1 เฟรม (ลูกศรซ้าย)
+	Play-Stop Toggle (Space)	เล่น/หยุด (Space)
+	Step Forward 1 Frame (Right)	ไปหน้า 1 เฟรม (ลูกศรขวา)
+	Go to Out (Shift+O)	ไปจุดออก (Shift+O)
+	Insert (,)	แทรก (,)
+	Overwrite (.)	วางทับ (.)
+	Lift (;)	ยกออก (;)
+	Extract (')	ดึงออกแล้วเลื่อนชิด (')
+	Export Frame	ส่งออกเฟรม
+	Loop	วนซ้ำ
+	Button Editor	แก้ไขปุ่ม
+	Reset	คืนค่า
+	Play or pause media	เล่นหรือหยุดสื่อชั่วคราว
+	Back 0.25 seconds	ถอย 0.25 วินาที
+	Forward 0.25 seconds	เดินหน้า 0.25 วินาที
+	Transport	ปุ่มควบคุมการเล่น
+	Media controls	ตัวควบคุมสื่อ
+	Go to previous keyframe	ไปคีย์เฟรมก่อนหน้า
+	Go to next keyframe	ไปคีย์เฟรมถัดไป
+	Add/Remove Keyframe	เพิ่ม/ลบคีย์เฟรม
+	Toggle animation	เปิด/ปิดภาพเคลื่อนไหว
+	Go to previous keyframe of {name}	ไปคีย์เฟรมก่อนหน้าของ {name}
+	Go to next keyframe of {name}	ไปคีย์เฟรมถัดไปของ {name}
+	Add/Remove Keyframe of {name}	เพิ่ม/ลบคีย์เฟรมของ {name}
+	Favorites	รายการโปรด
+	Places	ตำแหน่ง
+	Volumes	ไดรฟ์
+	Network	Network
+	Recent Folders	โฟลเดอร์ล่าสุด
+	Desktop	เดสก์ท็อป
+	Documents	เอกสาร
+	Downloads	ดาวน์โหลด
+	Pictures	รูปภาพ
+	Movies	วิดีโอ
+	Music	เพลง
+	Keep in Places	เก็บในตำแหน่ง
+	Add to Favorites	เพิ่มในรายการโปรด
+	Remove from Places	เอาออกจากตำแหน่ง
+	Show in Finder	แสดงในโฟลเดอร์
+	Show in File Manager	แสดงในโฟลเดอร์
+	Clear Recent Folders	ล้างโฟลเดอร์ล่าสุด
+	Restore All	คืนค่าทั้งหมด
+	Loading…	กำลังโหลด…
+	Folder	โฟลเดอร์
+	Links	ลิงก์
+	Show All	แสดงทั้งหมด
+	Show Missing	แสดงที่หาย
+	Show Modified	แสดงที่แก้ไข
+	Show Embedded	แสดงที่ฝังไว้
+	Sort by Name	เรียงตามชื่อ
+	Sort by Kind	เรียงตามชนิด
+	Sort by Status	เรียงตามสถานะ
+	Relink…	ลิงก์ใหม่…
+	Relink to Folder…	ลิงก์ใหม่ไปโฟลเดอร์…
+	Find Missing Links…	ค้นหาลิงก์ที่หาย…
+	Update Link	อัปเดตลิงก์
+	Edit Original	แก้ไขต้นฉบับ
+	Break Link	ตัดลิงก์
+	Reveal in File Manager	แสดงในโฟลเดอร์
+	Go to Link	ไปที่ลิงก์
+	Link Info	ข้อมูลลิงก์
+	Page {n}	หน้า {n}
+	Missing	หายไป
+	Modified	แก้ไขเมื่อ
+	the path is on another computer	ที่อยู่ไฟล์อยู่ในคอมพิวเตอร์เครื่องอื่น
+	the link is not a file path	ลิงก์นี้ไม่ใช่ที่อยู่ไฟล์
+	the path is not valid	ที่อยู่ไฟล์ไม่ถูกต้อง
+	Embedded	ฝังในไฟล์
+	Thumbnails	ภาพขนาดย่อ
+	Links Menu	เมนูลิงก์
+	No links	ไม่มีลิงก์
+	Link Media	เชื่อมไฟล์สื่อ
+	Find the missing files, or leave them offline.	ค้นหาไฟล์ที่หาย หรือปล่อยไว้แบบออฟไลน์
+	Clip Name	ชื่อคลิป
+	File Name	ชื่อไฟล์
+	File Path	ที่อยู่ไฟล์
+	Match file properties	เทียบคุณสมบัติไฟล์
+	File Extension	นามสกุลไฟล์
+	Same File	ไฟล์เดียวกัน
+	Relink others automatically	เชื่อมไฟล์อื่นให้อัตโนมัติ
+	Search in:	ค้นหาใน:
+	Exact name matches only	เฉพาะชื่อที่ตรงกันทุกตัว
+	Searching…	กำลังค้นหา…
+	Search finished	ค้นหาเสร็จแล้ว
+@plural	Searching… {n} file|Searching… {n} files	กำลังค้นหา… {n} ไฟล์
+	same file	ไฟล์เดียวกัน
+	matches	ตรงกัน
+	different file	คนละไฟล์
+	No candidates found	ไม่พบไฟล์ที่อาจใช่
+	File name differs ({found} vs {wanted})	ชื่อไฟล์ต่างกัน ({found} กับ {wanted})
+	Extension differs (.{found} vs .{wanted})	นามสกุลต่างกัน (.{found} กับ .{wanted})
+	Not the same file: {found} bytes, the original had {wanted}	ไม่ใช่ไฟล์เดียวกัน: {found} ไบต์ ของเดิม {wanted}
+	Not the same file: the contents differ	ไม่ใช่ไฟล์เดียวกัน เนื้อหาต่างกัน
+	Can't read the file: {reason}	อ่านไฟล์ไม่ได้: {reason}
+	Candidates	ไฟล์ที่อาจใช่
+	No candidates yet. Search a folder or locate the file.	ยังไม่มีไฟล์ที่อาจใช่ ค้นหาในโฟลเดอร์หรือระบุไฟล์เอง
+	No preview	ไม่มีตัวอย่าง
+	Locate…	ระบุไฟล์…
+	Link Anyway	ลิงก์เลย
+	Leave Offline	ปล่อยออฟไลน์
+	Leave All Offline	ปล่อยออฟไลน์ทั้งหมด
+	Rendering…	กำลังวาดภาพ…
+	Render failed	เรนเดอร์ไม่สำเร็จ
+	View	มุมมอง
+	Up One Level	ขึ้นหนึ่งระดับ
+	Project	โปรเจกต์
+	{selected} of {total} items selected	เลือก {selected} จาก {total} รายการ
+	List View	มุมมองรายการ
+	Icon View	มุมมองไอคอน
+	Freeform View	มุมมองอิสระ
+	New Bin	ถังใหม่
+	Sort Icons	เรียงไอคอน
+	User Order	ลำดับที่จัดเอง
+	Descending	มากไปน้อย
+	No items match the search	ไม่พบรายการที่ค้นหา
+	This bin is empty	ถังนี้ว่าง
+	Thumbnail Size	ขนาดรูปขนาดย่อ
+	Layers Panel Options	ตัวเลือกแผงเลเยอร์
+	Thumbnail Contents	เนื้อหาภาพขนาดย่อ
+	Layer Bounds	ขอบเขตของเลเยอร์
+	Entire Document	เอกสารทั้งหมด
+	Use Default Masks on Fill Layers	ใช้มาสก์เริ่มต้นในการเติมเลเยอร์
+	Expand New Effects	ขยายเอฟเฟกต์ใหม่
+	Add “copy” to Copied Layers and Groups	เพิ่ม "คัดลอก" ลงในเลเยอร์และกลุ่มที่คัดลอก
+	Preview on canvas when reordering layers	ดูตัวอย่างบนผืนผ้าใบเมื่อเรียงลำดับเลเยอร์ใหม่
+	Show layer mask badges	แสดงป้ายเลเยอร์มาสก์
+	Last Document State	สถานะเอกสารล่าสุด
+	Apply {row}	ใช้ {row}
+	Visibility	การมองเห็น
+	Appearance (Layer Style)	ลักษณะที่ปรากฏ (สไตล์เลเยอร์)
+	Visibility of {row}	การแสดงผลของ {row}
+	Position of {row}	ตำแหน่งของ {row}
+	Appearance of {row}	ลักษณะของ {row}
+@plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	เลเยอร์ที่เก็บไว้ในเลเยอร์คอมพ์นี้ถูกลบไป {n} เลเยอร์ อัปเดตเลเยอร์คอมพ์ หรือล้างคำเตือน
+	Layer Comp	คอมพ์เลเยอร์
+	Move Up	เลื่อนขึ้น
+	Move Down	เลื่อนลง
+	Apply previous selected layer comp	ใช้คอมพ์เลเยอร์ที่เลือกก่อนหน้า
+	Apply next selected layer comp	ใช้คอมพ์เลเยอร์ที่เลือกถัดไป
+	Update layer comp (visibility, position and appearance)	อัปเดตเลเยอร์คอมพ์ (การมองเห็น ตำแหน่ง และรูปลักษณ์)
+	Create new layer comp	สร้างคอมพ์เลเยอร์ใหม่
+	Delete layer comp	ลบเลเยอร์คอมพ์
+	Capture the visibility, position and style of every layer with + below, then switch between versions.	จับภาพการมองเห็น ตำแหน่ง และสไตล์ของทุกเลเยอร์ด้วยเครื่องหมาย + ด้านล่าง จากนั้นสลับระหว่างเวอร์ชันต่างๆ
+	Blend Mode	โหมดผสมผสาน
+	Lock	ล็อก
+	Lock transparent pixels	ล็อคพิกเซลโปร่งใส
+	Lock image pixels	ล็อคพิกเซลภาพ
+	Lock position	ตำแหน่งล็อค
+	Prevent auto-nesting in and out of Artboards and Frames	ป้องกันการซ้อนเข้าและออกจากอาร์ตบอร์ดและเฟรมโดยอัตโนมัติ
+	Lock all	ล็อคทั้งหมด
+	No layer is selected	ไม่ได้เลือกเลเยอร์
+	This control is unavailable	ตอนนี้ใช้ส่วนนี้ไม่ได้
+	Off	ปิด
+	Blend Mode of {owner}	โหมดผสมสีของ {owner}
+	Opacity of {owner}	ความทึบของ {owner}
+	Layers	เลเยอร์
+	Unlock {row}	ปลดล็อก {row}
+	Unlock {row}: {hint}	ปลดล็อก {row}: {hint}
+	Unlock Layer	ปลดล็อกเลเยอร์
+	Expand effects {layer}	กางเอฟเฟกต์ของ {layer}
+	Collapse effects {layer}	พับเอฟเฟกต์ของ {layer}
+	Smart Filters	ฟิลเตอร์อัจฉริยะ
+	effect of {layer}	เอฟเฟกต์ของ {layer}
+	group	กลุ่ม
+	artboard	อาร์ตบอร์ด
+	path	เส้น
+	image	ภาพ
+	object	วัตถุ
+	frame	กรอบ
+	layer	เลเยอร์
+	guide	เส้นไกด์
+	clipped	ถูกครอบตัด
+	locked	ล็อก
+	fully locked	ล็อกทั้งหมด
+	partly locked	ล็อกบางส่วน
+	Linked	ลิงก์อยู่
+	layer mask	มาสก์เลเยอร์
+	vector mask	มาสก์เวกเตอร์
+	disabled mask	ปิดมาสก์
+	Effects	เอฟเฟกต์
+	font missing	ฟอนต์หาย
+	hidden	ซ่อน
+	Link layers	ลิงค์เลเยอร์
+	Add a mask	เพิ่มมาสก์
+	Add a layer style	เพิ่มสไตล์เลเยอร์
+	Create new fill or adjustment layer	สร้างเลเยอร์การเติมหรือการปรับใหม่
+	Create a new group	สร้างกลุ่มใหม่
+	Create a new layer	สร้างเลเยอร์ใหม่
+	Filter Options	ตัวเลือกฟิลเตอร์
+	Layer	เลเยอร์
+	Label Color	สีป้าย
+	Remove {row}	เอา {row} ออก
+	Mask on	เปิดมาสก์
+	Mask off	ปิดมาสก์
+	Hide this layer	ซ่อนเลเยอร์นี้
+	Show this layer	แสดงเลเยอร์นี้
+	Show/Hide all other layers	แสดง/ซ่อนเลเยอร์อื่นทั้งหมด
+	Filter type	ชนิดตัวกรอง
+	Filter layers by type	กรองเลเยอร์ตามชนิด
+	Effect	เอฟเฟกต์
+	Smart Object	สมาร์ตออบเจกต์
+	Selected	เลือกอยู่
+	Group	กลุ่ม
+	Objects	วัตถุ
+	Filter for pixel layers	ฟิลเตอร์เลเยอร์พิกเซล
+	Filter for adjustment layers	ฟิลเตอร์เลเยอร์การปรับ
+	Filter for type layers	ฟิลเตอร์สำหรับเลเยอร์ตัวอักษร
+	Filter for shape layers	ฟิลเตอร์เลเยอร์รูปร่าง
+	Filter for smart objects	ฟิลเตอร์สำหรับวัตถุอัจฉริยะ
+	Search layers	ค้นหาเลเยอร์
+	Bevel & Emboss	เอียงและนูน
+	Inner Shadow	เงาด้านใน
+	Inner Glow	เรืองแสงด้านใน
+	Satin	ซาติน
+	Overlay	ภาพซ้อน
+	Outer Glow	เรืองแสงด้านนอก
+	Drop Shadow	เงาตก
+	Visible	มองเห็นได้
+	Clipped	ตัดแล้ว
+	Layer Mask	มาสก์เลเยอร์
+	Vector Mask	มาสก์เวกเตอร์
+	Layer Effects	เอฟเฟกต์เลเยอร์
+	Advanced Blending	การผสมขั้นสูง
+	Not Visible	ไม่แสดง
+	Not Locked	ไม่ล็อก
+	Not Empty	ไม่ว่าง
+	Not Linked	ไม่ลิงก์
+	No Layer Mask	ไม่มีมาสก์เลเยอร์
+	Filter color	กรองตามสี
+	Filter	ตัวกรอง
+	By Object	ตามวัตถุ
+	By Layer	ตามเลเยอร์
+	Search All	ค้นหาทั้งหมด
+	Images	รูปภาพ
+	Groups	กลุ่ม
+	Linked Files	ไฟล์ที่ลิงก์
+	Guides	เส้นช่วย
+	Hidden	ซ่อนอยู่
+	Turn layer filtering on or off	เปิดปิดการกรองเลเยอร์
+	Bend	โค้งงอ
+	Row {row}, column {column}	แถว {row} คอลัมน์ {column}
+	Wrap	ห่อ
+	Split	แยก
+	3 x 3	3x3
+	4 x 4	4x4
+	5 x 5	5x5
+	Change warp orientation	เปลี่ยนแนวการบิดรูป
+	Horizontal distortion	บิดแนวนอน
+	Vertical distortion	บิดแนวตั้ง
+	Layout	การจัดวาง
+	Remove Planes	ลบระนาบ
+	Automatically straighten near-vertical line segments	ปรับส่วนของเส้นตรงใกล้แนวตั้งให้ตรงโดยอัตโนมัติ
+	Level	ปรับระดับ
+	Automatically level near-horizontal line segments	ปรับระดับส่วนของเส้นตรงใกล้แนวนอนโดยอัตโนมัติ
+	Automatically straighten and level	ยืดและปรับระดับอัตโนมัติ
+	Puppet Warp options	ตัวเลือกดัดหุ่น
+	Rigid	แข็ง
+	Density	ความเข้ม
+	Fewer Points	คะแนนน้อยลง
+	More Points	คะแนนเพิ่มเติม
+	Expansion	การขยาย
+	Show Mesh	แสดงตาข่าย
+	Pin Depth	ความลึกหมุด
+	Bring the selected pin forward	นำพินที่เลือกไปข้างหน้า
+	Send the selected pin backward	ส่งพินที่เลือกไปข้างหลัง
+	Fixed	คงที่
+	Remove All Pins	ลบพินทั้งหมด
+	Commit Puppet Warp	ใช้การดัดหุ่น
+	Cancel Puppet Warp	ยกเลิกการดัดหุ่น
+	Pin {n} of {count}	หมุด {n} จาก {count}
+	Select and Mask	เลือกและมาสก์
+	Subtract	เอาออก
+	Select Subject	เลือกตัวแบบ
+	Refine Hair	ปรับแต่งเส้นผม
+	Refine Hair needs hair detection, which isn't available yet	Refine Hair จำเป็นต้องมีการตรวจจับเส้นผม ซึ่งยังไม่มีให้บริการ
+	Properties	คุณสมบัติ
+	Remember Settings	จำการตั้งค่า
+	View Mode	โหมดมุมมอง
+	Real-Time Refinement	การปรับแต่งแบบเรียลไทม์
+	High Quality Preview	ดูตัวอย่างคุณภาพสูง
+	Indicates	บ่งชี้
+	Masked Areas	พื้นที่สวมมาสก์
+	Selected Areas	พื้นที่ที่เลือก
+	Refine Mode	โหมดปรับแต่ง
+	Color Aware	การรับรู้สี
+	Object Aware	วัตถุรับรู้
+	Object Aware needs a segmentation model, which isn't available yet	Object Aware จำเป็นต้องมีโมเดลการแบ่งส่วน ซึ่งยังไม่มีให้บริการ
+	Edge Detection	การตรวจจับขอบ
+	Smart Radius	รัศมีอัจฉริยะ
+	Global Refinements	การปรับแต่งระดับโลก
+	Feather	ขนนก
+	Contrast	ความต่างสี
+	Shift Edge	เลื่อนขอบ
+	Clear Selection	ล้างการเลือก
+	Invert	กลับด้าน
+	Output Settings	การตั้งค่าเอาท์พุต
+	Decontaminate Colors	กำจัดสีที่ปนเปื้อน
+	Amount	จำนวน
+	Output To	ส่งออกไปที่
+	New Layer	เลเยอร์ใหม่
+	New Document	เอกสารใหม่
+	Show Edge	แสดงขอบ
+	Show Original	แสดงต้นฉบับ
+	F cycles the views; hold X to see the image	F วนรอบมุมมอง; กด X ค้างไว้เพื่อดูภาพ
+	Onion Skin	ผิวหัวหอม
+	Marching Ants	มดเดินขบวน
+	On Black	บนสีดำ
+	On White	บนสีขาว
+	Black & White	ขาวดำ
+	On Layers	บนเลเยอร์
+	Blur pins	หมุดเบลอ
+	Pin {n}, Blur {amount}	หมุด {n} เบลอ {amount}
+	Blur	เบลอ
+	Blur Angle	มุมเบลอ
+	No pin selected	ไม่ได้เลือกพิน
+	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	คลิกที่ภาพเพื่อเพิ่มหมุด ลากหมุดเพื่อย้าย หรือลากวงแหวนเพื่อเปลี่ยนความเบลอ ลบ ลบพินที่เลือก
+	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	ลากหมุดเพื่อย้ายสายรัด หรือลากวงแหวนเพื่อเปลี่ยนความเบลอ ลากเส้นทึบเพื่อขยายแถบคม เส้นประเพื่อกำหนดการเปลี่ยนภาพ และลากจุดเพื่อหมุน
+	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.	ลากขอบจับบนโครงร่างเพื่อปรับขนาดและหมุน ลากสี่เหลี่ยมเพื่อปัดเศษมุม และลากจุดด้านในเพื่อกำหนดจุดเริ่มต้นของการเบลอ
+	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.	ลากขอบจับบนโครงร่างเพื่อปรับขนาดและหมุน วงแหวนจะกำหนดมุมเบลอ
+	Save Images…	บันทึกภาพ…
+	Save Image	บันทึกภาพ
+	Save Options	ตัวเลือกการบันทึก
+	Save Custom Preset As…	บันทึกพรีเซ็ตเป็น…
+	Save as DNG	บันทึกเป็น DNG
+	Save as JPEG	บันทึกเป็น JPEG
+	Destination	จุดหมายปลายทาง
+	Save in Same Location	บันทึกที่เดิม
+	Save in New Location	บันทึกที่ใหม่
+	Select Folder…	เลือกโฟลเดอร์…
+	No folder chosen	ยังไม่ได้เลือกโฟลเดอร์
+	File Naming	การตั้งชื่อไฟล์
+	Example	ตัวอย่าง
+	Name part {n}	ชื่อส่วนที่ {n}
+	Text of name part {n}	ข้อความของชื่อส่วนที่ {n}
+	Document Name	ชื่อเอกสาร
+	document name	ชื่อเอกสาร
+	DOCUMENT NAME	ชื่อเอกสาร (ตัวใหญ่)
+	{n} Digit Serial Number	เลขลำดับ {n} หลัก
+	Serial Letter (a, b, c…)	ลำดับตัวอักษร (a, b, c…)
+	Serial Letter (A, B, C…)	ลำดับตัวอักษร (A, B, C…)
+	Date ({order})	วันที่ ({order})
+	Begin Numbering	เริ่มนับที่
+	Format	รูปแบบ
+	No writer for this format yet	ยังเขียนไฟล์ชนิดนี้ไม่ได้
+	PSD	พีเอสดี
+	Metadata	ข้อมูลรูป
+	Copyright Only	เฉพาะลิขสิทธิ์
+	Copyright and Contact Only	เฉพาะลิขสิทธิ์และข้อมูลติดต่อ
+	All Except Develop Settings	ทั้งหมดยกเว้นการตั้งค่าการแต่ง
+	All Except Camera Data and Develop Settings	ทั้งหมดยกเว้นข้อมูลกล้องและการตั้งค่าการแต่ง
+	Remove Location Info	ลบข้อมูลตำแหน่ง
+	Quality	คุณภาพ
+	Quality band	ช่วงคุณภาพ
+	Low (0-4)	ต่ำ (0-4)
+	Medium (5-7)	กลาง (5-7)
+	High (8-9)	สูง (8-9)
+	Maximum (10-12)	สูงสุด (10-12)
+	Limit File Size To	จำกัดขนาดไฟล์ไม่เกิน
+	File size limit (K)	ขนาดไฟล์ไม่เกิน (K)
+	Color Space	ปริภูมิสี
+	sRGB IEC61966-2.1	sRGB IEC61966-2.1
+	Adobe RGB (1998) compatible	รองรับ Adobe RGB (1998)
+	ProPhoto RGB	โปรโฟโต้ RGB
+	Display P3	Display P3
+	Depth	ความลึก
+	8 Bits/Channel	8 บิต/ช่อง
+	16 Bits/Channel	16 บิต/ช่อง
+	This format holds 8 bits per channel	ไฟล์ชนิดนี้เก็บได้ 8 บิตต่อช่องสี
+	Intent	วิธีแปลงสี
+	Perceptual	ตามการรับรู้ (Perceptual)
+	Relative	สัมพัทธ์
+	Saturation	ความอิ่มสี
+	Absolute	แน่นอน
+	Image Sizing	ขนาดภาพ
+	Resize to Fit	ปรับขนาดให้พอดี
+	Fit	พอดี
+	Width & Height	กว้างและสูง
+	Dimensions	ขนาด
+	Long Side	ด้านยาว
+	Short Side	ด้านสั้น
+	Megapixels	ล้านพิกเซล
+	Percentage	เปอร์เซ็นต์
+	W (pixels)	กว้าง (พิกเซล)
+	H (pixels)	สูง (พิกเซล)
+	Side (pixels)	ด้าน (พิกเซล)
+	Percent	เปอร์เซ็นต์
+	Don't Enlarge	ไม่ขยาย
+	Resolution (pixels/inch)	ความละเอียด (พิกเซล/นิ้ว)
+	Output Sharpening	เพิ่มความคมตอนออกไฟล์
+	Sharpen For	เพิ่มความคมสำหรับ
+	Screen	หน้าจอ
+	Matte Paper	กระดาษด้าน
+	Glossy Paper	กระดาษมัน
+	Low	ต่ำ
+	Standard	มาตรฐาน
+	High	สูง
+	Saving {k} of {count}	กำลังบันทึก {k} จาก {count}
+	Stop Saving	หยุดบันทึก
+	Save Images progress	ความคืบหน้าการบันทึกภาพ
+	RAW Develop	การปรับแต่ง RAW
+	RAW Develop Filter	ฟิลเตอร์ การปรับแต่ง RAW
+	Save Settings…	บันทึกการตั้งค่า…
+	Load Settings…	โหลดการตั้งค่า…
+	Before	ก่อนแก้
+	Settings	การตั้งค่า
+	Load Settings	โหลดการตั้งค่า
+	More image settings	การตั้งค่าภาพเพิ่มเติม
+	Reset to Open	คืนค่าตอนเปิดไฟล์
+	Reset to Default	รีเซ็ตเป็นค่าเริ่มต้น
+	Apply Previous Settings	ใช้การตั้งค่าก่อนหน้า
+	Paste Edit Settings	วางการตั้งค่าการแต่ง
+	Synchronize	ซิงก์
+	Copy Edit Settings	คัดลอกการตั้งค่าการแต่ง
+	Copy	คัดลอก
+	Check All	เลือกทั้งหมด
+	Check None	ไม่เลือกเลย
+	Subset	เซตย่อย
+	Custom Subset	เลือกบางส่วน
+	Settings groups	กลุ่มการตั้งค่า
+	Edit settings copied	คัดลอกการตั้งค่าการแต่งแล้ว
+	Profile	โปรไฟล์
+	High Dynamic Range	ช่วงแสงสูง (HDR)
+	Optics	เลนส์
+	Lens Blur	เลนส์เบลอ
+	Process Version	รุ่นการประมวลผล
+	Crop & Geometry	ครอปและรูปทรง
+	Masking	มาสก์
+	Raw files	ไฟล์ Raw
+	Edited	แต่งแล้ว
+	{name} ({n} of {count})	{name} ({n} จาก {count})
+	{name} ({k}/{count} Selected)	{name} (เลือก {k}/{count})
+	{k} of {count} selected	เลือก {k} จาก {count}
+	Clipping	ส่วนที่ล้น
+	Color samplers	จุดเก็บสี
+	Scope	สโคป
+	Preview {n} ms	ตัวอย่าง {n} มิลลิวินาที
+	Demosaic	เดโมซาอิก
+	Light	แสง
+	Curve	เส้นโค้ง
+	Color Mixer	ตัวผสมสี
+	Color Grading	เกรดสี
+	Detail	รายละเอียด
+	Calibration	ปรับเทียบสี
+	Temperature	อุณหภูมิ
+	Tint	สีแฝง
+	Exposure	การเปิดรับแสง
+	Highlights	ส่วนสว่าง
+	Shadows	ส่วนมืด
+	Whites	ขาวสุด
+	Blacks	ดำสุด
+	Texture	พื้นผิว
+	Clarity	ความชัดเนื้อภาพ
+	Dehaze	ลดหมอก
+	Vibrance	ความสดของสี
+	Lights	ส่วนสว่าง
+	Darks	ส่วนมืด
+	Shadow Split	แยกส่วนมืด
+	Midtone Split	แยกส่วนกลาง
+	Highlight Split	แยกส่วนสว่าง
+	Sharpening	เพิ่มความคม
+	Noise Reduction	ลดนอยส์
+	Luminance Detail	รายละเอียดความสว่าง
+	Color Noise Reduction	ลดนอยส์สี
+	Color Detail	รายละเอียดสี
+	Grain	ธัญพืช
+	Grain Size	ขนาดเกรน
+	Grain Roughness	ความหยาบของเมล็ดข้าว
+	Vignette	ขอบมืด
+	Midpoint	จุดกึ่งกลาง
+	Roundness	ความกลม
+	Vignette Highlights	ไฮไลท์บทความสั้น
+	Highlight Priority	เน้นลำดับความสำคัญ
+	Color Priority	เน้นสี
+	Paint Overlay	การทาสีทับซ้อน
+	Hue	สีสัน
+	Luminance	ความสว่าง
+	Reds	สีแดง
+	Oranges	ส้ม
+	Yellows	สีเหลือง
+	Greens	ผักใบเขียว
+	Aquas	ฟ้าน้ำทะเล
+	Blues	บลูส์
+	Purples	ม่วง
+	Magentas	สีม่วงแดง
+	Midtones	ส่วนกลาง
+	Blending	การผสม
+	Balance	ยอดคงเหลือ
+	Shadows Tint	สีแฝงส่วนมืด
+	Filmstrip	แถบภาพ
+	Set Rating	ให้ดาว
+	Set Label	ใส่ป้าย
+	Filmstrip Orientation	แนวแถบภาพ
+	Second	รอง
+	Approved	ผ่านแล้ว
+	Review	ตรวจ
+	To Do	ต้องทำ
+	No Label	ไม่มีป้าย
+	Mark for Deletion	ทำเครื่องหมายว่าจะลบ
+	Marked for Deletion	ทำเครื่องหมายว่าจะลบแล้ว
+	Star Rating	จำนวนดาว
+	Grid View	มุมมองกริด
+	No photos match the filter	ไม่มีรูปที่ตรงกับตัวกรอง
+	Sort By	เรียงตาม
+	Reverse Order	กลับลำดับ
+	Added Order	ลำดับที่เพิ่ม
+	Capture Date	วันที่ถ่าย
+	File Type	ชนิดไฟล์
+	Pixel Dimensions	ขนาดพิกเซล
+	Aspect Ratio	สัดส่วนภาพ
+	Color Label	ป้ายสี
+	Aperture	รูรับแสง
+	Focal Length	ทางยาวโฟกัส
+	Shutter Speed	ความเร็วชัตเตอร์
+	ISO Speed	ความไวแสง ISO
+	Rating	ดาว
+	Filter Stars	กรองตามดาว
+	At Least	อย่างน้อย
+	At Most	ไม่เกิน
+	Camera	กล้อง
+	Lens	เลนส์
+	Anti-alias	ต่อต้านนามแฝง
+	Contract	สัญญา
+	Sampling Area Overlay	การซ้อนทับพื้นที่สุ่มตัวอย่าง
+	Show Sampling Area	แสดงพื้นที่สุ่มตัวอย่าง
+	Sampling Area	พื้นที่สุ่มตัวอย่าง
+	Excluded Area	พื้นที่ยกเว้น
+	Sampling Area Options	ตัวเลือกพื้นที่สุ่มตัวอย่าง
+	Rectangular	สี่เหลี่ยม
+	Fill Settings	กรอกการตั้งค่า
+	Color Adaptation	การปรับสี
+	Rotation Adaptation	การปรับตัวแบบหมุน
+	Very High	สูงมาก
+	Full	เต็มที่
+	Mirror	กระจกเงา
+	Current Layer	เลเยอร์ปัจจุบัน
+	Duplicate Layer	ทำสำเนาเลเยอร์
+	Adaptive Wide Angle	มุมกว้างแบบปรับได้
+	Correction	การแก้ไข
+	Fisheye	ฟิชอาย
+	Full Spherical	ทรงกลมเต็ม
+	Crop Factor	ครอบตัดปัจจัย
+	Free	ฟรี
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	ลากบนภาพเพื่อเพิ่มข้อจำกัด เลื่อนแนวนอน/แนวตั้ง; คลิกขวาที่ข้อจำกัดเพื่อเปลี่ยนแปลงหรือลบ
+	Orientation	แนวกระดาษ
+	Selection start	จุดเริ่มของส่วนที่เลือก
+	Selection end	จุดจบของส่วนที่เลือก
+	Input	อินพุต
+	Output	ค่าออก
+	Corner	มุม
+	Point {i} of {n}	จุด {i} จาก {n}
+	Input {x}, Output {y}	เข้า {x} ออก {y}
+	Channels	ช่อง
+	Toggle visibility	สลับการมองเห็น
+	Show the layer mask as an overlay	แสดงเลเยอร์มาสก์เป็นภาพซ้อนทับ
+	Delete current channel	ลบช่องปัจจุบัน
+	Create new channel	สร้างช่องใหม่
+	Save selection as channel	บันทึกการเลือกเป็นช่อง
+	Load channel as selection	โหลดช่องเป็นตัวเลือก
+	Channel	ช่อง
+	Duplicate Channel	ช่องที่ซ้ำกัน
+	Delete Channel	ลบช่อง
+	Rename Channel…	เปลี่ยนชื่อช่อง…
+	Channel Options…	ตัวเลือกช่องสี…
+	Merge Spot Channel	รวมช่องสปอต
+	Convert to Alpha Channel	แปลงเป็นช่องอัลฟ่า
+	Color Indicates Masked Areas	สีแสดงถึงบริเวณที่ปิดบัง
+	Color Indicates Selected Areas	สีบ่งบอกถึงพื้นที่ที่เลือก
+	Overlay Color	สีซ้อนทับ
+	Cyan	ฟ้าไซแอน
+	Overlay Opacity	ความทึบของการซ้อนทับ
+	Exit Quick Mask	ออกจาก Quick Mask
+	Enable Layer Mask	เปิดใช้งานเลเยอร์มาสก์
+	Disable Layer Mask	ปิดการใช้งานเลเยอร์มาสก์
+	Delete Layer Mask	ลบเลเยอร์มาสก์
+	Layer Mask Display Options…	ตัวเลือกการแสดงเลเยอร์มาสก์…
+	New Channel…	ช่องใหม่…
+	New Spot Channel…	ช่องสปอตใหม่…
+	Split Channels	แยกช่อง
+	Merge Channels…	รวมช่อง…
+	New selection	การคัดเลือกใหม่
+	Add to selection	เพิ่มในส่วนที่เลือก
+	Subtract from selection	ตัดออกจากส่วนที่เลือก
+	Intersect with selection	เฉพาะส่วนที่ซ้อนกับส่วนที่เลือก
+	Selection outline	เส้นรอบส่วนที่เลือก
+	Move Selection	ย้ายส่วนที่เลือก
+	Color Range	ช่วงสี
+	Localized Color Clusters	กลุ่มสีที่มีการแปล
+	Fuzziness	ความคลุมเครือ
+	Range	ช่วง
+	Shadows up to	ส่วนมืดถึง
+	Highlights from	ส่วนสว่างตั้งแต่
+	Midtones from	ส่วนกลางตั้งแต่
+	Midtones to	ส่วนกลางถึง
+	Color Range preview	การแสดงตัวอย่างช่วงสี
+	Eyedropper	ยาหยอดตา
+	Add to Sample	เพิ่มลงในตัวอย่าง
+	Subtract from Sample	ลบออกจากตัวอย่าง
+	{n} sample	{n} จุดตัวอย่าง
+	{n} samples	{n} จุดตัวอย่าง
+	{added}, {removed} subtracted	{added}, {removed} ลบแล้ว
+	Clear Samples	ล้างตัวอย่าง
+	Selection Preview	ตัวอย่างส่วนที่เลือก
+	Sampled Colors	สีตัวอย่าง
+	Cyans	สีฟ้า
+	Skin Tones	โทนผิว
+	Out Of Gamut	ออกจากขอบเขต
+	Vanishing Point	จุดที่หายไป
+	Diameter	เส้นผ่านศูนย์กลาง
+	Aligned	จัดตำแหน่ง
+	Grid Size	ขนาดกริด
+	Paste	วาง
+	top-left corner	มุมซ้ายบน
+	top-right corner	มุมขวาบน
+	bottom-right corner	มุมขวาล่าง
+	bottom-left corner	มุมซ้ายล่าง
+	Planes	ระนาบ
+	Alt-click a plane to set the clone source	คลิก Alt บนระนาบเพื่อตั้งค่าแหล่งที่มาของโคลน
+	Too many clone strokes: apply Vanishing Point first	มีจังหวะโคลนมากเกินไป: ใช้ Vanishing Point ก่อน
+	Clone Stamp	โคลนแสตมป์
+	Corner {n}	มุม {n}
+	Histogram	ฮิสโตแกรม
+	Input Levels	ระดับอินพุต
+	Output Levels	ระดับเอาท์พุท
+	Input black	ดำขาเข้า
+	Gamma	แกมมา
+	Input white	ขาวขาเข้า
+	Output black	ดำขาออก
+	Output white	ขาวขาออก
+	RGB	RGB
+	Levels	ระดับ
+	Curves	เส้นโค้ง
+	Eyedroppers	หลอดดูดสี
+	Set Black Point	ตั้งค่าจุดดำ
+	Set Neutral Gray Point	ตั้งค่าจุดสีเทากลาง
+	Set White Point	ตั้งค่าจุดขาว
+	Unavailable in this color mode	ไม่พร้อมใช้งานในโหมดสีนี้
+	4x4 grid	กริด 4x4
+	10x10 grid	กริด 10x10
+	Edit points to modify the curve	แก้ไขจุดเพื่อปรับเปลี่ยนเส้นโค้ง
+	Draw to modify the curve	วาดเพื่อปรับเปลี่ยนเส้นโค้ง
+	Smooth the curve values	ปรับค่าเส้นโค้งให้เรียบ
+	Click to add a point · drag off or {key}-click or Delete to remove	คลิกเพื่อเพิ่มจุด · ลากออก หรือ {key}-คลิก หรือ ลบ เพื่อลบ
+	Drag to draw the curve · {key}-click draws a straight line	ลากเพื่อวาดเส้นโค้ง · {key}-คลิก วาดเส้นตรง
+	Brightness	ความสว่าง
+	Use Legacy	ใช้มรดก
+	Offset	เลื่อนภาพ
+	Gamma Correction	การแก้ไขแกมมา
+	Minimum: {min}, Maximum: {max}	ต่ำสุด: {min} สูงสุด: {max}
+	Threshold Level	ระดับเกณฑ์
+	Tone	โทน
+	Preserve Luminosity	รักษาความส่องสว่าง
+	Master	อาจารย์
+	Neutrals	ความเป็นกลาง
+	Hue/Saturation	ฮิว/ความอิ่มตัว
+	Lightness	ความเบา
+	Colorize	ปรับสี
+	Colorize Color	สีที่ย้อม
+	Tint Color	สีอ่อน
+	Warming Filter (85)	แผ่นฟิลเตอร์ความร้อน (85)
+	Warming Filter (LBA)	แผ่นฟิลเตอร์ความร้อน (LBA)
+	Warming Filter (81)	แผ่นฟิลเตอร์ความร้อน (81)
+	Cooling Filter (80)	ฟิลเตอร์ความเย็น (80)
+	Cooling Filter (LBB)	ฟิลเตอร์ความเย็น (LBB)
+	Cooling Filter (82)	ฟิลเตอร์ความเย็น (82)
+	Sepia	ซีเปีย
+	Deep Red	สีแดงเข้ม
+	Deep Blue	ดีพบลู
+	Deep Emerald	มรกตลึก
+	Deep Yellow	สีเหลืองเข้ม
+	Underwater	ใต้น้ำ
+	Channel Mixer	ผสมช่องสี
+	Output Channel	ช่องสีที่ออก
+	Total	รวม
+	{value}, over 100 percent	{value} เกิน 100 เปอร์เซ็นต์
+	Constant	ค่าคงที่
+	Monochrome	ขาวดำ
+	Selective Color	เลือกสี
+	Relative / Absolute	สัมพัทธ์ / สัมบูรณ์
+	Brightness/Contrast	ความสว่าง/คอนทราสต์
+	Color Balance	ความสมดุลของสี
+	Photo Filter	ฟิลเตอร์ภาพถ่าย
+	Posterize	โปสเตอร์
+	Threshold	ค่าตัดขาวดำ
+	Color Lookup	การค้นหาสี
+	Gradient options	ตัวเลือกการไล่สี
+	New gradient preset	พรีเซ็ตไล่สีใหม่
+	Edit Gradient…	แก้การไล่สี…
+	New Gradient Preset…	พรีเซ็ตไล่สีใหม่…
+	Rename Gradient…	เปลี่ยนชื่อการไล่สี…
+	Delete Gradient…	ลบการไล่สี…
+	Text Only	เฉพาะข้อความ
+	Small Thumbnail	ภาพย่อเล็ก
+	Large Thumbnail	ภาพย่อใหญ่
+	Small List	รายการเล็ก
+	Large List	รายการใหญ่
+	Append Default Gradients…	เพิ่มการไล่สีเริ่มต้น…
+	Import Gradients…	นำเข้าการไล่สี…
+	Export Selected Gradients…	ส่งออกไล่สีที่เลือก…
+	Styles	สไตล์
+	Blending Options	ตัวเลือกการผสม
+	Color Overlay	การซ้อนทับสี
+	Gradient Overlay	การซ้อนทับแบบไล่ระดับสี
+	Pattern Overlay	การซ้อนทับรูปแบบ
+	Add another {effect}	เพิ่ม{effect}อีก
+	Remove this {effect}	เอา{effect}นี้ออก
+	Move effect up	ย้ายเอฟเฟกต์ขึ้น
+	Move effect down	ย้ายเอฟเฟกต์ลง
+	Delete effect	ลบเอฟเฟกต์
+	New Style…	รูปแบบใหม่…
+	Make Default	ทำให้เป็นค่าเริ่มต้น
+	Color Picker (Layer Style Color)	เครื่องมือเลือกสี (สีสไตล์เลเยอร์)
+	Fill Opacity	เติมความทึบ
+	Use Global Light	ใช้ทิศทางแสงร่วม
+	Distance	ระยะทาง
+	Spread	การแผ่ขยาย
+	Choke	สำลัก
+	Contour	คอนทัวร์
+	Noise	สัญญาณรบกวน
+	Layer Knocks Out Drop Shadow	เลเยอร์ทำให้ Drop Shadow หลุดออกมา
+	Technique	เทคนิค
+	Overprint	พิมพ์ทับ
+	Method	วิธีการ
+	Soften	นุ่มลง
+	Altitude	ระดับความสูง
+	Gloss Contour	คอนทัวร์แบบเงา
+	Highlight Mode	โหมดไฮไลท์
+	Highlight Color	ไฮไลท์สี
+	Highlight Opacity	ไฮไลท์ความทึบ
+	Shadow Mode	โหมดเงา
+	Shadow Color	สีเงา
+	Shadow Opacity	ความทึบของเงา
+	Structure	โครงสร้าง
+	Elements	องค์ประกอบ
+	Softer	นุ่มกว่า
+	Precise	แม่นยำ
+	Edge	ขอบ
+	Inner Bevel	เอียงด้านใน
+	Outer Bevel	เอียงด้านนอก
+	Emboss	ลายนูน
+	Pillow Emboss	หมอนลายนูน
+	Chisel Hard	สิ่วฮาร์ด
+	Chisel Soft	สิ่วซอฟท์
+	Classic	คลาสสิค
+	General Blending	การผสมทั่วไป
+	Channels:	ช่องทาง:
+	Knockout	น็อคเอาท์
+	Shallow	ตื้น
+	Deep	ลึก
+	Blend Interior Effects as Group	ผสมผสานเอฟเฟกต์ภายในเป็นกลุ่ม
+	Blend Clipped Layers as Group	ผสมผสานเลเยอร์ที่ตัดเป็นกลุ่ม
+	Transparency Shapes Layer	เลเยอร์รูปร่างโปร่งใส
+	Layer Mask Hides Effects	Layer Mask ซ่อนเอฟเฟกต์
+	Vector Mask Hides Effects	เวกเตอร์มาสก์ซ่อนเอฟเฟกต์
+	Blend If:	ผสมผสานหาก:
+	This Layer	เลเยอร์นี้
+	Underlying Layer	เลเยอร์ด้านล่าง
+	Contour Editor	ตัวแก้ไขรูปร่าง
+	Anti-aliased	ต่อต้านนามแฝง
+	New…	ใหม่…
+	Load…	โหลด…
+	Save…	บันทึก…
+	Cone	กรวย
+	Cone - Inverted	กรวย - คว่ำ
+	Cove - Deep	โคฟ - ลึก
+	Cove - Shallow	โคฟ - ตื้น
+	Gaussian	เกาส์เซียน
+	Half Round	ครึ่งรอบ
+	Ring	แหวน
+	Ring - Double	แหวน-คู่
+	Rolling Slope - Descending	เนินลาด - จากมากไปน้อย
+	Rounded Steps	ขั้นตอนที่โค้งมน
+	Sawtooth 1	ฟันเลื่อย 1
+	Liquify	ทำให้เป็นของเหลว
+	Brush Tool Options	ตัวเลือกเครื่องมือแปรง
+	Pressure	ความกดดัน
+	Rate	อัตรา
+	Brush Reconstruct Options	ตัวเลือกการสร้างแปรงใหม่
+	Reconstruct	สร้างใหม่
+	Mask Options	ตัวเลือกมาสก์
+	Mask All	มาสก์ทั้งหมด
+	Invert All	สลับกลับทั้งหมด
+	View Options	ตัวเลือกมุมมอง
+	Mesh Size	ขนาดตาข่าย
+	Show Mask	โชว์มาสก์
+	Show Backdrop	แสดงฉากหลัง
+	Use	ใช้
+	All Layers	ทุกเลเยอร์
+	In Front	ข้างหน้า
+	Behind	ด้านหลัง
+	Blend	ผสมผสาน
+	Filter Gallery	แกลเลอรีฟิลเตอร์
+	Filters	ฟิลเตอร์
+	Categories	หมวดหมู่
+	Move effect layer up	ย้ายเลเยอร์เอฟเฟกต์ขึ้น
+	Move effect layer down	ย้ายเลเยอร์เอฟเฟกต์ลง
+	New effect layer	เลเยอร์เอฟเฟกต์ใหม่
+	Delete effect layer	ลบเลเยอร์เอฟเฟกต์
+	Uses the foreground and background colors.	ใช้สีพื้นหน้าและพื้นหลัง
+	Entire Image	ทั้งภาพ
+	Channel:	ช่องทาง:
+	Source:	ต้นทาง:
+	Uncached Refresh	รีเฟรชที่ไม่ถูกแคช
+	Click to refresh histogram with uncached data	คลิกเพื่อรีเฟรชฮิสโตแกรมด้วยข้อมูลที่ไม่ได้แคช
+	Statistics	สถิติ
+	Mean:	หมายถึง:
+	Std Dev:	มาตรฐานการพัฒนา:
+	Median:	ค่ามัธยฐาน:
+	Pixels:	พิกเซล:
+	Level:	ระดับ:
+	Count:	จำนวน:
+	Percentile:	เปอร์เซ็นไทล์:
+	Cache Level:	ระดับแคช:
+	Shadow Clipping Warning (U)	คำเตือนเงาตัด (U)
+	Highlight Clipping Warning (O)	คำเตือนการตัดไฮไลท์ (O)
+	No data	ไม่มีข้อมูล
+	Waveform	คลื่นเสียง
+	Parade	พาเหรด
+	Vectorscope YUV	เวกเตอร์สโคป YUV
+	Vectorscope HLS	เวกเตอร์สโคป HLS
+	Selection preview	ตัวอย่างส่วนที่เลือก
+	No selection	ไม่มีการเลือก
+	Grayscale	โทนสีเทา
+	Black Matte	สีดำด้าน
+	White Matte	สีขาวแมท
+	Quick Mask	มาสก์ด่วน
+	Help	ช่วยเหลือ
+	{app} Help	วิธีใช้ {app}
+	Keyboard Shortcuts…	คีย์ลัด…
+	Report a Bug…	แจ้งปัญหา…
+	Report an Issue…	รายงานปัญหา…
+	Check for Updates…	ตรวจหารุ่นใหม่…
+	System Info…	ข้อมูลระบบ…
+	About {app}	เกี่ยวกับ {app}
+	Main menu	เมนูหลัก
+	Automatic	อัตโนมัติ
+	Scroll ribbon left	เลื่อนริบบอนไปซ้าย
+	Scroll ribbon right	เลื่อนริบบอนไปขวา
+	Sync with System	ตามระบบ
+	Dark	มืด
+	Light Theme	ธีมสว่าง
+	Dark Theme	ธีมมืด
+	Built-in	มีมาในตัว
+	Installed	ติดตั้งแล้ว
+	{name} — Light	{name} — สว่าง
+	{name} — Dark	{name} — มืด
+	Import Theme…	นำเข้าธีม…
+	Next Mode	โหมดถัดไป
+	Appearance Settings…	การตั้งค่าลักษณะที่ปรากฏ…
+	Import keyboard shortcuts?	นำเข้าแป้นพิมพ์ลัดใช่ไหม
+	{app} found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from {app}'s. Import it?	{app} พบชุดปุ่มลัด {set} จากโปรแกรมแต่งภาพอื่นในเครื่องนี้ ต่างจากของ {app} {n} ปุ่ม นำเข้าไหม
+	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	แก้ไข › แป้นพิมพ์ลัด › รีเซ็ตทั้งหมดเป็นค่าเริ่มต้น ยกเลิกการนำเข้า
+	Import	นำเข้า
+	Don't Import	อย่านำเข้า
+	Keyboard shortcuts imported	นำเข้าแป้นพิมพ์ลัดแล้ว
+	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	ชุดแป้นพิมพ์ลัดของคุณ {set} ใช้งานอยู่ที่นี่: แป้นพิมพ์ลัด {n} แตกต่างจากค่าเริ่มต้น แก้ไข › แป้นพิมพ์ลัดจะแสดงข้อมูลเหล่านั้น รีเซ็ตทั้งหมดเป็นค่าเริ่มต้นจะเลิกทำสิ่งนี้
+	The keyboard shortcut set was not imported: {error}	ไม่ได้นำเข้าชุดแป้นพิมพ์ลัด: {error}
+	OK	ตกลง
+	Redo	ทำซ้ำ
+	Reset All…	คืนค่าทั้งหมด…
+	Restore every default shortcut in this set?	คืนคีย์ลัดเริ่มต้นทั้งหมดในชุดนี้ไหม
+	Reset All	คืนค่าทั้งหมด
+	Show:	แสดง:
+	Filter:	กรอง:
+	Search:	ค้นหา:
+	Search by key	ค้นหาจากปุ่ม
+	Match Case	ตรงตัวพิมพ์เล็กใหญ่
+	All Commands	คำสั่งทั้งหมด
+	{menu} Menu	เมนู{menu}
+	{panel} Panel	แผง{panel}
+	Fixed Keys	คีย์ตายตัว
+	With Shortcut	มีคีย์ลัด
+	Conflicts	รายการที่ชนกัน
+	No commands in this category yet	หมวดนี้ยังไม่มีคำสั่ง
+	(cycles)	(วนสลับ)
+	{label} (cycles)	{label} (วนสลับ)
+	Shares a shortcut with another command	ใช้คีย์ลัดร่วมกับคำสั่งอื่น
+	{label} (Changed)	{label} (เปลี่ยนแล้ว)
+	Hold Shortcuts	คีย์ลัดแบบกดค้าง
+	Hold delay (seconds):	เวลากดค้าง (วินาที):
+	Press a shortcut briefly to run its regular assignment. Hold the shortcut to run its Hold assignment.	กดปุ่มลัดสั้น ๆ เพื่อใช้คำสั่งปกติ กดค้างเพื่อใช้คำสั่งแบบกดค้าง
+	Hold	ค้าง
+	Add a hold shortcut to {label}	เพิ่มคีย์ลัดแบบกดค้างให้ {label}
+	Mouse	เม้าส์
+	Add a mouse shortcut to {label}	เพิ่มคีย์ลัดเมาส์ให้ {label}
+	{label}: press a mouse button	{label}: กดปุ่มเมาส์
+	Press a button…	กดปุ่ม…
+	Select a command to see and change its shortcuts	เลือกคำสั่งเพื่อดูและเปลี่ยนคีย์ลัด
+	Shortcut	คีย์ลัด
+	{chord} (Default)	{chord} (ค่าเริ่มต้น)
+	Application	โปรแกรม
+	Current shortcuts:	คีย์ลัดปัจจุบัน:
+	New shortcut:	คีย์ลัดใหม่:
+	New shortcut: {chord}	คีย์ลัดใหม่: {chord}
+	press keys	กดปุ่ม
+	{chord} (press again for a double press)	{chord} (กดซ้ำเพื่อเป็นการกดสองครั้ง)
+	Type…	ข้อความ…
+	Context:	บริบท:
+	Assign	กำหนด
+	Use Default	ใช้ค่าเริ่มต้น
+	Default: {chord}	ค่าเริ่มต้น: {chord}
+	Currently assigned to:	ตอนนี้กำหนดให้:
+	Not assigned	ยังไม่กำหนด
+	Add a shortcut to {label}	เพิ่มคีย์ลัดให้ {label}
+	Replace {chord} for {label}	แทนที่ {chord} ของ {label}
+	Remove {chord} from {label}	เอา {chord} ออกจาก {label}
+	Restore the default for {label}	คืนค่าเริ่มต้นของ {label}
+	{label}: press keys	{label}: กดปุ่ม
+	Now used by {label}	ตอนนี้ {label} ใช้อยู่
+	Categories:	หมวด:
+	Now used by {command}	ตอนนี้ใช้กับ {command}
+	Not used by any command	ไม่มีคำสั่งใดใช้
+	{label}: {chord} (Now used by {holder})	{label}: {chord} (ตอนนี้ใช้กับ {holder})
+	the shortcut has no key	ปุ่มลัดไม่มีปุ่มหลัก
+	key sequences are not supported	ยังไม่รองรับปุ่มแบบหลายจังหวะ
+	Keyboard	แป้นพิมพ์
+	Keyboard: US	แป้นพิมพ์: US
+	Keyboard: US (macOS)	แป้นพิมพ์: US (macOS)
+	Control	ตัวควบคุม
+	Option	ตัวเลือก
+	Panel or context	แผงหรือบริบท
+	Click a key to see its shortcuts	คลิกปุ่มเพื่อดูคีย์ลัดของปุ่มนั้น
+	Key: {key}	ปุ่ม: {key}
+	Assign to Selected	กำหนดให้รายการที่เลือก
+	Assign {chord} to {label}	ตั้ง {chord} ให้ {label}
+	Select a command first	เลือกคำสั่งก่อน
+	Nothing uses this key	ไม่มีคำสั่งใดใช้ปุ่มนี้
+	{chord} is used by {label}	{label} ใช้ {chord} อยู่
+	{chord} was removed from {label}	เอา {chord} ออกจาก {label} แล้ว
+	Also used by {label}	{label} ก็ใช้ด้วย
+	{chord} is reserved by the system	ระบบใช้ {chord} อยู่
+	A command can have at most {n} shortcuts	หนึ่งคำสั่งมีคีย์ลัดได้ไม่เกิน {n} ชุด
+	Too many shortcuts are assigned	ตั้งปุ่มลัดไว้มากเกินไป
+	This command is unknown	ไม่รู้จักคำสั่งนี้
+	Take It	ใช้ปุ่มนี้
+	Accept and Go to Conflict	ยอมรับแล้วไปที่ปุ่มที่ซ้ำ
+	Keep Both	เก็บไว้ทั้งสอง
+	Go to Conflict	ไปที่รายการที่ชน
+	Undo Changes	ยกเลิกการเปลี่ยนแปลง
+	Give this command the shortcut you pressed	ให้คำสั่งนี้ใช้คีย์ลัดที่กด
+	{chord} is used by {label}. Accept takes it from there.	{label} ใช้ {chord} อยู่ กดยอมรับเพื่อนำมาใช้ที่นี่แทน
+	{chord} is used by {label}. Accept keeps both.	{label} ใช้ {chord} อยู่ กดยอมรับเพื่อใช้ทั้งสองที่
+	The shortcuts changed. Try the replacement again.	คีย์ลัดเปลี่ยนไปแล้ว ลองแทนที่อีกครั้ง
+	Set:	ชุด:
+	(modified)	(แก้ไขแล้ว)
+	{set} (modified)	{set} (แก้ไขแล้ว)
+	{set} Copy	{set} สำเนา
+	Rename…	เปลี่ยนชื่อ…
+	Revert Set	คืนชุดเดิม
+	Import…	นำเข้า…
+	Export	ส่งออก
+	Export…	ส่งออก…
+	Summarize…	สรุป…
+	Create	สร้าง
+	Based on:	อิงจาก:
+	Current shortcuts	คีย์ลัดปัจจุบัน
+	Save changes to “{set}”?	บันทึกสิ่งที่แก้ใน “{set}” ไหม
+	Delete the set “{set}”?	ลบชุด “{set}” ไหม
+	Keyboard Shortcuts (JSON)	คีย์ลัด (JSON)
+	The name is empty, too long or has control characters	ชื่อว่าง ยาวเกินไป หรือมีอักขระควบคุม
+	A set with this name exists	มีชุดชื่อนี้แล้ว
+	The set was not found	ไม่พบชุดนี้
+	Built-in sets cannot be changed	แก้ชุดที่มากับโปรแกรมไม่ได้
+	There are too many sets	มีชุดมากเกินไป
+	This is not a shortcut set file	ไม่ใช่ไฟล์ชุดคีย์ลัด
+	This file is from a newer version (format {n})	ไฟล์นี้มาจากรุ่นใหม่กว่า (รูปแบบ {n})
+	The file is too large	ไฟล์ใหญ่เกินไป
+	Import “{set}”	นำเข้า “{set}”
+	Set name:	ชื่อชุด:
+	Cancel Import	ยกเลิกการนำเข้า
+	line {n}	บรรทัด {n}
+	Will change	จะเปลี่ยน
+	Not matched	ไม่ตรง
+	Approximated	ใกล้เคียง
+	Suggestions ({n})	คำแนะนำ ({n})
+	Command for {item}	คำสั่งสำหรับ {item}
+	Choose a command…	เลือกคำสั่ง…
+	no command has this name	ไม่มีคำสั่งชื่อนี้
+	more than one command fits	มีคำสั่งที่ตรงมากกว่าหนึ่ง
+	empty shortcut	ปุ่มลัดว่าง
+	the shortcut is too long	ปุ่มลัดยาวเกินไป
+	Import as New Set	นำเข้าเป็นชุดใหม่
+	Imported	นำเข้าแล้ว
+	Imported as “{set}”	นำเข้าเป็น “{set}”
+	Skipped	ข้าม
+	Taken from other commands	นำมาจากคำสั่งอื่น
+	Not changed	ไม่เปลี่ยน
+	taken by {label}	{label} ใช้อยู่แล้ว
+	reserved by the system	ระบบใช้อยู่
+	Copy Report	คัดลอกรายงาน
+	Defaults	ค่าเริ่มต้น
+	Include	รวม
+	Search entries	ค้นหารายการ
+	No equivalent	ไม่มีสิ่งที่เทียบเท่า
+	Not read	ไม่ได้อ่าน
+	Keys	ปุ่ม
+	Record a key	บันทึกปุ่ม
+	Press a key without modifiers	กดปุ่มที่ไม่ใช่ปุ่มผสม
+	No modifier	ไม่มีปุ่มร่วม
+	Cmd	คำสั่ง
+@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	มีคีย์ลัดซ้ำกัน {n} ชุด
+@plural	{n} command will change|{n} commands will change	{n} คำสั่งจะเปลี่ยน
+@plural	{n} command changed|{n} commands changed	เปลี่ยน {n} คำสั่งแล้ว
+	{title} settings	ตั้งค่า {title}
+	Previous row	แถวก่อนหน้า
+	Next row	แถวถัดไป
+	Back	กลับ
+	File view	มุมมองไฟล์
+	Window	หน้าต่าง
+	Document	เอกสาร
+	Document Tabs	แท็บเอกสาร
+	Screen Mode	โหมดหน้าจอ
+	Open…	เปิด…
+	Recent	ล่าสุด
+	Files you open show here.	ไฟล์ที่เปิดจะแสดงที่นี่
+	List	รายการ
+	Sort	จัดเรียง
+	Last Opened	เปิดล่าสุด
+	Created	สร้างเมื่อ
+	Pinned Folders	โฟลเดอร์ที่ปักหมุด
+	Pin the folders you open often.	ปักหมุดโฟลเดอร์ที่เปิดบ่อย
+	Looking for files…	กำลังหาไฟล์…
+	Folder unavailable	เปิดโฟลเดอร์ไม่ได้
+	No files	ไม่มีไฟล์
+	Show more	แสดงเพิ่ม
+	Show less	แสดงน้อยลง
+	The newest {shown} of {total}	ใหม่ล่าสุด {shown} จาก {total}
+	Unpin	เลิกปักหมุด
+	Unpin {name}	เลิกปักหมุด {name}
+	Pin Folder…	ปักหมุดโฟลเดอร์…
+	Templates	แม่แบบ
+	Recent file	ไฟล์ล่าสุด
+	Pinned folder	โฟลเดอร์ที่ปักหมุด
+	Opening {name}…	กำลังเปิด {name}…
+	Remove {name} from Recent	ลบ {name} ออกจากล่าสุด
+	File type: {type}	ชนิดไฟล์: {type}
+	Maximize	ขยายใหญ่สุด
+	Restore	กู้คืน
+	Title Bar	แถบชื่อเรื่อง
+	{title} — Edited	{title} — แก้ไขแล้ว
+	Theme installed	ติดตั้งธีมแล้ว
+	“{name}” is already installed.	ติดตั้ง “{name}” ไว้แล้ว
+	Use in {app}	ใช้ใน {app}
+	Theme not installed	ไม่ได้ติดตั้งธีม
+	Remove “{name}”?	เอา “{name}” ออกไหม
+	“{name}” can't be removed	เอา “{name}” ออกไม่ได้
+	All Apps	ทุกโปรแกรม
+	these settings	การตั้งค่าเหล่านี้
+	{list} and {last}	{list} และ {last}
+	Save As	บันทึกเป็น
+	Choose a Folder	เลือกโฟลเดอร์
+	Choose	เลือก
+	Folder path	ตำแหน่งโฟลเดอร์
+	Files and folders	ไฟล์และโฟลเดอร์
+	File name	ชื่อไฟล์
+	File type	ชนิดไฟล์
+	All files	ไฟล์ทั้งหมด
+	Reading the folder…	กำลังอ่านโฟลเดอร์…
+	No items to show.	ไม่มีรายการ
+	This folder can't be read: {error}	อ่านโฟลเดอร์นี้ไม่ได้: {error}
+	{name} wasn't found.	ไม่พบ {name}
+	Showing the first {count} items.	แสดง {count} รายการแรก
+	The file was not found.	ไม่พบไฟล์
+	Frames/Second	เฟรม/วินาที
+	Decibels	เดซิเบล
+	Degrees	องศา
+	Points	จุด
+	Times	เวลา
+	Inches	นิ้ว
+	Centimetres	เซนติเมตร
+	Millimetres	มิลลิเมตร
+	Picas	ไพกา
+	Pixels/Inch	พิกเซล/นิ้ว
+	Pixels/Centimetre	พิกเซล/เซนติเมตร
+	Minutes	นาที
+	Lines/Inch	เส้น/นิ้ว
+	Lines/Centimetre	เส้น/เซนติเมตร
+	Feet	ฟุต
+	Feet & Inches	ฟุตและนิ้ว
+	Yards	หลา
+	Metres	เมตร
+	Letters	ตัวอักษร
+	Per Inch	ต่อนิ้ว
+	Milliseconds	มิลลิวินาที
+	Click to sort.	คลิกเพื่อเรียง
+	Drag to move the column.	ลากเพื่อย้ายคอลัมน์
+	Drag its edge to resize it.	ลากขอบเพื่อปรับขนาด
+	Column divider	เส้นแบ่งคอลัมน์
+	Don't show again	ไม่ต้องแสดงอีก
+	Reset to default	คืนค่าเริ่มต้น
+	Reset to default: {value}	คืนเป็นค่าเริ่มต้น: {value}
+	The file is missing	ไม่พบไฟล์
+	The picture could not be read	อ่านรูปนี้ไม่ได้
+	The picture could not be made	สร้างภาพไม่ได้
+	Still rendering…	กำลังวาด…
+	The thumbnail could not be made	ทำภาพย่อไม่ได้
+	Sample Size:	ขนาดตัวอย่าง:
+	Point Sample	ตัวอย่างจุด
+	{n} by {n} Average	เฉลี่ย {n} × {n}
+	Sample:	ตัวอย่าง:
+	Current & Below	ปัจจุบันและต่ำกว่า
+	Show Sampling Ring	แสดงแหวนเก็บตัวอย่าง
+	Click to sample the foreground color  ·  {key}-click for background	คลิกเพื่อเก็บสีหน้า  ·  {key}-คลิกเพื่อเก็บสีหลัง
+	Picture	รูป
+	Pattern: {name}	ลวดลาย: {name}
+	Picture: {name}	ภาพ: {name}
+	Edit color	แก้ไขสี
+	Invalid color	สีไม่ถูกต้อง
+	Detach style	แยกจากสไตล์
+	Detach variable	แยกจากตัวแปร
+	Color styles	สไตล์สี
+	Select layers with {name}	เลือกเลเยอร์ที่ใช้ {name}
+	Remove {name}	เอา {name} ออก
+	Color Picker…	ตัวเลือกสี…
+	Recently Used Colors	สีที่ใช้ล่าสุด
+	Swatches	ตัวอย่างสี
+	Ruler Units	หน่วยไม้บรรทัด
+	No document	ไม่มีเอกสาร
+	Click to pick · Esc to cancel	คลิกเพื่อเลือก · Esc เพื่อยกเลิก
+	Scroll to zoom	เลื่อนเพื่อซูม
+	Screen capture was not allowed. Allow screen recording for this app in the system settings.	ระบบไม่ให้จับภาพหน้าจอ อนุญาตการบันทึกหน้าจอให้โปรแกรมนี้ในการตั้งค่าของระบบ
+	Screen capture is not available here.	ที่นี่จับภาพหน้าจอไม่ได้
+	No screen was captured.	ไม่ได้จับภาพหน้าจอ
+	Screen capture failed: {reason}	จับภาพหน้าจอไม่สำเร็จ: {reason}
+	Saturation and brightness	ความอิ่มสีและความสว่าง
+	{n} of {max} sample points	จุดตัวอย่าง {n} จาก {max}
+	Click to place · Alt-click or drag off-canvas to remove	คลิกเพื่อวาง · คลิก Alt หรือลากนอกแคนวาสเพื่อลบ
+	Color Swatch {n}	ตัวอย่างสี {n}
+	Swatches imported with changes	นำเข้าตัวอย่างสีแล้ว มีบางอย่างเปลี่ยนไป
+	Swatches exported with changes	ส่งออกตัวอย่างสีแล้ว มีบางอย่างเปลี่ยนไป
+	Swatches could not be imported: {reason}	นำเข้าตัวอย่างสีไม่ได้: {reason}
+	Swatches could not be exported: {reason}	ส่งออกตัวอย่างสีไม่ได้: {reason}
+	Color {n}	สี {n}
+	Hue {hue} degrees, saturation {saturation} %	สีสัน {hue} องศา ความอิ่มสี {saturation} %
+	Hue {hue} degrees, brightness {brightness} %	สีสัน {hue} องศา ความสว่าง {brightness} %
+	Rule	กฎ
+	Set base color to the current color	ตั้งสีฐานเป็นสีปัจจุบัน
+	Harmony colors	สีเข้าคู่
+	Variations	ความหลากหลาย
+	Shades	เฉดสี
+	Tints	ความอ่อนแก่ของสี
+	Cool	เจ๋ง
+	Warm	อบอุ่น
+	Muted	สีหม่น
+	Vivid	สด
+	Complementary	คู่ตรงข้าม
+	Complementary 2	คู่ตรงข้าม 2
+	Split Complementary	คู่ตรงข้ามแยก
+	Left Complement	คู่ตรงข้ามซ้าย
+	Right Complement	คู่ตรงข้ามขวา
+	Analogous	สีใกล้เคียง
+	Analogous 2	สีใกล้เคียง 2
+	Monochromatic	สีเดียว
+	Triad	สามสี
+	Triad 2	สามสี 2
+	Triad 3	สามสี 3
+	Tetrad	สี่สี
+	Tetrad 2	สี่สี 2
+	Tetrad 3	สี่สี 3
+	Compound	ผสม
+	Compound 2	ผสม 2
+	High Contrast	ตัดกันสูง
+	High Contrast 2	ตัดกันสูง 2
+	High Contrast 3	ตัดกันสูง 3
+	Pentagram	ห้าสี
+	Color Picker	เลือกสี
+	Color Picker (Foreground Color)	เครื่องมือเลือกสี (สีพื้นหน้า)
+	Color Picker (Background Color)	เครื่องมือเลือกสี (สีพื้นหลัง)
+	Add to Swatches	เพิ่มลงในตัวอย่างสี
+	Out of gamut for printing: click for the nearest printable color	พิมพ์สีนี้ไม่ได้: คลิกเพื่อใช้สีใกล้ที่สุดที่พิมพ์ได้
+	Not a web color: click for the nearest web color	ไม่ใช่สีเว็บ: คลิกเพื่อใช้สีเว็บที่ใกล้ที่สุด
+	Color Swatches	ตัวอย่างสี
+	Color Models	โมเดลสี
+	Swatch library	คลังตัวอย่างสี
+	Standard colors	สีมาตรฐาน
+	Shades of gray	เฉดสีเทา
+	Colors:	สี:
+	Theme Colors	สีของธีม
+	Standard Colors	สีมาตรฐาน
+	More Colors…	สีเพิ่มเติม…
+	Click the slide to take the colour under the pointer	คลิกบนสไลด์เพื่อเก็บสีใต้ตัวชี้
+	3D LUT File	ไฟล์ 3D LUT
+	Load 3D LUT…	โหลด 3D LUT…
+	Teal & Orange	เขียวอมฟ้าและส้ม
+	Bleach Bypass	ฟิล์มข้ามฟอก
+	Faded Film	ฟิล์มซีด
+	Cross Process	ล้างฟิล์มข้ามน้ำยา
+	Hex color	สีฐานสิบหก
+	Select Custom Color…	เลือกสีที่กำหนดเอง…
+	Embedded Profile Mismatch	โปรไฟล์ที่ฝังไม่ตรงกัน
+	Missing Profile	โปรไฟล์หายไป
+	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	เอกสาร “{name}” มีโปรไฟล์สีฝังอยู่ซึ่งไม่ตรงกับพื้นที่ทำงาน {mode} ปัจจุบัน
+	The document “{name}” does not have an embedded {mode} profile.	เอกสาร “{name}” ไม่มีโปรไฟล์ {mode} ที่ฝังอยู่
+	Working: {working}	Working: {working}
+	Use the embedded profile ({profile})	ใช้โปรไฟล์แบบฝัง ({profile})
+	Convert to the working space ({profile})	แปลงเป็นพื้นที่ทำงาน ({profile})
+	Discard the embedded profile (don't color manage)	ละทิ้งโปรไฟล์ที่ฝังไว้ (อย่าจัดการสี)
+	Leave as is (don't color manage)	ปล่อยไว้เหมือนเดิม (อย่าจัดการสี)
+	Assign working space	กำหนดพื้นที่ทำงาน
+	Assign profile:	กำหนดโปรไฟล์:
+	Remember this choice for future images	จำตัวเลือกนี้ไว้สำหรับภาพในอนาคต
+	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	เปิดพรอมต์อีกครั้งด้วย Ask On Mismatch ในแก้ไข > การตั้งค่าสี
+	Untagged {mode}	Untagged {mode}
+	Invalid {mode} profile	โปรไฟล์ {mode} ไม่ถูกต้อง
+	Unnamed {mode} profile	โปรไฟล์ {mode} ที่ไม่มีชื่อ
+	The display profile can't be read: {reason}	อ่านโปรไฟล์จอไม่ได้: {reason}
+	Hue Cube	เว้ คิวบ์
+	Brightness Cube	ลูกบาศก์ความสว่าง
+	Color Wheel	วงล้อสี
+	Grayscale Slider	ตัวเลื่อนระดับสีเทา
+	RGB Sliders	แถบเลื่อน RGB
+	HSB Sliders	สไลเดอร์ HSB
+	CMYK Sliders	แถบเลื่อน CMYK
+	Lab Sliders	แล็บสไลเดอร์
+	Web Color Sliders	ตัวเลื่อนสีของเว็บ
+	RGB Spectrum	สเปกตรัม RGB
+	CMYK Spectrum	สเปกตรัม CMYK
+	Grayscale Ramp	ทางลาดระดับสีเทา
+	Current Colors	สีปัจจุบัน
+	Color Ramp	แถบไล่สี
+	Foreground color	สีหน้า
+	Background color	สีหลัง
+	Create new swatch	สร้างตัวอย่างใหม่
+	Swap fill and stroke	สลับสีพื้นกับเส้นขอบ
+	Default fill and stroke	สีพื้นและเส้นขอบเริ่มต้น
+	Recent Colors	สีล่าสุด
+	Color stop {i} of {n}	จุดสี {i} จาก {n}
+	{location}, {hex}, opacity {opacity}	{location}, {hex}, ความทึบ {opacity}
+	Opacity stop {i} of {n}	จุดความทึบ {i} จาก {n}
+	{location}, opacity {opacity}	{location}, ความทึบ {opacity}
+	Midpoint {i}	จุดกลาง {i}
+	Opacity midpoint {i}	จุดกลางความทึบ {i}
+	Location	สถานที่
+	Delete stop	ลบจุดสี
+	Remove stop	ลบหยุด
+	Selected stop	จุดสีที่เลือก
+	Stop color	สีของจุดไล่สี
+	Color model: {model}	ระบบสี: {model}
+	Field shows	ช่องสีแสดง
+	new	ใหม่
+	current	ปัจจุบัน
+	New color	สีใหม่
+	Restore current color	คืนสีปัจจุบัน
+	Only Web Colors	เฉพาะสีเว็บเท่านั้น
+	Sample color from the screen	ดูดสีจากหน้าจอ
+	sRGB	sRGB
+	Copy RGB values	คัดลอกค่า RGB
+	Copy hex color	คัดลอกรหัสสี
+	Choose Color…	เลือกสี…
+	{channel} units	หน่วยของ {channel}
+	{min} to {max}	{min} ถึง {max}
+	Install ({size})	ติดตั้ง ({size})
+	Get Language Pack	รับชุดภาษา
+	Installing… {percent}	กำลังติดตั้ง… {percent}
+	Getting the list of languages…	กำลังโหลดรายการภาษา…
+	Couldn't turn on downloading: {error}	เปิดการดาวน์โหลดไม่ได้: {error}
+	Couldn't install: {error}	ติดตั้งไม่ได้: {error}
+	New Workspace	พื้นที่ทำงานใหม่
+	A built-in workspace has this name.	ชื่อนี้เป็นของพื้นที่ทำงานที่มากับโปรแกรม
+	A saved workspace has this name. OK replaces it.	มีพื้นที่ทำงานชื่อนี้แล้ว กดตกลงเพื่อแทนที่
+	Capture	จับภาพ
+	Panel locations are always saved in the workspace.	ตำแหน่งแผงบันทึกไปกับพื้นที่ทำงานเสมอ
+	Menus	เมนู
+	Delete Workspace	ลบพื้นที่ทำงาน
+	The current workspace can't be deleted.	ลบพื้นที่ทำงานที่ใช้อยู่ไม่ได้
+	Edit Workspaces	แก้ไขพื้นที่ทำงาน
+	Restore Original	คืนค่าเดิม
+	No properties	ไม่มีคุณสมบัติ
+	History	ประวัติ
+	No history	ไม่มีประวัติ
+	Delete Current State	ลบสภาพปัจจุบัน
+	Create New Snapshot	สร้างสแนปช็อตใหม่
+	Create New Document from Current State	สร้างเอกสารใหม่จากสภาพปัจจุบัน
+	Search commands	ค้นหาคำสั่ง
+	Search commands, tools and panels…	ค้นหาคำสั่ง เครื่องมือ และพาเนล…
+	{shown} of {n} results. Keep typing to narrow them.	{shown} จาก {n} ผลลัพธ์ พิมพ์ต่อเพื่อให้แคบลง
+@plural	{n} result|{n} results	{n} ผลลัพธ์
+	Skip Tour	ข้ามการแนะนำ
+	{n} of {total}	{n} จาก {total}
+	Thumbnail size	ขนาดภาพย่อ
+	Preset actions	คำสั่งของพรีเซ็ต
+	Preset menu	เมนูพรีเซ็ต
+	Rename Group…	เปลี่ยนชื่อกลุ่ม…
+	Delete Group	ลบกลุ่ม
+	Move to	ย้ายไปที่
+	New	ใหม่
+	New Group	กลุ่มใหม่
+@plural	{n} preset|{n} presets	{n} พรีเซ็ต
+	No presets	ไม่มีพรีเซ็ต
+	No presets match	ไม่พบพรีเซ็ตที่ตรง
+	{name} selected	เลือก {name} อยู่
+@plural	{n} preset selected|{n} presets selected	เลือก {n} พรีเซ็ต
+	Loaded {file}	โหลด {file} แล้ว
+	Saved {file}	บันทึก {file} แล้ว
+	Could not read {file}: {reason}	อ่าน {file} ไม่ได้: {reason}
+	Could not save {file}: {reason}	บันทึก {file} ไม่ได้: {reason}
+	the file was not found	ไม่พบไฟล์
+	access was denied	ไม่มีสิทธิ์เข้าถึง
+	this is not available here	ตรงนี้ใช้ไม่ได้
+	the file system reported an error	ระบบไฟล์แจ้งข้อผิดพลาด
+	Edit {name}	แก้ไข {name}
+	{name} (built-in)	{name} (มีมาในตัว)
+	A preset with this name already exists.	มีพรีเซ็ตชื่อนี้แล้ว
+	This name can't be used.	ใช้ชื่อนี้ไม่ได้
+	Manage presets	จัดการพรีเซ็ต
+	Save as New Preset…	บันทึกเป็นพรีเซ็ตใหม่…
+	Preset name	ชื่อพรีเซ็ต
+	Preset Type	ประเภทพรีเซ็ต
+	No presets of this type.	ไม่มีการตั้งค่าล่วงหน้าประเภทนี้
+	Preferences	การตั้งค่า
+	Search settings	ค้นหาการตั้งค่า
+	Search Preferences	ค้นหาการตั้งค่า
+	Clear search	ล้างการค้นหา
+	{n} match	พบ {n} รายการ
+	{n} matches	พบ {n} รายการ
+	No matching settings	ไม่มีการตั้งค่าที่ตรงกัน
+	Suggested settings	ค่าที่แนะนำ
+	{text} - see all results	{text} - ดูผลทั้งหมด
+	No results found for "{text}"	ไม่พบผลสำหรับ "{text}"
+	{setting}: {page} page	{setting}: หน้า{page}
+	These settings aren't available yet.	การตั้งค่านี้ยังใช้ไม่ได้
+	Prev	ก่อนหน้า
+	Reset Section	รีเซ็ตส่วน
+	Reset…	คืนค่า…
+	These settings can't be applied yet.	ยังใช้การตั้งค่านี้ไม่ได้
+	Setting description	คำอธิบายการตั้งค่า
+	Applies at next launch.	นำไปใช้ในการเปิดตัวครั้งถัดไป
+	These settings can't be applied: {error}	ใช้การตั้งค่านี้ไม่ได้: {error}
+	Apply to	ใช้กับ
+	Same as all apps.	เหมือนทุกโปรแกรม
+	{app} uses its own {fields}.	{app} ใช้ {fields} ของตัวเอง
+	{app} will use the same as all apps.	{app} จะใช้เหมือนทุกโปรแกรม
+	Changes go to every Craft app.	เปลี่ยนแล้วมีผลกับทุกโปรแกรม Aditech
+	{app} keeps its own {fields}.	{app} ใช้ {fields} ของตัวเอง
+	Use the Same as All Apps	ใช้เหมือนทุกโปรแกรม
+	Keep {app}'s Own	เก็บค่าของ {app} ไว้
+	{app} only	เฉพาะ {app}
+	{first} and {last}	{first} และ {last}
+	theme	ธีม
+	mode	โหมด
+	size	ขนาด
+	text size	ขนาดตัวอักษร
+	contrast	ความต่างสี
+	motion	การเคลื่อนไหว
+	Sync with system	ซิงค์กับระบบ
+	Dark now	ตอนนี้มืด
+	Light now	ตอนนี้สว่าง
+	Theme	ธีม
+	Loading installed themes…	กำลังโหลดธีมที่ติดตั้ง…
+	None installed.	ยังไม่ได้ติดตั้ง
+	You can also drop a .crafttheme file on any window.	ลากไฟล์ .crafttheme มาวางในหน้าต่างไหนก็ได้
+	Use for Light Mode Only	ใช้กับโหมดสว่างเท่านั้น
+	Use for Dark Mode Only	ใช้กับโหมดมืดเท่านั้น
+	Remove from Favorites	เอาออกจากรายการโปรด
+	Remove…	ลบ…
+	Chosen here. Choose another theme first.	กำลังใช้ธีมนี้อยู่ เลือกธีมอื่นก่อน
+	All +{n}	ทั้งหมด +{n}
+	{n} apps	{n} โปรแกรม
+	All apps	ทุกโปรแกรม
+	Used by {names}	ใช้โดย {names}
+	Compact	กะทัดรัด
+	Comfortable	โปร่งสบาย
+	UI Font Size	ขนาดตัวอักษรของหน้าจอ
+	Tiny	จิ๋ว
+	Motion	การเคลื่อนไหว
+	Reduced	ลดลง
+	Preset Categories	หมวดพรีเซ็ต
+	Blank Document Presets	พรีเซ็ตเอกสารเปล่า
+	Saved Presets	พรีเซ็ตที่บันทึกไว้
+	Saved	บันทึกแล้ว
+	Photo	รูป
+	Print	พิมพ์
+	Art & Illustration	ศิลปะและภาพประกอบ
+	Web	เว็บ
+	Mobile	อุปกรณ์พกพา
+	Film & Video	ภาพยนตร์และวิดีโอ
+	Clipboard	คลิปบอร์ด
+	Untitled-1	ไม่มีชื่อ-1
+	Width Unit	หน่วยความกว้าง
+	Height Unit	หน่วยความสูง
+	Resolution Unit	หน่วยความละเอียด
+	Portrait	พอร์ตเทรต
+	Landscape	วิวทิวทัศน์
+	Color Mode	โหมดสี
+	Color Profile	โปรไฟล์สี
+	Working: {name}	กำลังใช้: {name}
+	Working	ทำงาน
+	Don't Color Manage	ไม่จัดการสี
+	Background Contents	เนื้อหาพื้นหลัง
+	Advanced Options	ตัวเลือกขั้นสูง
+	Background Color	สีพื้นหลัง
+	Custom background color	สีพื้นหลังที่กำหนดเอง
+	Save Document Preset	บันทึกพรีเซ็ตเอกสาร
+	Save Preset	บันทึกพรีเซ็ต
+	Preset Name	ชื่อพรีเซ็ต
+	Saved {n}	ที่บันทึก {n}
+	No saved presets yet.	ยังไม่มีค่าที่ตั้งไว้ล่วงหน้าที่บันทึกไว้
+	At most 256 document presets can be saved	บันทึกพรีเซ็ตเอกสารได้ไม่เกิน 256 ชุด
+	Bitmap	บิตแมป
+	RGB Color	สี RGB
+	CMYK Color	สี CMYK
+	Lab Color	สี Lab
+	1 bit	1 บิต
+	8 bit	8 บิต
+	16 bit	16 บิต
+	32 bit	32 บิต
+	Pixel Aspect Ratio	อัตราส่วนพิกเซล
+	Square Pixels	พิกเซลจัตุรัส
+	D1/DV NTSC (0.91)	D1/DV NTSC (0.91)
+	D1/DV PAL (1.09)	D1/DV PAL (1.09)
+	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC ไวด์สกรีน (1.21)
+	HDV 1080/DVCPRO HD 720 (1.33)	HDV 1080/DVCPRO HD 720 (1.33)
+	D1/DV PAL Widescreen (1.46)	จอไวด์สกรีน D1/DV PAL (1.46)
+	Anamorphic 2:1 (2)	อนามอร์ฟิก 2:1 (2)
+	Blank Document Presets ({n})	พรีเซ็ตเอกสารเปล่า ({n})
+	Your Recent Items ({n})	รายการล่าสุดของคุณ ({n})
+	Preset Details	รายละเอียดพรีเซ็ต
+	Default Size	ขนาดเริ่มต้น
+	Default {app} Size	ขนาดเริ่มต้นของ {app}
+	Use:	ใช้:
+	Files	ไฟล์
+	Add Open Files	เพิ่มไฟล์เปิด
+	Sort By Name	เรียงตามชื่อ
+	Add the files to load	เพิ่มไฟล์ที่จะโหลด
+	Choose a folder to load	เลือกโฟลเดอร์ที่จะโหลด
+	About	เกี่ยวกับ
+	Contributors	ผู้ร่วมพัฒนา
+	Models	โมเดล
+	Licenses	สัญญาอนุญาต
+	License	สัญญาอนุญาต
+	Version {version}	เวอร์ชัน {version}
+	Username	ชื่อผู้ใช้
+	Display name	ชื่อที่แสดง
+	Real name	ชื่อจริง
+	Reverse the order	กลับลำดับ
+	Part of	ส่วนหนึ่งของ
+	Grab bag	คละแบบ
+	Table	ตาราง
+	No contributor data was built into this copy.	ไม่มีข้อมูลผู้ร่วมพัฒนาในโปรแกรมชุดนี้
+	No model credits were built into this copy.	ไม่มีข้อมูลเครดิตโมเดลในโปรแกรมชุดนี้
+	Name (A–Z)	ชื่อ (A–Z)
+	Merged PRs	PR ที่รวมแล้ว
+	Commits	คอมมิต
+	Lines added	บรรทัดที่เพิ่ม
+	Lines deleted	บรรทัดที่ลบ
+	Line delta	ผลต่างบรรทัด
+	Binary assets added	ไฟล์ไบนารีที่เพิ่ม
+	Binary assets removed	ไฟล์ไบนารีที่ลบ
+	First commit	คอมมิตแรก
+	Last commit	คอมมิตล่าสุด
+	PRs	PR
+	+LOC	+LOC
+	−LOC	−LOC
+	ΔLOC	ΔLOC
+	+Bin	+Bin
+	−Bin	−Bin
+	First	แรก
+	Last	สุดท้าย
+	Company	บริษัท
+	Version	เวอร์ชัน
+	% of all commits	% ของคอมมิตทั้งหมด
+	Lines +/−	บรรทัด +/−
+	Zoom in	ซูมเข้า
+	Zoom out	ซูมออก
+	Rendering preview	กำลังสร้างตัวอย่าง
+	Page {p} of {n}	หน้า {p} จาก {n}
+	Sheet {p} of {n}	แผ่น {p} จาก {n}
+	Preview: page {p} of {n}	ตัวอย่าง: หน้า {p} จาก {n}
+	Preview: sheet {p} of {n}	ตัวอย่าง: แผ่น {p} จาก {n}
+	No pages	ไม่มีหน้า
+	No sheets	ไม่มีแผ่น
+	Navigator Panel Options	ตัวเลือกแผงภาพนำทาง
+	Shadow	ส่วนมืด
+	New Guide	เส้นไกด์ใหม่
+	Edit Selected Guides	แก้ไขคำแนะนำที่เลือก
+	Light Blue	ฟ้าอ่อน
+	Light Red	สีแดงอ่อน
+	Medium Blue	ฟ้ากลาง
+	Light Gray	สีเทาอ่อน
+	Color Picker (Guides)	ตัวเลือกสี (เส้นไกด์)
+	New Guide Layout	เค้าโครงคำแนะนำใหม่
+	5 Columns, 3 Rows	5 คอลัมน์ 3 แถว
+	8 Columns	8 คอลัมน์
+	12 Columns	12 คอลัมน์
+	Selected Artboards	อาร์ตบอร์ดที่เลือก
+	Rows	แถว
+	Number	หมายเลข
+	Gutter	ช่องว่างระหว่างคอลัมน์
+	Leave empty for automatic size	เว้นว่างไว้สำหรับขนาดอัตโนมัติ
+	Margin	ขอบ
+	Center Columns	คอลัมน์กลาง
+	Clear Existing Guides	ล้างคำแนะนำที่มีอยู่
+	Invalid guide layout	รูปแบบคำแนะนำไม่ถูกต้อง
+	The columns or rows, their size and gutter must fit inside the margins.	คอลัมน์หรือแถว รวมขนาดและร่อง ต้องอยู่ภายในขอบ
+	The margins must leave space inside the target.	ขอบต้องเหลือพื้นที่ข้างใน
+	Turn on Columns, Rows or Margin.	เปิดคอลัมน์ แถว หรือขอบ
+	The layout would make too many guides.	จะเกิดเส้นไกด์มากเกินไป
+	Select an artboard or a layer inside one.	เลือกอาร์ตบอร์ดหรือเลเยอร์ในอาร์ตบอร์ด
+	Reset Panel	คืนค่าแผง
+	Report a Bug	รายงานข้อผิดพลาด
+	Performance	ประสิทธิภาพ
+	Run	เรียกใช้
+	Options…	ตัวเลือก…
+	Another entry already has this name	มีรายการอื่นใช้ชื่อนี้แล้ว
+	Export As	ส่งออกเป็น
+	File Settings	การตั้งค่าไฟล์
+	Lossless	ไม่มีการสูญเสีย
+	Image Size	ขนาดภาพ
+	Constrain Proportions	คงสัดส่วน
+	EXIF	EXIF
+	Copyright and Contact Info	ลิขสิทธิ์และข้อมูลการติดต่อ
+	Convert to sRGB	แปลงเป็น sRGB
+	Embed Color Profile	ฝังโปรไฟล์สี
+	Bits/Pixel	บิต/พิกเซล
+	Image is empty.	ภาพว่าง
+	Image will not be exported. Select item to get more details.	ภาพนี้จะไม่ถูกส่งออก เลือกรายการเพื่อดูรายละเอียด
+	Actual Pixels	พิกเซลจริง
+	ICO is limited to 256 × 256 pixels	ICO จำกัดขนาดไว้ที่ 256 × 256 พิกเซล
+	Scale must be within 1–7500 percent	สเกลต้องอยู่ระหว่าง 1–7500 เปอร์เซ็นต์
+	Export size must be within 1–300,000 pixels	ขนาดส่งออกต้องอยู่ระหว่าง 1–300,000 พิกเซล
+	Untitled	ไม่มีชื่อ
+	Scale All	สเกลทั้งหมด
+	Add a size	เพิ่มขนาด
+	Size {n}	ขนาด {n}
+	Suffix	ท้ายชื่อ
+	Suffix {n}	คำต่อท้าย {n}
+	Remove size {n}	เอาขนาด {n} ออก
+	Export Preset	ส่งออกพรีเซ็ต
+	Assets	แอสเซต
+	Select All	เลือกทั้งหมด
+	Select at least one asset to export	เลือกอย่างน้อยหนึ่งแอสเซ็ตเพื่อส่งออก
+	Random	สุ่ม
+	Unit	หน่วย
+	{name} in degrees	{name} เป็นองศา
+	{name} opacity	ความทึบของ{name}
+	{name} (missing)	{name} (หายไป)
+	Report	รายงาน
+	Password required	ต้องใช้รหัสผ่าน
+	“{name}” is protected. Enter a password to open it.	“{name}” ถูกป้องกันไว้ ป้อนรหัสผ่านเพื่อเปิด
+	Permissions password	รหัสผ่านสิทธิ์
+	“{name}” has security restrictions. Enter its permissions password to lift them.	“{name}” มีข้อจำกัดด้านความปลอดภัย ป้อนรหัสผ่านสิทธิ์เพื่อยกเลิกข้อจำกัด
+	Unlock	ปลดล็อก
+	Type Password	พิมพ์รหัสผ่าน
+	Re-type Password	พิมพ์รหัสผ่านอีกครั้ง
+	The passwords don't match.	รหัสผ่านไม่ตรงกัน
+	Password	รหัสผ่าน
+	Show password	แสดงรหัสผ่าน
+	Hide password	ซ่อนรหัสผ่าน
+	Weak	อ่อน
+	Save for Web (Legacy)	บันทึกสำหรับเว็บ (ดั้งเดิม)
+	[Unnamed]	[ไม่มีชื่อ]
+	Original	ต้นฉบับ
+	Optimized	ปรับให้เหมาะสม
+	2-Up	2 หน้าต่อแผ่น
+	4-Up	4 หน้าต่อแผ่น
+	New Preset	พรีเซ็ตใหม่
+	Color Table	ตารางสี
+	Selective	คัดเลือก
+	Adaptive	ปรับตัว
+	Restrictive (Web)	จำกัด (เว็บ)
+	Exact	แน่นอน
+	Black-White	ขาวดำ
+	No Dither	ไม่มีดิเธอร์
+	Diffusion	การแพร่กระจาย
+	Interlaced	อินเทอร์เลซ
+	Web Snap	เว็บสแนป
+	Lossy	ลดคุณภาพ
+	Progressive	ก้าวหน้า
+	Matte color	สีรองพื้น
+	Copyright	ลิขสิทธิ์
+	Constrain proportions	ล็อกสัดส่วน
+	Art Optimized	เหมาะกับงานศิลป์
+	Type Optimized	เหมาะกับตัวอักษร
+	Clip to Artboard	ตัดตามอาร์ตบอร์ด
+	HTML and Images	HTML และภาพ
+	100%	100%
+	Preview in Browser	ดูตัวอย่างในเบราว์เซอร์
+	Drag to pan · {modifier}+scroll to zoom · Double-click to fit	ลากเพื่อเลื่อน · {modifier}+ล้อเมาส์เพื่อซูม · ดับเบิลคลิกเพื่อพอดีจอ
+	Pause	หยุดชั่วคราว
+	  ·  {count} colors	  ·  {count} สี
+	Encoding	การเข้ารหัสอักขระ
+	All Slices	ชิ้นทั้งหมด
+	All User Slices	ส่วนผู้ใช้ทั้งหมด
+	Selected Slices	สไลซ์ที่เลือก
+	Save HTML and Images	บันทึก HTML และภาพ
+	Lock Colors	ล็อกสี
+	Map Colors to Transparent	ทำสีให้โปร่งใส
+	Delete Color	ลบสี
+	Color Table Menu	เมนูตารางสี
+	Order: Unsorted	ลำดับ: ไม่เรียง
+	Order: Hue	ลำดับ: สีสัน
+	Order: Luminance	ลำดับ: ความสว่าง
+	Order: Popularity	ลำดับ: ใช้บ่อย
+	Optimize to File Size…	ปรับให้ได้ขนาดไฟล์…
+	Desired File Size (K)	ขนาดไฟล์ที่ต้องการ (K)
+	Start With	เริ่มจาก
+	Current Settings	การตั้งค่าปัจจุบัน
+	Auto Select GIF/JPEG	เลือก GIF/JPEG อัตโนมัติ
+	Each Slice	ทีละสไลซ์
+	Current Slice	สไลซ์ปัจจุบัน
+	Canvas Size	ขนาดผ้าใบ
+	{size} (was {old})	{size} (เป็น {old})
+	Current Size	ขนาดปัจจุบัน
+	New Size	ขนาดใหม่
+	Width unit	หน่วยความกว้าง
+	Height unit	หน่วยความสูง
+	Resample	ตัวอย่าง
+	Resample method	วิธีปรับขนาดภาพ
+	Image Size options	ตัวเลือกขนาดภาพ
+	Scale Styles	ปรับสเกลสไตล์
+	Anchor	จุดยึด
+	Each side must be 1 to {max} pixels.	แต่ละด้านต้องอยู่ระหว่าง 1 ถึง {max} พิกเซล
+	Preserve Details	เก็บรายละเอียด
+	Bicubic Smoother (enlargement)	Bicubic Smoother (ขยาย)
+	Bicubic Sharper (reduction)	เครื่องลับ Bicubic (ลด)
+	Bicubic (smooth gradients)	Bicubic (การไล่ระดับสีเรียบ)
+	Nearest Neighbor (hard edges)	เพื่อนบ้านที่ใกล้ที่สุด (ขอบแข็ง)
+	Lanczos (sharp)	Lanczos (คม)
+	Sections	ส่วน
+	{name} (modified)	{name} (แก้ไขแล้ว)
+	Differences from the preset	ต่างจากพรีเซ็ต
+	Save PDF	บันทึก PDF
+	New PDF Preset	สร้างพรีเซ็ต PDF ใหม่
+	Compatibility	ความเข้ากันได้
+	Compression	การบีบอัด
+	Marks and Bleeds	เครื่องหมายและระยะตัดตก
+	Advanced	ขั้นสูง
+	Security	ความปลอดภัย
+	Summary	สรุป
+	Preserve editing capabilities	ให้กลับมาแก้ได้
+	Embed page thumbnails	ฝังภาพย่อหน้า
+	Optimize for fast web view	เหมาะกับดูบนเว็บ
+	View PDF after saving	เปิดดู PDF หลังบันทึก
+	Create PDF layers from layers and sublayers	สร้างเลเยอร์ PDF จากเลเยอร์และเลเยอร์ย่อย
+	Include non-printing layers	รวมเลเยอร์ที่ไม่พิมพ์
+	Color images	ภาพสี
+	Grayscale images	รูปภาพระดับสีเทา
+	Monochrome images	ภาพขาวดำ
+	Downsampling	การลดความละเอียด
+	to	ถึง
+	above	ด้านบน
+	Compress text and line art	บีบอัดข้อความและลายเส้น
+	Marks	เครื่องหมาย
+	All printer's marks	เครื่องหมายพิมพ์ทั้งหมด
+	Trim marks	เครื่องหมายตัด
+	Registration marks	เครื่องหมายทาบ
+	Color bars	แถบสีตรวจพิมพ์
+	Page information	ข้อมูลหน้า
+	Printer mark type	แบบเครื่องหมายพิมพ์
+	Trim mark weight	ความหนาเครื่องหมายตัด
+	Bleeds	ระยะตัดตก
+	Use document bleed settings	ใช้การตั้งค่าระยะตัดตกของเอกสาร
+	Color conversion	การแปลงสี
+	Document profile	โปรไฟล์เอกสาร
+	Profile inclusion	การใส่โปรไฟล์
+	[Custom]	[กำหนดเอง]
+	Save Summary…	บันทึกสรุป…
+	Output Intent	เป้าหมายการพิมพ์
+	Output intent profile	โปรไฟล์เป้าหมายการพิมพ์
+	CMYK profile in effect	โปรไฟล์ CMYK ที่ใช้อยู่
+	Output condition	เงื่อนไขการพิมพ์
+	Condition identifier	รหัสเงื่อนไข
+	Registry name	ชื่อทะเบียน
+	Mark as trapped	ระบุว่าทำแทรปแล้ว
+	Fonts	ฟอนต์
+	Subset fonts below	ฝังฟอนต์บางส่วนเมื่อต่ำกว่า
+	of characters used	ของอักขระที่ใช้
+	Convert text to outlines	แปลงข้อความเป็นเส้นโครงร่าง
+	Overprint and Transparency Flattener	พิมพ์ทับและการรวมความโปร่งใส
+	Flattener preset	พรีเซ็ตการรวมความโปร่งใส
+	PDF 1.3 files have no transparency: the preset flattens it.	ไฟล์ PDF 1.3 ไม่มีความโปร่งใส พรีเซ็ตจะรวมให้
+	High Resolution	ความละเอียดสูง
+	Medium Resolution	ความละเอียดปานกลาง
+	Low Resolution	ความละเอียดต่ำ
+	Document open password	เปิดรหัสผ่านของเอกสาร
+	Require a password to open the document	ต้องใส่รหัสผ่านเพื่อเปิดเอกสาร
+	Open password	รหัสสำหรับเปิด
+	Permissions	สิทธิ์
+	Restrict printing, editing and other tasks	จำกัดการพิมพ์ การแก้ไข และอย่างอื่น
+	Printing allowed	การพิมพ์ที่อนุญาต
+	Changes allowed	การเปลี่ยนแปลงที่อนุญาต
+	Enable copying of text, images and other content	ให้คัดลอกข้อความ ภาพ และเนื้อหาอื่นได้
+	Enable text access for screen readers	ให้โปรแกรมอ่านหน้าจออ่านข้อความได้
+	Enable plaintext metadata	ให้อ่านเมทาดาทาได้โดยไม่เข้ารหัส
+	Files of a PDF standard can't be password-protected.	ไฟล์ตามมาตรฐาน PDF ใส่รหัสผ่านไม่ได้
+	Encryption: {name} (set by Compatibility)	การเข้ารหัส: {name} (ตามความเข้ากันได้)
+	Encryption	การเข้ารหัส
+	Warnings	คำเตือน
+	None.	ไม่มี
+	{app} Default	ค่าเริ่มต้นของ {app}
+	High Quality Print	พิมพ์คุณภาพสูง
+	Press Quality	คุณภาพโรงพิมพ์
+	Smallest File Size	ไฟล์เล็กที่สุด
+	No downsampling	ไม่ลดความละเอียด
+	Average	เฉลี่ย
+	Roman	โรมัน
+	Japanese	ญี่ปุ่น
+	No conversion	ไม่แปลง
+	Convert to destination	แปลงเป็นปลายทาง
+	Convert to destination (preserve numbers)	แปลงเป็นปลายทาง (คงค่าตัวเลข)
+	Don't include profiles	ไม่ใส่โปรไฟล์
+	Include all profiles	ใส่ทุกโปรไฟล์
+	Include destination profile	ใส่โปรไฟล์ปลายทาง
+	Preserve	อนุรักษ์
+	Low resolution (150 ppi)	ความละเอียดต่ำ (150 ppi)
+	High resolution	ความละเอียดสูง
+	Inserting, deleting and rotating pages	แทรก ลบ และหมุนหน้า
+	Filling in form fields and signing	กรอกฟอร์มและเซ็นชื่อ
+	Commenting, filling in form fields and signing	ใส่ความเห็น กรอกฟอร์ม และเซ็นชื่อ
+	Any except extracting pages	ทุกอย่าง ยกเว้นการแยกหน้าออกมา
+	{standard} files can't be {version}	ไฟล์ {standard} เป็น {version} ไม่ได้
+	The open and permissions passwords must differ	รหัสสำหรับเปิดกับรหัสสิทธิ์ต้องต่างกัน
+	{field} must be {range} (got {value})	{field} ต้องเป็น {range} (ได้ {value})
+	Range `{range}` is empty	ช่วง `{range}` ว่าง
+	On	เปิด
+	Every option matches {preset}.	ทุกตัวเลือกตรงกับ {preset}
+	Permissions need a password: without one they are not applied	การจำกัดสิทธิ์ต้องมีรหัส ถ้าไม่มีจะไม่มีผล
+	JPEG Options	ตัวเลือก JPEG
+	TIFF Options	ตัวเลือก TIFF
+	Targa Options	ตัวเลือกทาร์กา
+	DDS Options	ตัวเลือก ท.บ
+	Image Options	ตัวเลือกภาพ
+	Format Options	ตัวเลือกรูปแบบ
+	Baseline ("Standard")	พื้นฐาน ("มาตรฐาน")
+	Baseline Optimized	ปรับให้เหมาะสมพื้นฐานแล้ว
+	Discard Layers and Save a Copy	ละทิ้งเลเยอร์และบันทึกสำเนา
+	Including layers will increase file size.	รวมเลเยอร์จะทำให้ขนาดไฟล์เพิ่มขึ้น
+	24 bits/pixel	24 บิต/พิกเซล
+	32 bits/pixel	32 บิต/พิกเซล
+	ZIP	ZIP
+	Save Transparency	บันทึกความโปร่งใส
+	Generate Mipmaps	สร้าง Mipmap
+	Template	แม่แบบ
+	Choose File…	เลือกไฟล์…
+	Alt-click to edit the template	Alt-คลิกเพื่อแก้แม่แบบ
+	Save Color Table…	บันทึกตารางสี…
+	Load Color Table…	โหลดตารางสี…
+	Count	จำนวน
+	Match	ให้ตรง
+	none	ไม่มี
+	Outline	เส้นขอบ
+	Values	ค่า
+	Remove Field	เอาฟิลด์ออก
+	Refresh	รีเฟรช
+	, 	, 
+	Ungroup	ยกเลิกการจัดกลุ่ม
+	Print Settings	การตั้งค่าการพิมพ์
+	Print preview image	ภาพตัวอย่างก่อนพิมพ์
+	Printer Setup	การตั้งค่าเครื่องพิมพ์
+	Print Preset	พรีเซ็ตการพิมพ์
+	{n} of {count}	{n} จาก {count}
+	Print settings	การตั้งค่าการพิมพ์
+	Printer	เครื่องพิมพ์
+	Select a printer	เลือกเครื่องพิมพ์
+	Copies	สำเนา
+	Printer default	ค่าเริ่มต้นของเครื่องพิมพ์
+	Two-sided	สองหน้า
+	One-sided	หน้าเดียว
+	Long edge	ขอบยาว
+	Short edge	ขอบสั้น
+	Print in grayscale	พิมพ์เป็นระดับสีเทา
+	Print Settings…	การตั้งค่าการพิมพ์…
+	set in Print Settings…	ตั้งค่าไว้ในการตั้งค่าการพิมพ์…
+	Setup…	การตั้งค่า…
+	Collate	เรียงชุด
+	Properties…	คุณสมบัติ…
+	Save as PDF	บันทึกเป็น PDF
+	(default)	(ค่าเริ่มต้น)
+	Finding printers…	กำลังหาเครื่องพิมพ์…
+	Search printers	ค้นหาเครื่องพิมพ์
+	No printers match.	ไม่มีเครื่องพิมพ์ที่ตรง
+	Missing Fonts	ฟอนต์ที่หาย
+@plural	{n} font used in this document is not installed.|{n} fonts used in this document are not installed.	เครื่องนี้ไม่มีฟอนต์ที่งานนี้ใช้ {n} แบบ
+	Font	ฟอนต์
+	Replace With	แทนด้วย
+	Default font	ฟอนต์เริ่มต้น
+	Replace Fonts	แทนที่ฟอนต์
+	Don't Replace	ไม่แทนที่
+	Document Fonts	ฟอนต์ในโปรเจกต์
+	font '{family}' is not installed; text may render using a fallback face	ไม่ได้ติดตั้งฟอนต์ '{family}' ข้อความอาจใช้ฟอนต์สำรอง
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	เครื่องนี้ไม่มีฟอนต์ {family} จึงแสดงด้วย {face} การขึ้นบรรทัดอาจต่างจากเครื่องที่ทำไฟล์
+	If you have the font file, add it with Add Font… at the end of this list.	ถ้ามีไฟล์ฟอนต์อยู่แล้ว เพิ่มได้ที่ "เพิ่มฟอนต์…" ท้ายรายการนี้
+	Entire Font	แบบอักษรทั้งหมด
+	Recently Used	ใช้ล่าสุด
+	Edit text to insert glyphs	แก้ข้อความเพื่อแทรกตัวอักษร
+	Loading fonts…	กำลังโหลดฟอนต์…
+	Category	หมวดหมู่
+	Glyphs	รูปอักขระ
+	Punctuation	เครื่องหมายวรรคตอน
+	Alternates for Selection	ตัวเลือกอื่นของตัวอักษรที่เลือก
+	Numbers	ตัวเลข
+	Currency	สกุลเงิน
+	Symbols	สัญลักษณ์
+	Math Symbols	สัญลักษณ์ทางคณิตศาสตร์
+	Arrows	ลูกศร
+	Latin	ละติน
+	Greek	ภาษากรีก
+	Cyrillic	ซีริลลิก
+	Letterlike Symbols	สัญลักษณ์คล้ายตัวอักษร
+	Superscripts and Subscripts	ตัวยกและตัวห้อย
+	Ornaments	เครื่องประดับ
+	Search and select fonts	ค้นหาและเลือกฟอนต์
+	Show Variable Fonts	แสดงแบบอักษรตัวแปร
+	Recently Used Fonts	ฟอนต์ที่ใช้ล่าสุด
+	All Fonts	ฟอนต์ทั้งหมด
+	{script} Fonts	ฟอนต์ {script}
+	Show favorite fonts	แสดงฟอนต์โปรด
+	Show similar fonts	แสดงฟอนต์ที่คล้ายกัน
+	Show variable fonts	แสดงฟอนต์แบบปรับได้
+	Filter by class	กรองตามประเภท
+	All Classes	ทุกประเภท
+	Filtering {filters}	กรอง {filters}
+	Variable fonts	ฟอนต์แบบปรับได้
+	Similar fonts	ฟอนต์ที่คล้ายกัน
+	Sample	เก็บสี
+	Font preview: {family}	ตัวอย่างฟอนต์: {family}
+	No matches found.	ไม่พบรายการที่ตรง
+	Favorite {row}	ชื่นชอบ {row}
+	Hide Font Classes	ซ่อนคลาสแบบอักษร
+	Show Font Classes	แสดงคลาสแบบอักษร
+	No similar fonts: that font doesn't say what it looks like.	หาฟอนต์ที่คล้ายไม่ได้ เพราะฟอนต์นี้ไม่บอกลักษณะของตัวเอง
+	No favorite fonts yet: click the star beside a font to add it.	ยังไม่มีแบบอักษรโปรด: คลิกดาวข้างแบบอักษรเพื่อเพิ่ม
+	Font information is loading.	กำลังโหลดข้อมูลฟอนต์
+	The font list is ready.	รายการฟอนต์พร้อมแล้ว
+	Serif	เซริฟ
+	Slab Serif	สแลบเซริฟ
+	Sans Serif	แซนเซอริฟ
+	Script	สคริปต์
+	Monospace	โมโนสเปซ
+	Handwritten	เขียนด้วยลายมือ
+	Blackletter	จดหมายสีดำ
+	Decorative	ตัวตกแต่ง
+	Show styles	แสดงสไตล์
+	Hide styles	ซ่อนสไตล์
+	OpenType	OpenType
+	Variable	ตัวแปร
+	Not installed	ไม่ได้ติดตั้ง
+	All Scripts	ทุกภาษา
+	East Asian	เอเชียตะวันออก
+	Thai	ไทย
+	Devanagari	เทวนาครี
+	Bengali	เบงกาลี
+	Gurmukhi	คุรมุขี
+	Gujarati	คุชราต
+	Odia	โอเดีย
+	Tamil	ทมิฬ
+	Telugu	เตลูกู
+	Kannada	กันนาดา
+	Malayalam	มลยาฬัม
+	Any Kind	ทุกชนิด
+	Font Technology	เทคโนโลยีฟอนต์
+	Font Preview Size	ขนาดตัวอย่างแบบอักษร
+	Any	อะไรก็ได้
+	Regular	ปกติ
+	Heavy	หนัก
+	Narrow	แคบ
+	Wide	กว้าง
+	Case	ตัวพิมพ์เล็กใหญ่
+	Caps Only	เฉพาะตัวใหญ่
+	Figures	ตัวเลข
+	Oldstyle	แบบเก่า
+	Similar to {family}…	คล้ายกับ {family}…
+	Similar to {family}… {filtering}	คล้ายกับ {family}… {filtering}
+	Clear Similar Fonts	ล้างฟอนต์ที่คล้ายกัน
+	Show fonts similar to {row}	แสดงฟอนต์ที่คล้ายกับ {row}
+	Slant	เอียง
+	Optical size	ขนาดตามการมอง
+	Sans serif	ไม่มีเชิง
+	Display	จอแสดงผล
+	Handwriting	ลายมือ
+	Font store	คลังฟอนต์
+	System	ระบบ
+	The download setting couldn't be saved: {error}	บันทึกการตั้งค่าดาวน์โหลดไม่ได้: {error}
+	Your system's fonts folder couldn't be updated: {error}	อัปเดตโฟลเดอร์ฟอนต์ของระบบไม่ได้: {error}
+	Download from {source}?	ดาวน์โหลดจาก {source} ไหม
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	จะดาวน์โหลด {family} ({size}) จาก {source} และตรวจทุกไฟล์ก่อนใช้
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	จะดาวน์โหลด {family} ({size}) จาก {host} ซึ่งเป็นเซิร์ฟเวอร์ของ {source} ที่คุณเพิ่มไว้ และตรวจทุกไฟล์ก่อนใช้
+	Downloads stay allowed until you turn them off.	อนุญาตให้ดาวน์โหลดไปจนกว่าจะปิด
+	Replace {family}?	แทนที่ {family} ไหม
+	{family} is already installed from {installed}. Replace it with the {source} version?	ติดตั้ง {family} จาก {installed} อยู่แล้ว แทนที่ด้วยรุ่นของ {source} ไหม
+	{family} can't be installed	ติดตั้ง {family} ไม่ได้
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	กำลังติดตั้ง {family} จาก {installed} เสร็จแล้วจึงเปลี่ยนเป็นรุ่นจาก {source} ได้
+	Font sources	แหล่งฟอนต์
+	Font list from {date}	รายการฟอนต์วันที่ {date}
+	Remove {source}	เอา {source} ออก
+	Not curated	ไม่ได้ผ่านการคัดเลือก
+	Add a source	เพิ่มแหล่ง
+	Index address	ที่อยู่ของรายการ
+	Downloading the sources…	กำลังดาวน์โหลดแหล่งฟอนต์…
+	Update sources	อัปเดตแหล่งฟอนต์
+	Allow downloads to update	อนุญาตให้ดาวน์โหลดเพื่ออัปเดต
+	Unavailable	ใช้ไม่ได้
+	Preview of {family} unavailable	ดูตัวอย่าง {family} ไม่ได้
+	Designed by {designer}	ออกแบบโดย {designer}
+	Installing	กำลังติดตั้ง
+	Removing	กำลังเอาออก
+	Downloading	กำลังดาวน์โหลด
+	Updating system fonts	กำลังอัปเดตฟอนต์ของระบบ
+	Installed on this system	ติดตั้งในระบบนี้แล้ว
+	Install all	ติดตั้งทั้งหมด
+	More install all options	ตัวเลือกติดตั้งทั้งหมดเพิ่มเติม
+	Install for all apps	ติดตั้งให้ทุกโปรแกรม
+	Available to all apps	ใช้ได้ทุกโปรแกรม
+	Make available to all apps	ให้ใช้ได้ทุกโปรแกรม
+	Couldn't copy to your system's fonts folder: {error}	คัดลอกไปโฟลเดอร์ฟอนต์ของระบบไม่ได้: {error}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	ไม่ได้คัดลอกไปโฟลเดอร์ฟอนต์ของระบบ เพราะ {file} ใช้ชื่อฟอนต์ {name} อยู่แล้ว
+	Not copied to your system's fonts folder: {file} is in the way	ไม่ได้คัดลอกไปโฟลเดอร์ฟอนต์ของระบบ เพราะมี {file} ขวางอยู่
+	Remove all	เอาออกทั้งหมด
+	Install	ติดตั้ง
+	Upstream: {url}	ต้นทาง: {url}
+	Show licence text	แสดงข้อความสัญญาอนุญาต
+	Show notice	แสดงประกาศ
+	Licence text	ข้อความสัญญาอนุญาต
+	Notice	ประกาศ
+	Install {style}	ติดตั้ง {style}
+	Remove {style}	เอา {style} ออก
+	{size} download	ดาวน์โหลด {size}
+	Preview downloads this font ({size}) for this session without installing it.	ดูตัวอย่างจะดาวน์โหลดฟอนต์นี้ ({size}) มาใช้ชั่วคราวโดยไม่ติดตั้ง
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	ตระกูลนี้มาจากแหล่งที่คุณเพิ่มเอง ({url}) ไม่มีใครตรวจฟอนต์หรือสัญญาอนุญาตให้
+	Couldn't install	ติดตั้งไม่ได้
+	Couldn't remove	เอาออกไม่ได้
+	Couldn't download	ดาวน์โหลดไม่ได้
+	Couldn't update system fonts	ปรับฟอนต์ของระบบไม่ได้
+	System fonts are removed with your system's own font tools.	ลบฟอนต์ของระบบได้ด้วยเครื่องมือฟอนต์ของระบบเอง
+	Remove it with your system's font tools	ลบด้วยเครื่องมือฟอนต์ของระบบ
+	Designer	ผู้ออกแบบ
+	Licence	สัญญาอนุญาต
+	Download size	ขนาดดาวน์โหลด
+	Scripts	สคริปต์
+	No styles	ไม่มีสไตล์
+	Languages · {n}	ภาษา · {n}
+	{list} and {n} more	{list} และอีก {n}
+	{what} {percent}	{what} {percent}
+	{what}…	{what}…
+	Browse	เรียกดู
+	Search fonts by name	ค้นหาฟอนต์ตามชื่อ
+	Search installed fonts	ค้นหาฟอนต์ที่ติดตั้ง
+	Allow downloads	อนุญาตให้ดาวน์โหลด
+	From each font's source, only when you install or preview a font.	จากแหล่งของแต่ละฟอนต์ เฉพาะตอนติดตั้งหรือดูตัวอย่าง
+	System fonts	ฟอนต์ของระบบ
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	ถ้าปิด: ปุ่มติดตั้งจะคัดลอกฟอนต์ไปโฟลเดอร์ฟอนต์ของระบบให้ทุกโปรแกรมใช้ด้วย ฟอนต์ที่ติดตั้งไว้แล้วใช้ค่าเดิมของตัวเอง
+	All categories	ทุกหมวด
+	Any language	ทุกภาษา
+	Any script	ทุกระบบอักษร
+	All sources	ทุกแหล่ง
+	All fonts	ทุกฟอนต์
+	Clear filters	ล้างตัวกรอง
+	Sentence	ประโยค
+	Alphabet	ตัวอักษร
+	Numerals	ตัวเลข
+	Sample text	ข้อความตัวอย่าง
+	Downloads are off	ปิดการดาวน์โหลดอยู่
+	Nothing is installed until you allow downloads.	จะไม่ติดตั้งอะไรจนกว่าจะอนุญาตให้ดาวน์โหลด
+	Font previews are unavailable	ดูตัวอย่างฟอนต์ไม่ได้
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	ติดต่อเซิร์ฟเวอร์ตัวอย่าง {server} ไม่ได้: {error} ตรวจที่อยู่ที่ ตั้งค่า → ขั้นสูง
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ฟอนต์ที่ยังไม่ติดตั้งจะแสดงตัวอย่างเมื่อกดดู ไม่ดาวน์โหลดอะไรจนกว่าจะอนุญาต
+	Families	ตระกูล
+	No fonts match	ไม่มีฟอนต์ที่ตรง
+	Try another name, or fewer filters.	ลองชื่ออื่น หรือลดตัวกรอง
+	Clear search and filters	ล้างคำค้นและตัวกรอง
+	The font indexes can't be read: {error}	อ่านดัชนีฟอนต์ไม่ได้: {error}
+	{source}: {error}	{source}: {error}
+	Couldn't check for a newer font list. Showing the list from {date}.	ตรวจรายการฟอนต์ใหม่ไม่ได้ กำลังแสดงรายการของวันที่ {date}
+	Couldn't check for a newer font list. Showing the built-in list.	ตรวจรายการฟอนต์ใหม่ไม่ได้ กำลังแสดงรายการที่มากับโปรแกรม
+	Looking for installed fonts…	กำลังหาฟอนต์ที่ติดตั้ง…
+	No installed fonts match	ไม่มีฟอนต์ที่ติดตั้งที่ตรง
+	Try another name.	ลองชื่ออื่น
+	{what} {percent} %	{what} {percent} %
+	Install {family}	ติดตั้ง {family}
+	More install options	ตัวเลือกการติดตั้งเพิ่มเติม
+	Preview {family}	ดูตัวอย่าง {family}
+	Remove {family}	เอา {family} ออก
+	This family comes from a source you added. Craft doesn't review it.	ตระกูลนี้มาจากแหล่งที่คุณเพิ่มเอง ไม่มีใครตรวจให้
+	Installed from {source}	ติดตั้งจาก {source}
+	The {source} family of this name is installed. Install offers to replace it.	ติดตั้งฟอนต์ชื่อนี้จาก {source} ไว้แล้ว ถ้ากดติดตั้งโปรแกรมจะถามก่อนแทนที่
+	Same name installed	มีชื่อเดียวกันติดตั้งอยู่
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	มีฟอนต์ชื่อนี้ติดตั้งไว้ในเครื่องแล้ว ให้ลบตัวนั้นใน Windows ก่อนจึงติดตั้งตัวนี้ได้
+	Selected pages	หน้าที่เลือก
+	Select pages	เลือกหน้า
+	page {n} is out of range (1–{count})	หน้า {n} อยู่นอกช่วง (1–{count})
+	Too many pages	หน้ามากเกินไป
+	Page range	ช่วงหน้า
+	All pages	ทุกหน้า
+	Current page ({page})	หน้าปัจจุบัน ({page})
+	Pages from	หน้าจาก
+	of {count}	จาก {count}
+	Even and Odd Pages	หน้าคู่และหน้าคี่
+	All pages in range	ทุกหน้าในช่วง
+	Even pages only	เฉพาะหน้าคู่
+	Odd pages only	เฉพาะหน้าคี่
+	Pasteboard	พื้นที่วางของ
+	Scroll bars	แถบเลื่อน
+	Change view	เปลี่ยนมุมมอง
+	Page {page} of {count}	หน้า {page} จาก {count}
+	Delete Artboard	ลบอาร์ตบอร์ด
+	Artboard Options	ตัวเลือกอาร์ตบอร์ด
+	Rearrange All Artboards	จัดเรียงอาร์ตบอร์ดทั้งหมดใหม่
+	Add header	เพิ่มหัวกระดาษ
+	Add footer	เพิ่มท้ายกระดาษ
+	Header	หัวกระดาษ
+	Footer	ท้ายกระดาษ
+	Left Margin	ขอบซ้าย
+	Right Margin	ขอบขวา
+	Top Margin	ขอบบน
+	Bottom Margin	ขอบล่าง
+	New Slide	สไลด์ใหม่
+@plural	{n} page|{n} pages	{n} หน้า
+	Page Setup	ตั้งค่าหน้ากระดาษ
+	Document Setup	ตั้งค่าเอกสาร
+	Margins	ระยะขอบ
+	Facing Pages	หน้าคู่
+	Number of Pages	จำนวนหน้า
+	Paper	กระดาษ
+	Paper size	ขนาดกระดาษ
+	Custom size	ขนาดกำหนดเอง
+	Vertical alignment	การจัดแนวตั้ง
+	Justified	ชิดทั้งสองข้าง
+	Document Grid	เส้นตารางเอกสาร
+	No grid	ไม่มีกริด
+	Letter	Letter
+	Legal	กฎหมาย
+	A4	A4
+	Tabloid	แท็บลอยด์
+	Envelope #10	ซองจดหมาย #10
+	Envelope DL	ซองจดหมาย DL
+	Letter - Half	Letter - ครึ่ง
+	Legal - Half	Legal - ครึ่ง
+	US Business Card	นามบัตรสหรัฐ
+	Moderate	ปานกลาง
+	Top Border	เส้นขอบบน
+	Bottom Border	เส้นขอบล่าง
+	Left Border	เส้นขอบซ้าย
+	Right Border	เส้นขอบขวา
+	Inside Horizontal Border	เส้นขอบแนวนอนด้านใน
+	Inside Vertical Border	เส้นขอบแนวตั้งด้านใน
+	All Borders	เส้นขอบทั้งหมด
+	No Border	ไม่มีเส้นขอบ
+	Outside Borders	เส้นขอบภายนอก
+	Inside Borders	เส้นขอบภายใน
+	Column Width	ความกว้างคอลัมน์
+	Vertical Alignment	การจัดแนวตั้ง
+	Merge Cells	ผสานเซลล์
+	Left to Right	ซ้ายไปขวา
+	Right to Left	ขวาไปซ้าย
+	Repeat Header Rows	ซ้ำแถวหัวตาราง

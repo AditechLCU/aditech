@@ -1,0 +1,11 @@
+[package]
+name = "ecu-obd"
+description = "OBD-II over ELM327-compatible adapters (USB, Bluetooth COM port, Wi-Fi), plus a clearly labelled simulator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-dtc.workspace = true
+thiserror.workspace = true
+serialport = { version = "4", default-features = false }

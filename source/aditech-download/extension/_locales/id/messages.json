@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Mengirim unduhan browser ke Aditech Download"
+ },
+ "link": {
+  "message": "Unduh dengan Aditech"
+ },
+ "on": {
+  "message": "Kirim unduhan ke Aditech"
+ },
+ "open": {
+  "message": "Program terbuka dan siap"
+ },
+ "closed": {
+  "message": "Program belum dibuka. Untuk sementara browser mengunduh sendiri"
+ },
+ "small": {
+  "message": "File di bawah 1 MB diunduh browser"
+ }
+}

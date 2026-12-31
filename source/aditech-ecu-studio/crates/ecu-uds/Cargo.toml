@@ -1,0 +1,10 @@
+[package]
+name = "ecu-uds"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-transport = { path = "../ecu-transport" }
+ecu-isotp = { path = "../ecu-isotp" }
+thiserror = { workspace = true }

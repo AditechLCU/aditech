@@ -1,0 +1,9 @@
+[package]
+name = "ecu-dtc"
+description = "Offline diagnostic trouble code (DTC) database and decoder"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true

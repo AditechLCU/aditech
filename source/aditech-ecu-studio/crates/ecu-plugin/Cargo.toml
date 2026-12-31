@@ -1,0 +1,13 @@
+[package]
+name = "ecu-plugin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-core = { path = "../ecu-core" }
+ecu-uds = { path = "../ecu-uds" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+zip = "9"

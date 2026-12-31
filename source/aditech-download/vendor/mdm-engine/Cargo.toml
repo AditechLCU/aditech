@@ -1,0 +1,98 @@
+[package]
+name = "mdm-engine"
+description = "MDM download engine: dynamic segmentation, workers, resume"
+version = "0.6.1"
+edition = "2024"
+rust-version = "1.98"
+license = "GPL-3.0-or-later"
+authors = ["Ahmed Nefzaoui"]
+publish = false
+
+[features]
+default = ["browser-connection"]
+# The browser-like connection for sites whose bot check refuses MDM's own (#668,
+# src/browserlike.rs). Without it a bot check's refusal stands (the browser takes the download).
+browser-connection = ["dep:wreq", "dep:wreq-util", "dep:rustls-native-certs"]
+
+[dependencies]
+wreq = { version = "=0.16.5", default-features = false, features = ["webpki-roots", "tokio-rt", "socks", "stream", "gzip", "brotli", "zstd", "deflate"], optional = true }
+wreq-util = { version = "=0.2.1", default-features = false, features = ["emulation", "emulation-compression"], optional = true }
+rustls-native-certs = { version = "0.8.5", optional = true }
+webpki-root-certs = "1.0.11"
+# Mozilla's name constraints, which webpki-root-certs' plain certificates don't carry (tls.rs).
+webpki-roots = "1.0.12"
+bytes = "1.12.1"
+craft-atomic = { git = "https://github.com/storytold/craft-libs", rev = "3eb5b528b08211844bc5c95c5a4fd169894d52ff" }
+serde_json = "1.0.154"
+futures = "0.3.34"
+percent-encoding = "2.3.2"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "stream", "system-proxy", "socks", "cookies"] }
+cookie_store = { version = "0.22.1", default-features = false }
+serde = { version = "1.0.229", features = ["derive"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["full"] }
+tokio-util = "0.7.20"
+url = { version = "2.5.8", features = ["serde"] }
+httpdate = "1.0.3"
+sha2 = "0.11.1"
+md-5 = "0.11.0"
+sha1 = "0.11.0"
+crc32fast = "1.5.3"
+# Files taken out of a ZIP on its server (src/remotezip.rs, #1775): Deflate (already in the tree).
+flate2 = "1.1.10"
+# Content codings (src/coding.rs, #2643): Brotli and Zstandard bodies decoded once they have
+# arrived (both already in the tree: the app's catalogs, the browser-like connection's wreq).
+brotli-decompressor = "6.4.0"
+zstd = { version = "0.14.3", default-features = false }
+base64 = "0.23.1"
+hex = "0.4.3"
+# Proxy auto-config scripts (src/pac.rs): QuickJS, built from C (no bindgen: its bindings come
+# with it). Only the language: no module loader, no file or OS access.
+rquickjs = { version = "0.14.0", default-features = false, features = ["std"] }
+suppaftp = { version = "12.2.1", default-features = false, features = ["tokio-rustls-aws-lc-rs", "deprecated"] }
+tokio-socks = "0.5.3"
+hickory-resolver = { version = "0.26.3", default-features = false, features = ["tokio", "tls-aws-lc-rs", "https-aws-lc-rs", "rustls-platform-verifier"] }
+socket2 = { version = "0.6.5", features = ["all"] }
+network-interface = "2.0.5"
+hyper-util = { version = "0.1.21", default-features = false, features = ["client-proxy-system"] }
+# The client's connector timed, a layer around it (src/server.rs; already in the tree).
+tower-layer = "0.3.3"
+tower-service = "0.3.3"
+# A name shortened to fit a path is cut between characters as they show (#1102; already in the tree).
+unicode-segmentation = "1.13.3"
+# hyper-util's proxy matcher takes an http::Uri (already in the tree through reqwest).
+http = "1.5.0"
+rustls = { version = "0.23.46", default-features = false, features = ["aws-lc-rs", "std", "tls12", "logging"] }
+rustls-platform-verifier = "0.7.1"
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["aws-lc-rs", "tls12", "logging"] }
+
+# The system's CA bundle on Linux and the BSDs, read once and kept (src/tls.rs `system_roots`,
+# #2640); already in the tree through rustls-platform-verifier there.
+[target.'cfg(all(unix, not(target_os = "android"), not(target_vendor = "apple")))'.dependencies]
+rustls-native-certs = "0.8.5"
+
+[target.'cfg(windows)'.dependencies]
+# Sparse part files (src/sparse.rs, D-008 amendment) and the free-space probe (src/disk.rs).
+windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Dwm", "Win32_Media_Audio", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinHttp", "Win32_Networking_WinSock", "Win32_Security_Credentials", "Win32_Security_Cryptography", "Win32_Graphics_Gdi", "Win32_Storage_FileSystem", "Win32_System_Com", "Win32_System_Console", "Win32_System_DataExchange", "Win32_System_Diagnostics_Debug", "Win32_System_Diagnostics_ToolHelp", "Win32_System_IO", "Win32_System_Ioctl", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_Pipes", "Win32_System_Power", "Win32_System_ProcessStatus", "Win32_System_Registry", "Win32_System_RemoteDesktop", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_UI_Accessibility", "Win32_UI_Controls", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+# Windows' own proxy settings for "Use system settings", without the environment's (src/net.rs, #2228);
+# the version hyper-util already reads them with.
+windows-registry = "0.6.1"
+
+# 32-bit Windows and Windows 7's builds (docs/windows-7.md): QuickJS's bindings don't come with it
+# for those targets, so they are made from its C headers as it builds (libclang, as BoringSSL's are).
+[target.'cfg(all(windows, any(target_arch = "x86", target_vendor = "win7")))'.dependencies]
+rquickjs = { version = "0.14.0", default-features = false, features = ["std", "bindgen"] }
+
+# rquickjs ships no pregenerated bindings for Android: they are generated at build time (libclang).
+[target.'cfg(target_os = "android")'.dependencies]
+rquickjs = { version = "0.14.0", default-features = false, features = ["std", "bindgen"] }
+
+[target.'cfg(unix)'.dependencies]
+# The free-space probe (src/disk.rs): statvfs and statfs, safely (already in the tree).
+rustix = { version = "1.1.6", features = ["fs"] }
+
+[target.'cfg(target_vendor = "apple")'.dependencies]
+# The free-space probe (src/disk.rs) asks for the space Finder shows, purgeable space included
+# (already in the tree through security-framework).
+core-foundation = "0.10.1"
+core-foundation-sys = "0.8.7"

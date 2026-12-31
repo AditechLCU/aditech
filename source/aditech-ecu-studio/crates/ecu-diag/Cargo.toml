@@ -1,0 +1,14 @@
+[package]
+name = "ecu-diag"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-transport = { path = "../ecu-transport" }
+ecu-isotp = { path = "../ecu-isotp" }
+ecu-uds = { path = "../ecu-uds" }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+ecu-plugin = { path = "../ecu-plugin" }

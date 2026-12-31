@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Передаёт загрузки браузера в Aditech Download"
+ },
+ "link": {
+  "message": "Скачать через Aditech"
+ },
+ "on": {
+  "message": "Отправлять загрузки в Aditech"
+ },
+ "open": {
+  "message": "Программа открыта и готова"
+ },
+ "closed": {
+  "message": "Программа закрыта. Пока скачивает сам браузер"
+ },
+ "small": {
+  "message": "Файлы меньше 1 МБ оставлять браузеру"
+ }
+}

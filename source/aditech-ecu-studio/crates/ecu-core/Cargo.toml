@@ -1,0 +1,17 @@
+[package]
+name = "ecu-core"
+description = "ECU file engine: BIN, Intel HEX and Motorola S-record images, hashes, comparison, search and checksums"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+sha2.workspace = true
+sha1.workspace = true
+md-5.workspace = true
+crc32fast.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

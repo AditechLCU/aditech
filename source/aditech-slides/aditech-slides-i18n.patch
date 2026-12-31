@@ -1,0 +1,3372 @@
+diff --git a/locales/de/deckcraft.tsv b/locales/de/deckcraft.tsv
+index 4802856..f6b36ac 100644
+--- a/locales/de/deckcraft.tsv
++++ b/locales/de/deckcraft.tsv
+@@ -35,7 +35,7 @@
+ 	4 pictures with title	4 Bilder mit Titel
+ 	A fixed copy that keeps its layout on any device	Eine feste Kopie, die ihr Layout auf jedem Gerät behält
+ 	A photo album holds at most 48 pictures or text boxes	Ein Fotoalbum enthält höchstens 48 Bilder oder Textfelder
+-	About DeckCraft	Über DeckCraft
++	About Aditech Slides	Über Aditech Slides
+ 	Accent 1	Akzent 1
+ 	Accent 2	Akzent 2
+ 	Accent 3	Akzent 3
+@@ -275,13 +275,13 @@ dash style	Dash	Strich
+ 	Date and time	Datum und Uhrzeit
+ 	Decimal	Dezimal
+ 	Decimal Tab	Dezimaltabstopp
+-	DeckCraft Presentation (*.deckcraft)	DeckCraft-Präsentation (*.deckcraft)
+-	DeckCraft can't export “{format}”	DeckCraft kann nicht als „{format}“ exportieren
+-	DeckCraft can't find “{text}”.	DeckCraft findet „{text}“ nicht.
+-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft hat keine Konten: Es gibt nichts, wofür Sie sich anmelden müssten, und Ihre Präsentationen bleiben auf Ihrem Gerät.
+-	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft druckt über eine PDF-Datei: Sie wird heruntergeladen und kann aus Ihrem Browser oder PDF-Viewer gedruckt werden.
+-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft druckt über eine PDF-Datei: Sie öffnet sich in Ihrem PDF-Viewer, dort wählen Sie den Drucker.
+-	DeckCraft's own format: everything is kept	DeckCrafts eigenes Format: alles bleibt erhalten
++	Aditech Slides Presentation (*.deckcraft)	Aditech Slides-Präsentation (*.deckcraft)
++	Aditech Slides can't export “{format}”	Aditech Slides kann nicht als „{format}“ exportieren
++	Aditech Slides can't find “{text}”.	Aditech Slides findet „{text}“ nicht.
++	Aditech Slides has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Aditech Slides hat keine Konten: Es gibt nichts, wofür Sie sich anmelden müssten, und Ihre Präsentationen bleiben auf Ihrem Gerät.
++	Aditech Slides prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Aditech Slides druckt über eine PDF-Datei: Sie wird heruntergeladen und kann aus Ihrem Browser oder PDF-Viewer gedruckt werden.
++	Aditech Slides prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Aditech Slides druckt über eine PDF-Datei: Sie öffnet sich in Ihrem PDF-Viewer, dort wählen Sie den Drucker.
++	Aditech Slides's own format: everything is kept	DeckCrafts eigenes Format: alles bleibt erhalten
+ 	Decorative Text	Dekorativer Text
+ 	Decorative Text style {n}	Format für dekorativen Text {n}
+ 	Decrease List Level	Listenebene verringern
+@@ -1116,3 +1116,10 @@ dash style	Dash	Strich
+ @plural	{n} Column|{n} Columns	{n} Spalte|{n} Spalten
+ @plural	{n} Slide|{n} Slides	{n} Folie|{n} Folien
+ @plural	{n} contributor|{n} contributors	{n} mitwirkende Person|{n} Mitwirkende
++	Free presentations and slide shows by Aditech, based on DeckCraft by the ArtCraft team.	Kostenlose Präsentationen von Aditech, basierend auf DeckCraft vom ArtCraft-Team.
++	New versions are on aditech-free.pages.dev. This program never goes online by itself.	Neue Versionen gibt es auf aditech-free.pages.dev. Dieses Programm geht nie von selbst online.
++	DeckCraft source code: github.com/storytold/deckcraft	Quellcode von DeckCraft: github.com/storytold/deckcraft
++	Month names are listed for Thai and English. Other languages list the numeric date and 24-hour time.	Monatsnamen gibt es für Thailändisch und Englisch. Andere Sprachen zeigen das Datum in Ziffern und die 24-Stunden-Zeit.
++	Thai digits ๑๒๓	Thailändische Ziffern ๑๒๓
++	Arabic digits 123	Arabische Ziffern 123
++	Thai	Thailändisch
+diff --git a/locales/es/deckcraft.tsv b/locales/es/deckcraft.tsv
+index c0a7e4f..bcb720b 100644
+--- a/locales/es/deckcraft.tsv
++++ b/locales/es/deckcraft.tsv
+@@ -24,7 +24,7 @@
+ 	3-D	3D
+ 	3-D Format	Formato 3D
+ 	3-D Rotation	Rotación 3D
+-	About DeckCraft	Acerca de DeckCraft
++	About Aditech Slides	Acerca de Aditech Slides
+ 	Accept	Aceptar
+ 	Accept Revision	Aceptar revisión
+ 	Accept\nAll	Aceptar\ntodo
+@@ -162,9 +162,9 @@
+ 	Date & Time	Fecha y hora
+ 	Date &\nTime	Fecha y\nhora
+ 	Date and time	Fecha y hora
+-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft no tiene cuentas: no hay nada en lo que iniciar sesión y sus presentaciones permanecen en su dispositivo.
+-	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft imprime a través de un PDF: se descarga, listo para imprimir desde su navegador o visor de PDF.
+-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft imprime a través de un PDF: se abre en su visor de PDF, donde elige la impresora.
++	Aditech Slides has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Aditech Slides no tiene cuentas: no hay nada en lo que iniciar sesión y sus presentaciones permanecen en su dispositivo.
++	Aditech Slides prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Aditech Slides imprime a través de un PDF: se descarga, listo para imprimir desde su navegador o visor de PDF.
++	Aditech Slides prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Aditech Slides imprime a través de un PDF: se abre en su visor de PDF, donde elige la impresora.
+ 	Decrease List Level	Disminuir nivel de lista
+ 	Decrease {label}	Disminuir {label}
+ 	Default tab stops (in):	Tabulaciones predeterminadas (pulg):
+@@ -672,3 +672,10 @@
+ 	Zoom to	Zoom a
+ 	{label} value	Valor {label}
+ 	{name} options	Opciones de {name}
++	Free presentations and slide shows by Aditech, based on DeckCraft by the ArtCraft team.	Presentaciones gratuitas de Aditech, basadas en DeckCraft del equipo de ArtCraft.
++	New versions are on aditech-free.pages.dev. This program never goes online by itself.	Las versiones nuevas están en aditech-free.pages.dev. Este programa nunca se conecta a internet por su cuenta.
++	DeckCraft source code: github.com/storytold/deckcraft	Código fuente de DeckCraft: github.com/storytold/deckcraft
++	Month names are listed for Thai and English. Other languages list the numeric date and 24-hour time.	Los nombres de los meses están en tailandés e inglés. Los demás idiomas muestran la fecha en cifras y la hora de 24 horas.
++	Thai digits ๑๒๓	Cifras tailandesas ๑๒๓
++	Arabic digits 123	Cifras arábigas 123
++	Thai	Tailandés
+diff --git a/locales/fr/deckcraft.tsv b/locales/fr/deckcraft.tsv
+index f2f4aef..2a51086 100644
+--- a/locales/fr/deckcraft.tsv
++++ b/locales/fr/deckcraft.tsv
+@@ -23,7 +23,7 @@
+ 	3-D	3D
+ 	3-D Format	Format 3D
+ 	3-D Rotation	Rotation 3D
+-	About DeckCraft	À propos de DeckCraft
++	About Aditech Slides	À propos de Aditech Slides
+ 	Accept	Accepter
+ 	Accept Revision	Accepter la révision
+ 	Accept\nAll	Tout\naccepter
+@@ -166,9 +166,9 @@
+ 	Date & Time	Date et heure
+ 	Date &\nTime	Date et\nheure
+ 	Date and time	Date et heure
+-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
+-	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
+-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
++	Aditech Slides has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Aditech Slides n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
++	Aditech Slides prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Aditech Slides imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
++	Aditech Slides prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Aditech Slides imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
+ 	Decrease List Level	Diminuer le niveau de la liste
+ 	Decrease {label}	Diminuer {label}
+ 	Default tab stops (in):	Tabulations par défaut (pouces) :
+@@ -670,3 +670,10 @@
+ 	Zoom to	Zoomer sur
+ 	{label} value	Valeur de {label}
+ 	{name} options	Options de {name}
++	Free presentations and slide shows by Aditech, based on DeckCraft by the ArtCraft team.	Présentations et diaporamas gratuits par Aditech, basés sur DeckCraft de l’équipe ArtCraft.
++	New versions are on aditech-free.pages.dev. This program never goes online by itself.	Les nouvelles versions sont sur aditech-free.pages.dev. Ce programme ne se connecte jamais de lui-même.
++	DeckCraft source code: github.com/storytold/deckcraft	Code source de DeckCraft : github.com/storytold/deckcraft
++	Month names are listed for Thai and English. Other languages list the numeric date and 24-hour time.	Les noms de mois existent en thaï et en anglais. Les autres langues affichent la date en chiffres et l’heure sur 24 heures.
++	Thai digits ๑๒๓	Chiffres thaïs ๑๒๓
++	Arabic digits 123	Chiffres arabes 123
++	Thai	Thaï
+diff --git a/locales/ru/deckcraft.tsv b/locales/ru/deckcraft.tsv
+index 4685b50..ef05f10 100644
+--- a/locales/ru/deckcraft.tsv
++++ b/locales/ru/deckcraft.tsv
+@@ -49,7 +49,7 @@
+ 	a dictionaries folder	папка словарей
+ 	A fixed copy that keeps its layout on any device	Неизменяемая копия, которая сохраняет разметку на любом устройстве
+ 	A photo album holds at most 48 pictures or text boxes	В фотоальбоме не больше 48 рисунков или текстовых полей
+-	About DeckCraft	О программе DeckCraft
++	About Aditech Slides	О программе Aditech Slides
+ 	Accent 1	Акцент 1
+ 	Accent 2	Акцент 2
+ 	Accent 3	Акцент 3
+@@ -321,10 +321,10 @@
+ 	Date and time	Дата и время
+ 	Decaying Wave	Затухающая волна
+ 	Decimal Tab	Табуляция по разделителю
+-	DeckCraft Presentation (*.deckcraft)	Презентация DeckCraft (*.deckcraft)
+-	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft печатает через PDF: файл скачивается, и его можно напечатать из браузера или программы просмотра PDF.
+-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft печатает через PDF: файл открывается в программе просмотра PDF, где вы выбираете принтер.
+-	DeckCraft's own format: everything is kept	Собственный формат DeckCraft: сохраняется всё
++	Aditech Slides Presentation (*.deckcraft)	Презентация Aditech Slides (*.deckcraft)
++	Aditech Slides prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Aditech Slides печатает через PDF: файл скачивается, и его можно напечатать из браузера или программы просмотра PDF.
++	Aditech Slides prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Aditech Slides печатает через PDF: файл открывается в программе просмотра PDF, где вы выбираете принтер.
++	Aditech Slides's own format: everything is kept	Собственный формат Aditech Slides: сохраняется всё
+ 	Decorative Text	Декоративный текст
+ 	Decrease List Level	Понизить уровень списка
+ 	Decrease {label}	Уменьшить: {label}
+@@ -848,7 +848,7 @@
+ 	Presentations you open show up here. Use Open to browse for one.	Здесь появляются открытые вами презентации. Чтобы найти презентацию, нажмите «Открыть».
+ 	Presented by a speaker (full screen)	Управляемый докладчиком (полный экран)
+ 	Presenter View	Режим докладчика
+-	Presenter View — DeckCraft	Режим докладчика — DeckCraft
++	Presenter View — Aditech Slides	Режим докладчика — Aditech Slides
+ 	Presenter\nView	Режим\nдокладчика
+ 	Preset gradients	Готовые градиенты
+ 	Prestige	Престиж
+@@ -1264,3 +1264,10 @@
+ 	◀ Previous	◀ Назад
+ 	◉ on	◉ вкл.
+ 	✏ on	✏ вкл.
++	Free presentations and slide shows by Aditech, based on DeckCraft by the ArtCraft team.	Бесплатные презентации от Aditech на основе DeckCraft команды ArtCraft.
++	New versions are on aditech-free.pages.dev. This program never goes online by itself.	Новые версии — на aditech-free.pages.dev. Программа никогда не выходит в интернет сама.
++	DeckCraft source code: github.com/storytold/deckcraft	Исходный код DeckCraft: github.com/storytold/deckcraft
++	Month names are listed for Thai and English. Other languages list the numeric date and 24-hour time.	Названия месяцев есть на тайском и английском. Для других языков — дата цифрами и 24-часовое время.
++	Thai digits ๑๒๓	Тайские цифры ๑๒๓
++	Arabic digits 123	Арабские цифры 123
++	Thai	Тайский
+diff --git a/locales/th/deckcraft.tsv b/locales/th/deckcraft.tsv
+new file mode 100644
+index 0000000..d4b2a24
+--- /dev/null
++++ b/locales/th/deckcraft.tsv
+@@ -0,0 +1,3199 @@
++# ไทย (th) interface catalog for DeckCraft, written for Aditech Slides by Aditech. MIT OR Apache-2.0.
++	  Fixed date (empty = update automatically):	  วันที่คงที่ (เว้นว่าง = อัปเดตอัตโนมัติ):
++	  Footer text:	  ข้อความท้ายสไลด์:
++	  Format:	  รูปแบบ:
++	  Present  	นำเสนอ  
++	 (not checked)	 (ไม่ได้ติ๊ก)
++	 (notes)	 (บันทึกย่อ)
++	 — Edited	 — แก้ไขแล้ว
++	(missing)	(ไม่พบ)
++	(no spelling suggestions)	(ไม่มีคำแนะนำตัวสะกด)
++	(no title)	(ไม่มีชื่อเรื่อง)
++	({n} slides)	({n} สไลด์)
++	+ Add	+ เพิ่ม
++	+ New Comment	+ ข้อคิดเห็นใหม่
++	+ New Slide	+ สไลด์ใหม่
++	+ Row	+ แถว
++	+ Series	+ ชุดข้อมูล
++	1 picture	1 รูป
++	1 picture with title	1 รูปพร้อมชื่อเรื่อง
++	1 slide per page	1 สไลด์ต่อหน้า
++	1.5 lines	1.5 บรรทัด
++	2 pictures	2 รูป
++	2 pictures with title	2 รูปพร้อมชื่อเรื่อง
++	2 slides per page	2 สไลด์ต่อหน้า
++	3 slides per page	3 สไลด์ต่อหน้า
++	3-D Format	รูปแบบสามมิติ
++	3-D Rotation	หมุนสามมิติ
++	4 pictures	4 รูป
++	4 pictures with title	4 รูปพร้อมชื่อเรื่อง
++	4 Point Star	ดาว 4 แฉก
++	4 slides per page	4 สไลด์ต่อหน้า
++	5 Point Star	ดาว 5 แฉก
++	6 Point Star	ดาว 6 แฉก
++	6 slides per page	6 สไลด์ต่อหน้า
++	8 Point Star	ดาว 8 แฉก
++	9 slides per page	9 สไลด์ต่อหน้า
++	[No Sound]	[ไม่มีเสียง]
++	[Stop Previous Sound]	[หยุดเสียงก่อนหน้า]
++	a dictionaries folder	โฟลเดอร์พจนานุกรม
++	A fixed copy that keeps its layout on any device	สำเนาที่หน้าตาเหมือนกันทุกเครื่อง
++	A photo album holds at most 48 pictures or text boxes	อัลบั้มรูปมีได้ไม่เกิน 48 รูปหรือกล่องข้อความ
++	A+	ก+
++	A-	ก-
++	About Aditech Slides	เกี่ยวกับ Aditech Slides
++	Accent 1	สีเน้น 1
++	Accent 2	สีเน้น 2
++	Accent 3	สีเน้น 3
++	Accent 4	สีเน้น 4
++	Accent 5	สีเน้น 5
++	Accent 6	สีเน้น 6
++	Accept All ({n})	ยอมรับทั้งหมด ({n})
++	Accept Revision	ยอมรับการแก้ไข
++	Accept\nAll	ยอมรับ\nทั้งหมด
++	Across	แนวขวาง
++	Action Button: {kind}	ปุ่มการทำงาน: {kind}
++	Action Buttons	ปุ่มการทำงาน
++	Action on click	เมื่อคลิก
++	Action on mouse over	เมื่อชี้เมาส์
++	Action Settings	ตั้งค่าการทำงาน
++	Action Settings…	ตั้งค่าการทำงาน…
++	Add a category	เพิ่มหมวดหมู่
++	Add a picture or a text box first	เพิ่มรูปหรือกล่องข้อความก่อน
++	Add a tag	เพิ่มแท็ก
++	Add a title	เพิ่มชื่อเรื่อง
++	Add a title with a picture or some text to get layout ideas.	ใส่ชื่อเรื่องพร้อมรูปหรือข้อความ แล้วจะได้ไอเดียการจัดวาง
++	Add an author	เพิ่มผู้เขียน
++	Add Animation	เพิ่มภาพเคลื่อนไหว
++	Add Assistant	เพิ่มผู้ช่วย
++	Add Horizontal Guide	เพิ่มเส้นช่วยแนวนอน
++	Add Pictures…	เพิ่มรูปภาพ…
++	Add Point	เพิ่มจุด
++	Add Section	เพิ่มส่วน
++	Add Shape Above	เพิ่มรูปร่างด้านบน
++	Add Shape After	เพิ่มรูปร่างด้านหลัง
++	Add Shape Before	เพิ่มรูปร่างด้านหน้า
++	Add Shape Below	เพิ่มรูปร่างด้านล่าง
++	Add Vertical Guide	เพิ่มเส้นช่วยแนวตั้ง
++	Add\nAnimation	เพิ่ม\nภาพเคลื่อนไหว
++	Adjust Shape	ปรับรูปร่าง
++	After Previous	หลังจากรายการก่อนหน้า
++	After text	หลังข้อความ
++	Agents use Aditech Slides without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on.	เอเจนต์ใช้ Aditech Slides ได้โดยไม่เปิดหน้าต่าง
++	Airplane	เครื่องบิน
++	Album theme	ธีมอัลบั้ม
++	Align Bottom	จัดชิดล่าง
++	Align Cell Text	จัดแนวข้อความในเซลล์
++	Align Middle	จัดกึ่งกลางแนวตั้ง
++	Align Selected Objects	จัดแนววัตถุที่เลือก
++	Align text to the bottom of the cell	จัดข้อความชิดล่างของเซลล์
++	Align text to the center of the cell	จัดข้อความกลางเซลล์
++	Align text to the top of the cell	จัดข้อความชิดบนของเซลล์
++	Align to Slide	จัดแนวกับสไลด์
++	Align Top	จัดชิดบน
++	ALL pictures black and white	ทุกรูปเป็นขาวดำ
++	All slides	ทุกสไลด์
++	All slides on	ทุกสไลด์แสดง
++	An open-source, clean-room project. Not affiliated with Microsoft.	โครงการโอเพนซอร์สที่เขียนขึ้นใหม่ทั้งหมด ไม่เกี่ยวข้องกับ Microsoft
++	Animated GIF (.gif)	GIF เคลื่อนไหว (.gif)
++	Animation Painter	คัดลอกภาพเคลื่อนไหว
++	Animation Painter (double-click to keep it on)	คัดลอกภาพเคลื่อนไหว (ดับเบิลคลิกเพื่อใช้ต่อเนื่อง)
++	Animation Pane	บานหน้าต่างภาพเคลื่อนไหว
++	Animation Styles	สไตล์ภาพเคลื่อนไหว
++	Animation\nPainter	คัดลอก\nภาพเคลื่อนไหว
++	Animation\nPane	บานหน้าต่าง\nภาพเคลื่อนไหว
++	Appear	ปรากฏ
++	Applies to this presentation's theme colours.	มีผลกับสีธีมของงานนำเสนอนี้
++	Apply Animation	ใช้ภาพเคลื่อนไหว
++	Apply Design Idea	ใช้ไอเดียออกแบบ
++	Apply only to this picture	ใช้กับรูปนี้เท่านั้น
++	Apply to	ใช้กับ
++	Apply To All	ใช้กับทั้งหมด
++	Apply\nTo All	ใช้กับ\nทั้งหมด
++	Arcs	เส้นโค้ง
++	Arrow at end	ลูกศรที่ปลาย
++	Arrow at start	ลูกศรที่ต้น
++	Arrows at both ends	ลูกศรทั้งสองข้าง
++	Art deco	อาร์ตเดโค
++	Artistic\nEffects	เอฟเฟกต์\nศิลป์
++	As One Object	เป็นวัตถุเดียว
++	As:	เป็น:
++	Audio from File…	เสียงจากไฟล์…
++	AutoCorrect as you type	แก้คำอัตโนมัติขณะพิมพ์
++	Autofit	ปรับพอดีอัตโนมัติ
++	Automatic bulleted and numbered lists	รายการหัวข้อย่อยและลำดับเลขอัตโนมัติ
++	Available formats:	รูปแบบที่มี:
++	Back (Esc)	ย้อนกลับ (Esc)
++	Back 0.25 seconds	ถอย 0.25 วินาที
++	Back or Previous	ย้อนกลับหรือก่อนหน้า
++	Background fill	สีพื้นหลัง
++	Background\nStyles	สไตล์\nพื้นหลัง
++	Balanced	สมดุล
++	Bean	ถั่ว
++	Before text	ก่อนข้อความ
++	Begin arrow	ลูกศรต้นเส้น
++	Begin size	ขนาดต้นเส้น
++	Beginning	เริ่มต้น
++	Black on	ดำบน
++	Black Pen	ปากกาดำ
++	Blank Presentation	งานนำเสนอเปล่า
++	Blinds	มู่ลี่
++	Blue Pen	ปากกาน้ำเงิน
++	Body	เนื้อความ
++	Body font	ฟอนต์เนื้อความ
++	Body sample  {font}	ตัวอย่างเนื้อความ  {font}
++	Body:	เนื้อความ:
++	Bold Flash	กะพริบหนา
++	Bottom bevel	ขอบนูนล่าง
++	Bounce	เด้ง
++	Bounce Left	เด้งซ้าย
++	Bounce Right	เด้งขวา
++	Box and Whisker	กล่องและหนวด
++	Brick Scene	ฉากอิฐ
++	Briefing	บรีฟงาน
++	Bright room	ห้องสว่าง
++	Brightness {pct}	ความสว่าง {pct}
++	Brightness {pct}%	ความสว่าง {pct}%
++	Bring\nForward	นำมา\nข้างหน้า
++	Browse for Themes needs the desktop app for now	การเลือกไฟล์ธีมต้องใช้โปรแกรมบนเครื่อง
++	Browse for Themes…	เลือกไฟล์ธีม…
++	Browsed at a kiosk (full screen)	แสดงที่ตู้คีออสก์ (เต็มจอ)
++	Browsed by an individual (window)	ดูทีละคน (ในหน้าต่าง)
++	Bulleted	หัวข้อย่อย
++	Bullets and Numbering	หัวข้อย่อยและลำดับเลข
++	Bullets and Numbering…	หัวข้อย่อยและลำดับเลข…
++	By	ทีละ
++	By Paragraph	ทีละย่อหน้า
++	Cameo	คามิโอ
++	Camera	กล้อง
++	Camera capture is not available yet	ยังถ่ายจากกล้องไม่ได้
++	Canvas scroll bars	แถบเลื่อนของพื้นที่ทำงาน
++	Captions under pictures	คำบรรยายใต้รูป
++	Cartoon	การ์ตูน
++	Center Tab	แท็บกึ่งกลาง
++	Change Spelling	เปลี่ยนตัวสะกด
++	Character spacing must be a number	ระยะห่างอักขระต้องเป็นตัวเลข
++	Chart cell	เซลล์แผนภูมิ
++	Chart Data	ข้อมูลแผนภูมิ
++	Chart Elements	องค์ประกอบแผนภูมิ
++	Chart…	แผนภูมิ…
++	Check for Issues	ตรวจหาปัญหา
++	Chilly	เย็นเฉียบ
++	Chime	ระฆังกริ๊ง
++	Choose a body font.	เลือกฟอนต์เนื้อความ
++	Choose a Diagram Graphic	เลือกกราฟิกแผนภาพ
++	Choose a font	เลือกฟอนต์
++	Choose a heading font.	เลือกฟอนต์หัวเรื่อง
++	Choose a slide to show it, or press G to return.	เลือกสไลด์ที่จะแสดง หรือกด G เพื่อกลับ
++	Choose a SmartArt Graphic	เลือกกราฟิก SmartArt
++	Choose where to save	เลือกที่บันทึก
++	Choosing a presentation to reuse needs the desktop app	การเลือกงานนำเสนอมาใช้ซ้ำต้องใช้โปรแกรมบนเครื่อง
++	Choosing a sound file needs the desktop app	การเลือกไฟล์เสียงต้องใช้โปรแกรมบนเครื่อง
++	Clear the tab at {pos}	ล้างแท็บที่ {pos}
++	Click	คลิก
++	Click a colour in the picture to make it transparent	คลิกสีในรูปเพื่อทำให้โปร่งใส
++	Click a symbol to insert it at the insertion point.	คลิกสัญลักษณ์เพื่อแทรกที่เคอร์เซอร์
++	Click icon to add chart	คลิกไอคอนเพื่อเพิ่มแผนภูมิ
++	Click icon to add media	คลิกไอคอนเพื่อเพิ่มสื่อ
++	Click icon to add picture	คลิกไอคอนเพื่อเพิ่มรูปภาพ
++	Click icon to add SmartArt graphic	คลิกไอคอนเพื่อเพิ่มกราฟิก SmartArt
++	Click icon to add table	คลิกไอคอนเพื่อเพิ่มตาราง
++	Click the preview to zoom.	คลิกตัวอย่างเพื่อซูม
++	Click the slide to take the colour under the pointer	คลิกบนสไลด์เพื่อเก็บสีใต้ตัวชี้
++	Click the slide to zoom in. Esc cancels.	คลิกบนสไลด์เพื่อซูมเข้า กด Esc เพื่อยกเลิก
++	Click to add first slide	คลิกเพื่อเพิ่มสไลด์แรก
++	Click to add notes	คลิกเพื่อเพิ่มบันทึกย่อ
++	Click to add subtitle	คลิกเพื่อเพิ่มชื่อเรื่องรอง
++	Click to add title	คลิกเพื่อเพิ่มชื่อเรื่อง
++	Click to change this one; Shift-click to change all	คลิกเพื่อเปลี่ยนอันนี้ กด Shift แล้วคลิกเพื่อเปลี่ยนทั้งหมด
++	Clock	นาฬิกา
++	Clockwise	ตามเข็มนาฬิกา
++	Close Path	ปิดเส้นทาง
++	Close\nMaster View	ปิด\nมุมมองต้นแบบ
++	Color Pulse	สีเต้น
++	Colorful Range - Accent Colors 2 to 3	หลากสี - สีเน้น 2 ถึง 3
++	Colorful Range - Accent Colors 3 to 4	หลากสี - สีเน้น 3 ถึง 4
++	Colorful Range - Accent Colors 4 to 5	หลากสี - สีเน้น 4 ถึง 5
++	Colorful Range - Accent Colors 5 to 6	หลากสี - สีเน้น 5 ถึง 6
++	Columns…	คอลัมน์…
++	Comb	หวี
++	Command Palette	ค้นหาคำสั่ง
++	Community Links	ลิงก์ชุมชน
++	Compare needs the desktop app for now	การเปรียบเทียบต้องใช้โปรแกรมบนเครื่อง
++	Compare this presentation with a revised copy from Review › Compare.	เทียบงานนำเสนอนี้กับสำเนาที่แก้แล้วได้ที่ ตรวจทาน › เปรียบเทียบ
++	Compared with {name}	เทียบกับ {name}
++	Compare…	เปรียบเทียบ…
++	Complementary Color	สีตรงข้าม
++	Compose Text	เขียนข้อความ
++	Compound type	แบบเส้นซ้อน
++	Compress	บีบอัด
++	Compression options	ตัวเลือกการบีบอัด
++	Content	เนื้อหา
++	Contrast {pct}	คอนทราสต์ {pct}
++	Contrast {pct}%	คอนทราสต์ {pct}%
++	Contrasting	ตัดกัน
++	Convert to Diagram	แปลงเป็นแผนภาพ
++	Convert to SmartArt	แปลงเป็น SmartArt
++	Convex	นูน
++	Conveyor	สายพาน
++	Cool slant	เอียงเท่
++	Copied the path	คัดลอกเส้นทางไฟล์แล้ว
++	Copy path	คัดลอกเส้นทางไฟล์
++	Copy shapes to keep their source formatting.	คัดลอกรูปร่างก่อนเพื่อวางโดยคงรูปแบบเดิม
++	Copy shapes to paste them as a picture.	คัดลอกรูปร่างก่อนเพื่อวางเป็นรูปภาพ
++	Coral Reef	Coral Reef
++	Corner Point	จุดมุม
++	Correct accidental use of cAPS LOCK key	แก้การกด cAPS LOCK ค้างโดยไม่ตั้งใจ
++	Couldn't save AutoRecover information: {error}	บันทึกข้อมูลกู้คืนอัตโนมัติไม่ได้: {error}
++	Counterclockwise	ทวนเข็มนาฬิกา
++	Cover	คลุม
++	Create a PDF Document	สร้างเอกสาร PDF
++	Create Handouts	สร้างเอกสารประกอบ
++	Create New Theme Colors	สร้างชุดสีธีมใหม่
++	Create New Theme Fonts	สร้างชุดฟอนต์ธีมใหม่
++	Create PDF Document	สร้างเอกสาร PDF
++	Crescent Moon	พระจันทร์เสี้ยว
++	Crop 10% each side	ครอบตัดด้านละ 10%
++	Crop 20% each side	ครอบตัดด้านละ 20%
++	Crop to Shape	ครอบตัดเป็นรูปร่าง
++	Crush	ขยำ
++	Curtains	ม่าน
++	Curved Segment	ส่วนโค้ง
++	Curved Square	สี่เหลี่ยมโค้ง
++	Custom character	อักขระกำหนดเอง
++	Custom character:	อักขระกำหนดเอง:
++	Custom Path	เส้นทางกำหนดเอง
++	Custom Range	ช่วงกำหนดเอง
++	Custom Show	การแสดงกำหนดเอง
++	Custom show	การแสดงกำหนดเอง
++	Custom Show 1	การแสดงกำหนดเอง 1
++	Custom Shows	การแสดงกำหนดเอง
++	Custom Show…	การแสดงกำหนดเอง…
++	Custom Slide Show	การนำเสนอสไลด์กำหนดเอง
++	Custom width	ความกว้างกำหนดเอง
++	Custom\nShow	การแสดง\nกำหนดเอง
++	Customize Colors…	ปรับแต่งสี…
++	Customize Fonts…	ปรับแต่งฟอนต์…
++	Dark appearance	หน้าจอมืด
++	Dark appearance, switch to light	หน้าจอมืด สลับเป็นสว่าง
++	Dark downward diagonal	ทแยงลงเข้ม
++	Dark horizontal	แนวนอนเข้ม
++	Dark upward diagonal	ทแยงขึ้นเข้ม
++	Dark vertical	แนวตั้งเข้ม
++	Dark\nMode	โหมด\nมืด
++	Dashed downward diagonal	ทแยงลงประ
++	Dashed horizontal	แนวนอนประ
++	Dashed upward diagonal	ทแยงขึ้นประ
++	Dashed vertical	แนวตั้งประ
++	Dashes	เส้นประ
++	Date &\nTime	วันที่และ\nเวลา
++	Date and time	วันที่และเวลา
++	Decaying Wave	คลื่นจางลง
++	Decimal Tab	แท็บทศนิยม
++	Aditech Slides	Aditech Slides
++	Aditech Slides can't export “{format}”	Aditech Slides ส่งออกเป็น “{format}” ไม่ได้
++	Aditech Slides can't find “{text}”.	Aditech Slides หา “{text}” ไม่พบ
++	Aditech Slides has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Aditech Slides ไม่มีระบบบัญชี ไม่ต้องลงชื่อเข้าใช้ งานนำเสนออยู่ในเครื่องของคุณ
++	Aditech Slides Presentation (*.deckcraft)	งานนำเสนอ Aditech Slides (*.deckcraft)
++	Aditech Slides prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Aditech Slides พิมพ์ผ่าน PDF: ไฟล์จะดาวน์โหลดให้ แล้วพิมพ์จากเบราว์เซอร์หรือโปรแกรมอ่าน PDF
++	Aditech Slides prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Aditech Slides พิมพ์ผ่าน PDF: ไฟล์จะเปิดในโปรแกรมอ่าน PDF แล้วเลือกเครื่องพิมพ์ที่นั่น
++	Aditech Slides's own format: everything is kept	รูปแบบของ Aditech Slides เอง เก็บครบทุกอย่าง
++	Decorative Text style {n}	สไตล์ข้อความตกแต่ง {n}
++	Decrease List Level	ลดระดับรายการ
++	Decrease {label}	ลด{label}
++	Default tab stops (in):	ระยะแท็บเริ่มต้น (นิ้ว):
++	Delay	หน่วงเวลา
++	Delay:	หน่วงเวลา:
++	Delete cropped areas of pictures	ลบส่วนที่ครอบตัดของรูป
++	Delete Guide	ลบเส้นช่วย
++	Delete Layout	ลบเค้าโครง
++	Delete Point	ลบจุด
++	Delete Repeated Word	ลบคำซ้ำ
++	Delete Segment	ลบส่วนเส้น
++	Delete Slide	ลบสไลด์
++	Delete Surrounding Text	ลบข้อความรอบข้าง
++	Delete Text	ลบข้อความ
++	Design Ideas	ไอเดียออกแบบ
++	Design\nIdeas	ไอเดีย\nออกแบบ
++	Diagonal brick	อิฐทแยง
++	Diagonal cross	กากบาททแยง
++	Diagonal Down Border	เส้นขอบทแยงลง
++	Diagonal Down Right	ทแยงลงขวา
++	Diagonal Up Border	เส้นขอบทแยงขึ้น
++	Diagonal Up Right	ทแยงขึ้นขวา
++	Diagram items	รายการในแผนภาพ
++	Diagram text	ข้อความในแผนภาพ
++	Diamonds From Left	เพชรจากซ้าย
++	Dictionary: {dictionary}	พจนานุกรม: {dictionary}
++	Dictionary: {name}	พจนานุกรม: {name}
++	Disappear	หายไป
++	Display drawing guides on screen	แสดงเส้นช่วยวาดบนจอ
++	Display grid on screen	แสดงเส้นตารางบนจอ
++	Dissolve In	ละลายเข้า
++	Dissolve Out	ละลายออก
++	Distance from ground	ระยะจากพื้น
++	Distribute Horizontally	กระจายแนวนอน
++	Distribute Vertically	กระจายแนวตั้ง
++	Divot	รอยบุ๋ม
++	Dk edge	ขอบเข้ม
++	Do not Autofit	ไม่ปรับพอดีอัตโนมัติ
++	Do you want to save the changes you made to {what}?	บันทึกการแก้ไขของ {what} ไหม?
++	Do you want to save the changes you made to “{name}”?	บันทึกการแก้ไขของ “{name}” ไหม?
++	Don't show on title slide	ไม่แสดงบนสไลด์ชื่อเรื่อง
++	Doors	ประตู
++	Dotted diamond	เพชรจุด
++	Dotted grid	ตารางจุด
++	Double Left	สองเท่าซ้าย
++	Double Right	สองเท่าขวา
++	Download the file	ดาวน์โหลดไฟล์
++	Downward diagonal	ทแยงลง
++	Drape	ผ้าม่านคลุม
++	Drum Roll	รัวกลอง
++	Duplicate Selected Slides	ทำซ้ำสไลด์ที่เลือก
++	Duplicate Slide	ทำซ้ำสไลด์
++	Duration handle {n}	ตัวปรับระยะเวลา {n}
++	Duration:	ระยะเวลา:
++	Dynamic Content	เนื้อหาเคลื่อนไหว
++	E-mail (96 ppi): minimise document size for sharing	อีเมล (96 ppi): ไฟล์เล็กที่สุดสำหรับส่งต่อ
++	e.g. 1-3, 5	เช่น 1-3, 5
++	Edit Alt Text…	แก้ไขข้อความแสดงแทน…
++	Edit Diagram Text	แก้ไขข้อความในแผนภาพ
++	Edit Header & Footer	แก้ไขหัวและท้ายสไลด์
++	Edit Photo Album…	แก้ไขอัลบั้มรูป…
++	Edit Points	แก้ไขจุด
++	Edit SmartArt Text	แก้ไขข้อความใน SmartArt
++	Edit the data: first row = series names, first column = categories.	แก้ข้อมูล: แถวแรก = ชื่อชุดข้อมูล คอลัมน์แรก = หมวดหมู่
++	Edit\nShape	แก้ไข\nรูปร่าง
++	Effect Options	ตัวเลือกเอฟเฟกต์
++	Effect\nOptions	ตัวเลือก\nเอฟเฟกต์
++	Email address:	ที่อยู่อีเมล:
++	Ember	Ember
++	End arrow	ลูกศรปลายเส้น
++	End of slide show	จบการนำเสนอ
++	End of slide show, click to exit.	จบการนำเสนอ คลิกเพื่อออก
++	End Review	จบการตรวจทาน
++	End Show	จบการแสดง
++	End size	ขนาดปลายเส้น
++	End trim (s):	ตัดท้าย (วินาที):
++	End\nReview	จบ\nการตรวจทาน
++	Enter a scheme name.	ใส่ชื่อชุด
++	Enter a zoom percent	ใส่เปอร์เซ็นต์การซูม
++	Entrance	เข้า
++	Evening Talk	บรรยายยามเย็น
++	Exciting	ตื่นเต้น
++	Exit Edit Points	ออกจากการแก้ไขจุด
++	Export the presentation as:	ส่งออกงานนำเสนอเป็น:
++	Exported {name}	ส่งออก {name} แล้ว
++	Extra Large (1920 px wide)	ใหญ่พิเศษ (กว้าง 1920 px)
++	Eyedropper: click the slide (Esc cancels)	หลอดดูดสี: คลิกบนสไลด์ (Esc ยกเลิก)
++	Fade in (s):	ดังขึ้นช้า ๆ (วินาที):
++	Fade out (s):	เบาลงช้า ๆ (วินาที):
++	Fall Over	ล้มลง
++	Ferris Wheel	ชิงช้าสวรรค์
++	Field Notes	บันทึกภาคสนาม
++	Fill & Line	สีเติมและเส้น
++	Filled Radar	เรดาร์แบบเติมสี
++	Find whole words only	ค้นหาทั้งคำเท่านั้น
++	First Slide	สไลด์แรก
++	First {n} slides	{n} สไลด์แรก
++@plural	First {n} slide|First {n} slides	{n} สไลด์แรก
++	Fit slide to current window	พอดีกับหน้าต่างนี้
++	Fit to slide	พอดีกับสไลด์
++	Fit to\nWindow	พอดีกับ\nหน้าต่าง
++	Float In	ลอยเข้า
++	Float Out	ลอยออก
++	Flood	สาดแสง
++	Fly In	บินเข้า
++	Fly Out	บินออก
++	Fly Through	บินทะลุ
++	Follow Path	ตามเส้นทาง
++	Follow the layout	ตามเค้าโครง
++	Font name	ชื่อฟอนต์
++	Font size must be a number	ขนาดฟอนต์ต้องเป็นตัวเลข
++	Football	ลูกฟุตบอล
++	Footers	ท้ายสไลด์
++	For rectangles and rounded rectangles	สำหรับสี่เหลี่ยมและสี่เหลี่ยมมุมมน
++	Format Background	จัดรูปแบบพื้นหลัง
++	Format Background…	จัดรูปแบบพื้นหลัง…
++	Format options	ตัวเลือกรูปแบบ
++	Format\nBackground	จัดรูปแบบ\nพื้นหลัง
++	Forward 0.25 seconds	เดินหน้า 0.25 วินาที
++	Forward or Next	ไปข้างหน้าหรือถัดไป
++	Fracture	แตกร้าว
++	Frame shape	รูปทรงกรอบ
++	Frame Slides	ใส่กรอบให้สไลด์
++	Freeform	รูปอิสระ
++	Freezing	หนาวจัด
++	From Bottom	จากล่าง
++	From bottom left	จากล่างซ้าย
++	From bottom right	จากล่างขวา
++	From Bottom-Left	จากล่างซ้าย
++	From center	จากกลาง
++	From slide:	จากสไลด์:
++	From the top-left corner of the slide	จากมุมบนซ้ายของสไลด์
++	From Top	จากบน
++	From top left	จากบนซ้าย
++	From top right	จากบนขวา
++	From\nBeginning	ตั้งแต่\nต้น
++	From\nCurrent Slide	จาก\nสไลด์นี้
++	Full Page Slides	สไลด์เต็มหน้า
++	Glitter	กลิตเตอร์
++	Go to slide {n}	ไปที่สไลด์ {n}
++	Gradient bar	แถบไล่สี
++	Gradient Range - Accent 1	ช่วงไล่สี - สีเน้น 1
++	Gradient Range - Accent 2	ช่วงไล่สี - สีเน้น 2
++	Gradient Range - Accent 3	ช่วงไล่สี - สีเน้น 3
++	Gradient Range - Accent 4	ช่วงไล่สี - สีเน้น 4
++	Gradient Range - Accent 5	ช่วงไล่สี - สีเน้น 5
++	Gradient Range - Accent 6	ช่วงไล่สี - สีเน้น 6
++	Gradient stop {n}	จุดไล่สี {n}
++	Grid and Guides	เส้นตารางและเส้นช่วย
++	Grid Options	ตัวเลือกเส้นตาราง
++	Grid Options…	ตัวเลือกเส้นตาราง…
++	Grid\nOptions	ตัวเลือก\nเส้นตาราง
++	Group Objects	จัดกลุ่มวัตถุ
++	Grow & Turn	ขยายและหมุน
++	Grow/Shrink	ขยาย/ย่อ
++	Half	ครึ่ง
++	Handout Master	ต้นแบบเอกสารประกอบ
++	Handout Placeholders	ช่องของเอกสารประกอบ
++	Handout\nMaster	ต้นแบบ\nเอกสารประกอบ
++	Handouts (1 slide per page)	เอกสารประกอบ (1 สไลด์ต่อหน้า)
++	Handouts (2 slides per page)	เอกสารประกอบ (2 สไลด์ต่อหน้า)
++	Handouts (3 slides per page)	เอกสารประกอบ (3 สไลด์ต่อหน้า)
++	Handouts (4 slides per page)	เอกสารประกอบ (4 สไลด์ต่อหน้า)
++	Handouts (6 slides per page)	เอกสารประกอบ (6 สไลด์ต่อหน้า)
++	Handouts (9 slides per page)	เอกสารประกอบ (9 สไลด์ต่อหน้า)
++	Hanging	แขวน
++	Harbor	Harbor
++	Hard edge	ขอบแข็ง
++	Harsh	จัดจ้าน
++	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): คุณภาพดีสำหรับจอความละเอียดสูง
++	Header and Footer	หัวและท้ายสไลด์
++	Header and Footer…	หัวและท้ายสไลด์…
++	Heading and body fonts for this presentation.	ฟอนต์หัวเรื่องและเนื้อความของงานนำเสนอนี้
++	Heading font	ฟอนต์หัวเรื่อง
++	Heading sample  {font}	ตัวอย่างหัวเรื่อง  {font}
++	Heading:	หัวเรื่อง:
++	Heartbeat	หัวใจเต้น
++	Heavy	หนัก
++	Height (in):	ความสูง (นิ้ว):
++	Height ({abbr}):	ความสูง ({abbr}):
++	Hexagons From Top	หกเหลี่ยมจากบน
++	Hidden slides	สไลด์ที่ซ่อน
++	Hide background graphics	ซ่อนกราฟิกพื้นหลัง
++	Hide Background Graphics	ซ่อนกราฟิกพื้นหลัง
++	Hide During Show	ซ่อนระหว่างนำเสนอ
++	Hide Slide	ซ่อนสไลด์
++	Hide\nSlide	ซ่อน\nสไลด์
++	Highlight click	ไฮไลต์เมื่อคลิก
++	Honeycomb	รังผึ้ง
++	Horizontal (in):	แนวนอน (นิ้ว):
++	Horizontal brick	อิฐแนวนอน
++	Horizontal Figure 8	เลขแปดแนวนอน
++	How would you describe this object and its context to someone who is blind or has low vision?	จะอธิบายวัตถุนี้และบริบทให้คนที่มองไม่เห็นหรือสายตาเลือนรางฟังว่าอย่างไร?
++	Hyperlink to:	ไฮเปอร์ลิงก์ไปที่:
++	in	นิ้ว
++	Include hidden slides	รวมสไลด์ที่ซ่อน
++	Increase List Level	เพิ่มระดับรายการ
++	Increase {label}	เพิ่ม{label}
++	Indent after text must be a number of inches	ระยะเยื้องหลังข้อความต้องเป็นตัวเลขหน่วยนิ้ว
++	Indent before text must be a number of inches	ระยะเยื้องก่อนข้อความต้องเป็นตัวเลขหน่วยนิ้ว
++	Ink to Math	ลายหมึกเป็นสมการ
++	Ink to Math (coming soon)	ลายหมึกเป็นสมการ (เร็ว ๆ นี้)
++	Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	ลายหมึกเป็นรูปร่าง: เปลี่ยนเส้น สี่เหลี่ยม วงรี และสามเหลี่ยมที่วาดให้เป็นรูปร่าง
++	Ink to Text	ลายหมึกเป็นข้อความ
++	Ink to Text (coming soon)	ลายหมึกเป็นข้อความ (เร็ว ๆ นี้)
++	Ink to\nText	ลายหมึกเป็น\nข้อความ
++	Inner	ด้านใน
++	Insert Layout	แทรกเค้าโครง
++	Insert Picture	แทรกรูปภาพ
++	Insert picture from file…	แทรกรูปภาพจากไฟล์…
++	Insert Picture in Diagram	แทรกรูปภาพในแผนภาพ
++	Insert Picture in Diagram…	แทรกรูปภาพในแผนภาพ…
++	Insert Picture in SmartArt	แทรกรูปภาพใน SmartArt
++	Insert Picture in SmartArt…	แทรกรูปภาพใน SmartArt…
++	Insert Placeholder	แทรกช่องเนื้อหา
++	Insert slides from {name} after the current slide:	แทรกสไลด์จาก {name} หลังสไลด์นี้:
++	Insert Synonym	แทรกคำพ้องความหมาย
++	Insert\nBelow	แทรก\nด้านล่าง
++	Insert\nLayout	แทรก\nเค้าโครง
++	Insert\nLeft	แทรก\nด้านซ้าย
++	Insert\nPlaceholder	แทรก\nช่องเนื้อหา
++	Insert\nRight	แทรก\nด้านขวา
++@plural	Inserted {n} slide|Inserted {n} slides	แทรกแล้ว {n} สไลด์
++	Inspect Presentation	ตรวจงานนำเสนอ
++	Intense Effect	เอฟเฟกต์เข้ม
++	Isometric bottom down	ไอโซเมตริกล่างลง
++	Isometric bottom up	ไอโซเมตริกล่างขึ้น
++	Isometric left down	ไอโซเมตริกซ้ายลง
++	Isometric left up	ไอโซเมตริกซ้ายขึ้น
++	Isometric right down	ไอโซเมตริกขวาลง
++	Isometric right up	ไอโซเมตริกขวาขึ้น
++	Isometric top down	ไอโซเมตริกบนลง
++	Isometric top up	ไอโซเมตริกบนขึ้น
++	Join our community on Discord	เว็บ Aditech
++	Join type	แบบมุมต่อ
++	JPEG image (current slide)	รูป JPEG (สไลด์นี้)
++	JPEG images (all slides)	รูป JPEG (ทุกสไลด์)
++	JPEG Picture (*.jpg)	รูป JPEG (*.jpg)
++	Justify low	เต็มแนวแบบเบา
++	Keep mouse cursor visible	แสดงเมาส์ไว้ตลอด
++	Keep Source Formatting	คงรูปแบบเดิม
++	Keep source formatting	คงรูปแบบเดิม
++	Keeps the layout, fonts and pictures	คงเค้าโครง ฟอนต์ และรูปภาพ
++	Landscape Orientation	แนวนอน
++	Language for All Text	ภาษาของข้อความทั้งหมด
++	Large (1280 px wide)	ใหญ่ (กว้าง 1280 px)
++	Large checkerboard	ตารางหมากรุกใหญ่
++	Large confetti	กระดาษโปรยใหญ่
++	Large grid	ตารางใหญ่
++	Laser	เลเซอร์
++	Last Slide	สไลด์สุดท้าย
++	Last Slide Viewed	สไลด์ที่ดูล่าสุด
++	Layout ideas	ไอเดียการจัดวาง
++	Layout Placeholders	ช่องของเค้าโครง
++	Learn\nMore	ดู\nเพิ่มเติม
++	Leave the slide background out: only what is on the slide is drawn	ไม่รวมพื้นหลังสไลด์ วาดเฉพาะสิ่งที่อยู่บนสไลด์
++	Left Tab	แท็บซ้าย
++	Legacy wireframe	โครงลวดแบบเก่า
++	Less Brightness	ลดความสว่าง
++	Less Contrast	ลดคอนทราสต์
++	Lesson	บทเรียน
++	Light appearance, switch to dark	หน้าจอสว่าง สลับเป็นมืด
++	Light downward diagonal	ทแยงลงบาง
++	Light horizontal	แนวนอนบาง
++	Light upward diagonal	ทแยงขึ้นบาง
++	Light vertical	แนวตั้งบาง
++	Light/Dark appearance	หน้าจอสว่าง/มืด
++	Line Color	สีเส้น
++	Line spacing must be a number	ระยะห่างบรรทัดต้องเป็นตัวเลข
++	Loop continuously until 'Esc'	วนต่อเนื่องจนกด 'Esc'
++	Loop de Loop	ตีลังกาวน
++	Loop forever	วนตลอดไป
++	Loop Until Next Sound	วนจนถึงเสียงถัดไป
++	Loop until Stopped	วนจนกว่าจะหยุด
++	Loops	วงวน
++	Loose	หลวม
++	Manage Presentation	จัดการงานนำเสนอ
++	Map	แผนที่
++	Margins (pt)	ระยะขอบ (pt)
++	Mark all text in the presentation as:	กำหนดข้อความทั้งหมดในงานนำเสนอเป็น:
++	Match {n} of {total} on slide {slide} (notes).	รายการที่ {n} จาก {total} อยู่ในสไลด์ {slide} (บันทึกย่อ)
++	Match {n} of {total} on slide {slide}.	รายการที่ {n} จาก {total} อยู่ในสไลด์ {slide}
++	Maximize content (else ensure fit)	ขยายเนื้อหาให้เต็ม (ไม่เช่นนั้นจะย่อให้พอดี)
++	Meadow	Meadow
++	Measurement units	หน่วยวัด
++	Media	สื่อ
++	Media control	ตัวควบคุมสื่อ
++	Media controls	ตัวควบคุมสื่อ
++	Media position	ตำแหน่งในสื่อ
++	Medium (960 px wide)	กลาง (กว้าง 960 px)
++	Merge Shapes	รวมรูปร่าง
++	Merge\nCells	ผสาน\nเซลล์
++	Merge\nShapes	รวม\nรูปร่าง
++	Mirror type	แบบสะท้อน
++	Missing slide title	สไลด์ไม่มีชื่อเรื่อง
++	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT หรือ Apache-2.0 · © 2026 ArtCraft Team และผู้ร่วมพัฒนา Aditech Slides
++	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	วันที่แบบมีชื่อเดือนมีให้เลือกในภาษาไทยและอังกฤษ ภาษาอื่นมีวันที่แบบตัวเลขและเวลา 24 ชั่วโมง
++	More Brightness	เพิ่มความสว่าง
++	More Colors… #	สีเพิ่มเติม… #
++	More Contrast	เพิ่มคอนทราสต์
++	More presentations	งานนำเสนอเพิ่มเติม
++	More templates	แม่แบบเพิ่มเติม
++	More themes	ธีมเพิ่มเติม
++	Morning	ยามเช้า
++	Morph	มอร์ฟ
++	Motion Paths	เส้นทางเคลื่อนที่
++	Mouse Click	คลิกเมาส์
++	Mouse Over	ชี้เมาส์
++	Move Guide	ย้ายเส้นช่วย
++	Move Handle	ย้ายจุดจับ
++	Move Point	ย้ายจุด
++	Move Section	ย้ายส่วน
++	Move Section Down	ย้ายส่วนลง
++	Move Section Up	ย้ายส่วนขึ้น
++	Move Slide	ย้ายสไลด์
++	Mute	ปิดเสียง
++	Narrow horizontal	แนวนอนถี่
++	Narrow vertical	แนวตั้งถี่
++	Neutron	นิวตรอน
++	New Photo Album…	อัลบั้มรูปใหม่…
++	New Presentation	งานนำเสนอใหม่
++	New show name:	ชื่อการแสดงใหม่:
++	New Slide	สไลด์ใหม่
++	New Slide (⇧⌘N)	สไลด์ใหม่ (⇧⌘N)
++	New Text Box	กล่องข้อความใหม่
++	New Window needs a slide	เปิดหน้าต่างใหม่ต้องมีสไลด์ก่อน
++	New Window needs an open presentation	เปิดหน้าต่างใหม่ต้องมีงานนำเสนอเปิดอยู่
++	New\nSlide	สไลด์\nใหม่
++	Next Slide	สไลด์ถัดไป
++	Next slide	สไลด์ถัดไป
++	Next ▶	ถัดไป ▶
++	No accessibility issues found. People with disabilities should not have difficulty reading this document.	ไม่พบปัญหาการเข้าถึง ผู้พิการน่าจะอ่านเอกสารนี้ได้ไม่ลำบาก
++	No comments.	ไม่มีข้อคิดเห็น
++	No differences left.	ไม่มีจุดต่างเหลือแล้ว
++	No icons match.	ไม่มีไอคอนที่ตรงกัน
++	No notes.	ไม่มีบันทึกย่อ
++	No pictures yet	ยังไม่มีรูปภาพ
++	No presentation is open.	ไม่มีงานนำเสนอเปิดอยู่
++	No recent presentations match “{query}”.	ไม่มีงานนำเสนอล่าสุดที่ตรงกับ “{query}”
++	No Recolor	ไม่เปลี่ยนสี
++	No slides.	ไม่มีสไลด์
++	No synonyms for "{word}".	ไม่มีคำพ้องของ "{word}"
++	No themes or templates match “{query}”.	ไม่มีธีมหรือแม่แบบที่ตรงกับ “{query}”
++	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	ยังไม่มีพจนานุกรม {lang} จึงตรวจได้แค่คำที่มักสะกดผิด ใส่ไฟล์ Hunspell .aff/.dic ใน {folder}
++	Nocturne	Nocturne
++	Not a copy of this presentation: slides are matched by position.	ไม่ใช่สำเนาของงานนำเสนอนี้ จึงจับคู่สไลด์ตามลำดับ
++	Notes Master	ต้นแบบบันทึกย่อ
++	Notes Page	หน้าบันทึกย่อ
++	Notes Pages	หน้าบันทึกย่อ
++	Notes Placeholders	ช่องของบันทึกย่อ
++	Notes\nMaster	ต้นแบบ\nบันทึกย่อ
++	Notes\nPage	หน้า\nบันทึกย่อ
++	Nothing to print: every slide in the range is hidden.	ไม่มีอะไรให้พิมพ์ ทุกสไลด์ในช่วงนี้ถูกซ่อนไว้
++	nothing to print: no presentation is open	ไม่มีอะไรให้พิมพ์: ไม่มีงานนำเสนอเปิดอยู่
++	Number must be a whole number from 1 to 16	ต้องเป็นจำนวนเต็มตั้งแต่ 1 ถึง 16
++	Number:	จำนวน:
++	Numbered	ลำดับเลข
++	Object Color	สีวัตถุ
++	Objects	วัตถุ
++	Oblique bottom left	เฉียงล่างซ้าย
++	Oblique bottom right	เฉียงล่างขวา
++	Oblique top left	เฉียงบนซ้าย
++	Oblique top right	เฉียงบนขวา
++	Offset bottom	เลื่อนล่าง
++	Offset left	เลื่อนซ้าย
++	Offset right	เลื่อนขวา
++	Offset top	เลื่อนบน
++	Offset X	เลื่อน X
++	Offset Y	เลื่อน Y
++	On Click	เมื่อคลิก
++	On Click Of	เมื่อคลิกที่
++	On Click of {name}	เมื่อคลิกที่ {name}
++	On Click of… (none)	เมื่อคลิกที่… (ไม่มี)
++	On Mouse Click	เมื่อคลิกเมาส์
++	open a presentation first	เปิดงานนำเสนอก่อน
++	Open a presentation from a folder (Ctrl+O)	เปิดงานนำเสนอจากโฟลเดอร์ (Ctrl+O)
++	Open another window on this presentation	เปิดอีกหน้าต่างของงานนำเสนอนี้
++	Open Arrow	ลูกศรเปิด
++	Open Dialog	หน้าต่างเปิดไฟล์
++	Open file location	เปิดตำแหน่งไฟล์
++	Open from	เปิดจาก
++	Open Path	เปิดเส้นทาง
++	Open presenter window	เปิดหน้าต่างผู้นำเสนอ
++	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	โอเพนซอร์สภายใต้ MIT หรือ Apache-2.0 ไม่เกี่ยวข้องกับ Microsoft
++	open the presentation to compare first	เปิดงานนำเสนอที่จะเทียบก่อน
++	Opened presentation	เปิดงานนำเสนอแล้ว
++	Opened the presentation as a PDF to print	เปิดงานนำเสนอเป็น PDF เพื่อพิมพ์แล้ว
++	Opens in PowerPoint and other presentation apps	เปิดได้ใน PowerPoint และโปรแกรมนำเสนออื่น
++	Opens on any device with a PDF viewer	เปิดได้ทุกเครื่องที่อ่าน PDF ได้
++	Orbit	โคจร
++	Order Objects	จัดลำดับวัตถุ
++	Ordinals (1st) with superscript	เลขลำดับ (1st) เป็นตัวยก
++	Origami	พับกระดาษ
++	Orthographic front	ตั้งฉากด้านหน้า
++	Other Sound…	เสียงอื่น…
++	Outer	ด้านนอก
++	Outline (*.txt)	เค้าร่าง (*.txt)
++	Outline (.txt)	เค้าร่าง (.txt)
++	Outline View	มุมมองเค้าร่าง
++	Outline/RTF (*.rtf)	เค้าร่าง/RTF (*.rtf)
++	Outline/RTF (.rtf)	เค้าร่าง/RTF (.rtf)
++	Outline\nView	มุมมอง\nเค้าร่าง
++	Outlined diamond	เพชรมีเส้นขอบ
++	Oval ends	ปลายมน
++	Page Curl	พลิกหน้ากระดาษ
++	Pan	แพน
++	Pane	บานหน้าต่าง
++	Paper size	ขนาดกระดาษ
++	Parallelogram	สี่เหลี่ยมด้านขนาน
++	Particles Out	อนุภาคกระจายออก
++	Pass pictures to insert.photoAlbum	ส่งรูปภาพให้ insert.photoAlbum
++	Paste and Match Formatting	วางให้เข้ากับรูปแบบ
++	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	วางหรือพิมพ์เค้าร่าง บรรทัดที่ไม่เยื้องเป็นชื่อสไลด์ บรรทัดที่เยื้องด้วยแท็บเป็นหัวข้อย่อย
++	Pattern fill	สีเติมลวดลาย
++	Pause animated GIF	หยุด GIF เคลื่อนไหวชั่วคราว
++	PDF document (.pdf)	เอกสาร PDF (.pdf)
++	Peanut	ถั่วลิสง
++	Peek In	โผล่เข้า
++	Peek Out	โผล่ออก
++	Peel Off	ลอกออก
++	Pen Color	สีปากกา
++	Pen Style	แบบเส้นปากกา
++	Pen Weight	ความหนาปากกา
++	Percent:	เปอร์เซ็นต์:
++	Perspective above	ทัศนมิติจากบน
++	Perspective above left facing	ทัศนมิติจากบนหันซ้าย
++	Perspective above right facing	ทัศนมิติจากบนหันขวา
++	Perspective below	ทัศนมิติจากล่าง
++	Perspective contrasting left facing	ทัศนมิติตัดกันหันซ้าย
++	Perspective contrasting right facing	ทัศนมิติตัดกันหันขวา
++	Perspective front	ทัศนมิติด้านหน้า
++	Perspective heroic extreme left facing	ทัศนมิติเกินจริงหันซ้าย
++	Perspective heroic extreme right facing	ทัศนมิติเกินจริงหันขวา
++	Perspective heroic left facing	ทัศนมิติเด่นหันซ้าย
++	Perspective heroic right facing	ทัศนมิติเด่นหันขวา
++	Perspective left	ทัศนมิติซ้าย
++	Perspective relaxed	ทัศนมิติผ่อนคลาย
++	Perspective relaxed moderately	ทัศนมิติผ่อนคลายปานกลาง
++	Perspective right	ทัศนมิติขวา
++	Photo Album	อัลบั้มรูป
++	Photo Album options	ตัวเลือกอัลบั้มรูป
++	Photo Album…	อัลบั้มรูป…
++	Photo\nAlbum	อัลบั้ม\nรูป
++	Pick a design for this slide. Ideas are generated on your device.	เลือกการออกแบบให้สไลด์นี้ ไอเดียสร้างในเครื่องของคุณเอง
++	Pick a graphic; type one item per line.	เลือกกราฟิก แล้วพิมพ์บรรทัดละหนึ่งรายการ
++	picking a Diagram picture needs the desktop app	การเลือกรูปในแผนภาพต้องใช้โปรแกรมบนเครื่อง
++	Picture (PNG)	รูปภาพ (PNG)
++	Picture Corrections	ปรับแก้รูปภาพ
++	Picture from File…	รูปภาพจากไฟล์…
++	Picture layout	การจัดวางรูป
++	Picture or texture fill	สีเติมรูปภาพหรือพื้นผิว
++	Pictures are already at or below that resolution	รูปมีความละเอียดไม่เกินค่านี้อยู่แล้ว
++	Pictures in album	รูปในอัลบั้ม
++	Pitch	พิตช์งาน
++	Plan\nBuild\nLaunch	วางแผน\nสร้าง\nเปิดตัว
++	Plastic	พลาสติก
++	Play Across Slides	เล่นข้ามสไลด์
++	Play animated GIF	เล่น GIF เคลื่อนไหว
++	Play from Current Slide	เล่นจากสไลด์นี้
++	Play from Start	เล่นตั้งแต่ต้น
++	Play from\nCurrent Slide	เล่นจาก\nสไลด์นี้
++	Play from\nStart	เล่นตั้งแต่\nต้น
++	Play Full Screen	เล่นเต็มจอ
++	Play Narrations	เล่นเสียงบรรยาย
++	Play or pause media	เล่นหรือหยุดสื่อชั่วคราว
++	Play the shape's media	เล่นสื่อของรูปร่างนี้
++	Play this slide's animations on the canvas	เล่นภาพเคลื่อนไหวของสไลด์นี้บนพื้นที่ทำงาน
++	Play this slide's transition	เล่นการเปลี่ยนของสไลด์นี้
++	Playback	การเล่น
++	Plus	บวก
++	PNG images (all slides)	รูป PNG (ทุกสไลด์)
++	PNG images (current slide)	รูป PNG (สไลด์นี้)
++	PNG Picture (*.png)	รูป PNG (*.png)
++	Point Type	ชนิดจุด
++	Polished	เงางาม
++	Popup blocked. Allow popups, then click to retry.	ป๊อปอัปถูกบล็อก อนุญาตป๊อปอัปแล้วคลิกเพื่อลองใหม่
++	Portrait Orientation	แนวตั้ง
++	Position Objects	จัดตำแหน่งวัตถุ
++	Poster Frame	ภาพหน้าปกวิดีโอ
++	Powder	ผงแป้ง
++	PowerPoint Presentation (*.pptx)	งานนำเสนอ PowerPoint (*.pptx)
++	PowerPoint Presentation (.pptx)	งานนำเสนอ PowerPoint (.pptx)
++	Present	นำเสนอ
++	Presentation themes	ธีมงานนำเสนอ
++	Presentations	งานนำเสนอ
++	Presentations and slide shows, rebuilt from scratch in pure Rust.	โปรแกรมทำสไลด์และนำเสนอ พัฒนาต่อจาก Aditech Slides ของทีม ArtCraft
++	Presentations you open show up here. Use Open to browse for one.	งานนำเสนอที่เปิดจะแสดงที่นี่ กดเปิดเพื่อเลือกไฟล์
++	Presented by a speaker (full screen)	มีผู้บรรยาย (เต็มจอ)
++	Presenter View	มุมมองผู้นำเสนอ
++	Presenter View — Aditech Slides	มุมมองผู้นำเสนอ — Aditech Slides
++	Presenter\nView	มุมมอง\nผู้นำเสนอ
++	Prestige	เพรสทีจ
++	Preview Animations	ดูตัวอย่างภาพเคลื่อนไหว
++	Previewing animations	กำลังแสดงตัวอย่างภาพเคลื่อนไหว
++	Previous Slide	สไลด์ก่อนหน้า
++	Print (220 ppi): excellent quality on most printers and screens	งานพิมพ์ (220 ppi): คุณภาพดีเยี่ยมบนเครื่องพิมพ์และจอส่วนใหญ่
++	Print All Slides	พิมพ์ทุกสไลด์
++	Print Current Slide	พิมพ์สไลด์นี้
++	Print Hidden Slides	พิมพ์สไลด์ที่ซ่อน
++	Print layout	เค้าโครงการพิมพ์
++	Print layout:	เค้าโครงการพิมพ์:
++	Print range	ช่วงที่พิมพ์
++	Print them for your audience	พิมพ์แจกผู้ฟัง
++	Program:	โปรแกรม:
++	Pulse	เต้นตุบ
++	Push	ดัน
++	Put a picture in the selected node's picture placeholder	ใส่รูปในช่องรูปของรายการที่เลือก
++	Quarterly	รายงานไตรมาส
++	Quick Styles	สไตล์ด่วน
++	Quick\nStyles	สไตล์\nด่วน
++	Random Bars	แถบสุ่ม
++	Reading the file: {seconds} s	กำลังอ่านไฟล์: {seconds} วินาที
++	Reading View	มุมมองการอ่าน
++	Reading\nView	มุมมอง\nการอ่าน
++	Recolor	เปลี่ยนสี
++	Recording narration needs audio capture (coming soon)	การบันทึกเสียงบรรยายยังใช้ไม่ได้ (เร็ว ๆ นี้)
++	Recover Unsaved Presentations	กู้คืนงานนำเสนอที่ยังไม่บันทึก
++	Red Pen	ปากกาแดง
++	Regroup	จัดกลุ่มใหม่
++	Rehearse\nTimings	ซ้อม\nจับเวลา
++	Reject All ({n})	ปฏิเสธทั้งหมด ({n})
++	Relaxed inset	ขอบเว้าแบบนุ่ม
++	Remove All Animations	เอาภาพเคลื่อนไหวออกทั้งหมด
++	Remove All Sections	เอาส่วนออกทั้งหมด
++	Remove Animation	เอาภาพเคลื่อนไหวออก
++	Remove bullets and numbering	เอาหัวข้อย่อยและลำดับเลขออก
++	Remove Less (tighter)	ลบน้อยลง (ชิดขึ้น)
++	Remove More (looser)	ลบมากขึ้น (หลวมขึ้น)
++	Remove Section	เอาส่วนออก
++	Remove Section & Slides	เอาส่วนและสไลด์ออก
++	Remove Shape	เอารูปร่างออก
++	Remove the picture style	เอาสไตล์รูปภาพออก
++	Remove\nBackground	ลบ\nพื้นหลัง
++	Rename Layout	เปลี่ยนชื่อเค้าโครง
++	Rename Section	เปลี่ยนชื่อส่วน
++	Rename Section…	เปลี่ยนชื่อส่วน…
++	Rename Slide	เปลี่ยนชื่อสไลด์
++	Reorder Animation	เรียงลำดับภาพเคลื่อนไหวใหม่
++	Reorder Objects	เรียงลำดับวัตถุใหม่
++	Repeated word	คำซ้ำ
++	Replace Font	แทนที่ฟอนต์
++	Replace Fonts	แทนที่ฟอนต์
++	Replace Fonts…	แทนที่ฟอนต์…
++	Replace fractions (1/2) with fraction characters (½)	แทนที่เศษส่วน (1/2) ด้วยอักขระเศษส่วน (½)
++	Replace straight quotes with smart quotes	แทนที่เครื่องหมายคำพูดตรงด้วยแบบโค้ง
++@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	แทนที่แล้ว {n} แห่ง
++	Replaced “{font}” with “{replacement}”.	แทนที่ “{font}” ด้วย “{replacement}” แล้ว
++	Replacements	คำแทนที่
++	Rescan Installed Fonts	ค้นหาฟอนต์ที่ติดตั้งใหม่
++	Reset 3-D	รีเซ็ตสามมิติ
++	Reset Background	รีเซ็ตพื้นหลัง
++	Reset Effects	รีเซ็ตเอฟเฟกต์
++	Reset Slide	รีเซ็ตสไลด์
++	Reset Slide Background	รีเซ็ตพื้นหลังสไลด์
++	Reset Style	รีเซ็ตสไตล์
++	Reset to Defaults	คืนค่าเริ่มต้น
++	Resize shape to fit text	ปรับขนาดรูปร่างให้พอดีข้อความ
++	Resolve Thread	ปิดเธรดที่เสร็จแล้ว
++	Return	ย้อนกลับ
++	Return to the audience window to resume the connection.	กลับไปที่หน้าต่างผู้ชมเพื่อเชื่อมต่อใหม่
++	Reuse Slides	ใช้สไลด์ซ้ำ
++	Reuse Slides (Keep Source Formatting)…	ใช้สไลด์ซ้ำ (คงรูปแบบเดิม)…
++	Reuse Slides needs the desktop app	การใช้สไลด์ซ้ำต้องใช้โปรแกรมบนเครื่อง
++	Reuse Slides…	ใช้สไลด์ซ้ำ…
++	Reveal	เผยให้เห็น
++	Rewind after Playing	กรอกลับหลังเล่น
++	Ribbon Tab	แท็บริบบอน
++	Riblet	ริ้วนูน
++	Right Tab	แท็บขวา
++	Right Triangle	สามเหลี่ยมมุมฉาก
++	Right-click any ribbon button to add it.	คลิกขวาที่ปุ่มใดก็ได้บนริบบอนเพื่อเพิ่ม
++	Rise Up	ลอยขึ้น
++	Rotate Left	หมุนซ้าย
++	Rotate Right	หมุนขวา
++	Rotation (°):	การหมุน (°):
++	Run program:	เรียกโปรแกรม:
++	S Curve 1	เส้นโค้ง S 1
++	S Curve 2	เส้นโค้ง S 2
++	Sample deck: Northern Lights	งานตัวอย่าง: แสงเหนือ
++	Saturation {pct}	ความอิ่มสี {pct}
++	Saturation {pct}%	ความอิ่มสี {pct}%
++	Save to the page	บันทึกลงหน้าเว็บ
++	Saving a copy needs a file picker, which this window doesn't have.	การบันทึกสำเนาต้องใช้หน้าเลือกไฟล์ ซึ่งหน้าต่างนี้ไม่มี
++	Scale Height	สเกลความสูง
++	Scale height	สเกลความสูง
++	Scale height (%):	สเกลความสูง (%):
++	Scale Width	สเกลความกว้าง
++	Scale width	สเกลความกว้าง
++	Scale width (%):	สเกลความกว้าง (%):
++	Scale X	สเกล X
++	Scale Y	สเกล Y
++	Scheme name	ชื่อชุด
++	Screenshot	ภาพหน้าจอ
++	Screenshot (not available yet)	ภาพหน้าจอ (ยังใช้ไม่ได้)
++	Search commands (⇧⌘P)	ค้นหาคำสั่ง (⇧⌘P)
++	Search commands…	ค้นหาคำสั่ง…
++	Search for a file	ค้นหาไฟล์
++	Search for a word	ค้นหาคำ
++	Search for themes and templates	ค้นหาธีมและแม่แบบ
++	Seconds per slide:	วินาทีต่อสไลด์:
++	Seconds per slide: enter {min} to {max}	วินาทีต่อสไลด์: ใส่ {min} ถึง {max}
++	Section	ส่วน
++	Section Zoom	ซูมส่วน
++	Segment Type	ชนิดส่วนเส้น
++	Select a Diagram graphic to edit its text.	เลือกกราฟิกแผนภาพเพื่อแก้ข้อความ
++	Select a picture to rotate it or change brightness and contrast	เลือกรูปภาพเพื่อหมุนหรือปรับความสว่างและคอนทราสต์
++	Select a shape to format it.	เลือกรูปร่างเพื่อจัดรูปแบบ
++	Select a SmartArt graphic to edit its text.	เลือกกราฟิก SmartArt เพื่อแก้ข้อความ
++	Select a word on the slide, or type one above.	เลือกคำบนสไลด์ หรือพิมพ์คำด้านบน
++	Select an object on the slide and add an animation from the Animations tab.	เลือกวัตถุบนสไลด์ แล้วเพิ่มภาพเคลื่อนไหวจากแท็บภาพเคลื่อนไหว
++	Select None	ไม่เลือกเลย
++	Selection Pane…	บานหน้าต่างการเลือก…
++	Selection\nPane	บานหน้าต่าง\nการเลือก
++	Send\nBackward	ส่งไป\nข้างหลัง
++	Set as Default Shape	ตั้งเป็นรูปร่างเริ่มต้น
++	Set Text	ตั้งข้อความ
++	Set Transparent Color	ตั้งสีโปร่งใส
++	Set Transparent Color: click the colour in the picture (Esc cancels)	ตั้งสีโปร่งใส: คลิกสีในรูป (Esc ยกเลิก)
++	Set Up Show…	ตั้งค่าการแสดง…
++	Set Up Slide Show	ตั้งค่าการนำเสนอสไลด์
++	Set Up Slide Show…	ตั้งค่าการนำเสนอสไลด์…
++	Set Up\nSlide Show	ตั้งค่า\nการนำเสนอ
++	Set Zoom	ตั้งการซูม
++	Several slides on each page of a PDF	หลายสไลด์ในแต่ละหน้าของ PDF
++	Shape\nStyles	สไตล์\nรูปร่าง
++	Show Media Controls	แสดงตัวควบคุมสื่อ
++	Show Slide	แสดงสไลด์
++	Show smart guides	แสดงเส้นช่วยอัจฉริยะ
++	Show type	ประเภทการแสดง
++	Show without animation	แสดงโดยไม่มีภาพเคลื่อนไหว
++	Show without narration	แสดงโดยไม่มีเสียงบรรยาย
++	Show/Hide	แสดง/ซ่อน
++	Shred	ฉีกเป็นชิ้น
++	Shrink & Turn	ย่อและหมุน
++	Shrink text on overflow	ย่อข้อความเมื่อล้น
++	Simple Fill	สีเติมเรียบ
++	Simple, white	เรียบ สีขาว
++	Sine Wave	คลื่นไซน์
++	Single Left	ทบเดียวซ้าย
++	Single Right	ทบเดียวขวา
++	Sink Down	จมลง
++	Size & Properties	ขนาดและคุณสมบัติ
++	Size (% of text)	ขนาด (% ของข้อความ)
++	Size (% of text):	ขนาด (% ของข้อความ):
++	size (pt)	ขนาด (pt)
++	Size and Position	ขนาดและตำแหน่ง
++	Size and Position…	ขนาดและตำแหน่ง…
++	Slate	ชนวน
++	Slide	สไลด์
++	Slide background fill	สีพื้นหลังสไลด์
++	Slide canvas	พื้นที่สไลด์
++	Slide Image	ภาพสไลด์
++	Slide Master	ต้นแบบสไลด์
++	Slide number	เลขสไลด์
++	Slide Number	เลขสไลด์
++	Slide pasteboard	พื้นที่รอบสไลด์
++	Slide Show	นำเสนอสไลด์
++	Slide show	นำเสนอสไลด์
++	Slide show controls	ตัวควบคุมการนำเสนอ
++	Slide show pasteboard	พื้นที่รอบสไลด์ตอนนำเสนอ
++	Slide Size	ขนาดสไลด์
++	Slide Sorter	ตัวเรียงสไลด์
++	Slide text	ข้อความบนสไลด์
++	Slide timings recorded.	บันทึกเวลาของสไลด์แล้ว
++	Slide title	ชื่อสไลด์
++	Slide Zoom	ซูมสไลด์
++	Slide {n}	สไลด์ {n}
++	Slide {n} of {N}	สไลด์ {n} จาก {N}
++	Slide {n} of {total}	สไลด์ {n} จาก {total}
++	Slide {n}: {issue}	สไลด์ {n}: {issue}
++	Slide {n}: {issue} — {name}	สไลด์ {n}: {issue} — {name}
++	Slide {n}: “{word}”	สไลด์ {n}: “{word}”
++	Slide\nMaster	ต้นแบบ\nสไลด์
++	Slide\nNumber	เลข\nสไลด์
++	Slide\nSize	ขนาด\nสไลด์
++	Slide\nSorter	ตัวเรียง\nสไลด์
++	Slides	สไลด์
++	Slides (e.g. 1,3,5):	สไลด์ (เช่น 1,3,5):
++	Slides from Outline	สไลด์จากเค้าร่าง
++	Slides from Outline…	สไลด์จากเค้าร่าง…
++	Slides per page	สไลด์ต่อหน้า
++	Slides Per\nPage: {n}	สไลด์\nต่อหน้า: {n}
++	Slides sized for:	ขนาดสไลด์สำหรับ:
++	Slides:	สไลด์:
++	Slides: choose a range from 1 to {n}	สไลด์: เลือกช่วงตั้งแต่ 1 ถึง {n}
++	Slide…	สไลด์…
++	Slope	ลาด
++	Small (640 px wide)	เล็ก (กว้าง 640 px)
++	Small checkerboard	ตารางหมากรุกเล็ก
++	Small confetti	กระดาษโปรยเล็ก
++	Small grid	ตารางเล็ก
++	Smaller PDF (150 DPI)	PDF ขนาดเล็ก (150 DPI)
++	SmartArt items	รายการใน SmartArt
++	SmartArt text	ข้อความใน SmartArt
++	Smooth Corners	ลบมุมให้มน
++	Smooth Point	จุดเรียบ
++	Smoothly	ลื่นไหล
++	Snap objects to grid	ดูดวัตถุเข้าเส้นตาราง
++	Snap objects to other objects	ดูดวัตถุเข้าหาวัตถุอื่น
++	Soft edge	ขอบนุ่ม
++	Soft round	มนนุ่ม
++	Softmetal	โลหะนุ่ม
++	Solid diamond	เพชรทึบ
++	Sound	เสียง
++	Sound:	เสียง:
++	Source on GitHub	ต้นฉบับบน GitHub
++	Spacing (in):	ระยะห่าง (นิ้ว):
++	Spacing after	ระยะหลัง
++	Spacing after must be a number	ระยะหลังต้องเป็นตัวเลข
++	Spacing before	ระยะก่อน
++	Spacing before must be a number	ระยะก่อนต้องเป็นตัวเลข
++	Spacing must be from 0 to 22 inches	ระยะห่างต้องอยู่ระหว่าง 0 ถึง 22 นิ้ว
++	Special indent must be a number of inches	การเยื้องพิเศษต้องเป็นตัวเลขหน่วยนิ้ว
++	Specify the company	ระบุบริษัท
++	Specify the subject	ระบุเรื่อง
++	Spelling is checked for languages marked (dictionary).	ตรวจตัวสะกดให้ภาษาที่มีคำว่า (พจนานุกรม)
++	Spinner	หมุนติ้ว
++	Spiral Left	เกลียวซ้าย
++	Spiral Right	เกลียวขวา
++	Split\nCells	แยก\nเซลล์
++	Spring	สปริง
++	Stairs Down	ขั้นบันไดลง
++	Standard (4:3)	มาตรฐาน (4:3)
++	Start After Previous	เริ่มหลังรายการก่อนหน้า
++	Start at	เริ่มที่
++	Start Automatically	เริ่มอัตโนมัติ
++	Start from Beginning	เริ่มตั้งแต่ต้น
++	Start On Click	เริ่มเมื่อคลิก
++	Start time (s):	เวลาเริ่ม (วินาที):
++	Start With Previous	เริ่มพร้อมรายการก่อนหน้า
++	Start:	เริ่ม:
++	Stealth end	ปลายทรงหัวหอก
++	Still opening {name}	กำลังเปิด {name} อยู่
++	Stopped opening {name}	หยุดเปิด {name} แล้ว
++	Straight Point	จุดตรง
++	Straight Segment	ส่วนตรง
++	Strips	แถบ
++	Style {n}	สไตล์ {n}
++	Subtle	เบาบาง
++	Subtle Effect	เอฟเฟกต์เบา
++	Summary Zoom	ซูมสรุป
++	Sunrise	พระอาทิตย์ขึ้น
++	Sunset	พระอาทิตย์ตก
++	Surface	พื้นผิว
++	Switch	สลับที่
++	Swivel	หมุนแกว่ง
++	Swoosh	วูบ
++	System language	ภาษาของเครื่อง
++	Tab stop position (in):	ตำแหน่งแท็บ (นิ้ว):
++	Tab stops:	แท็บ:
++	Table Eraser	ยางลบตาราง
++	Table…	ตาราง…
++	Task Pane	บานหน้าต่างงาน
++	Teardrop	หยดน้ำ
++	Teeter	โยกเยก
++	Text Box Margins	ระยะขอบกล่องข้อความ
++	Text box:	กล่องข้อความ:
++	Text boxes have no picture options	กล่องข้อความไม่มีตัวเลือกรูปภาพ
++	Text is longer than 400 characters	ข้อความยาวเกิน 400 อักขระ
++	Text Options	ตัวเลือกข้อความ
++	Text ruler	ไม้บรรทัดข้อความ
++	Text Shadow	เงาข้อความ
++	Text Transform	แปลงรูปข้อความ
++	Text Transparency	ความโปร่งใสข้อความ
++	Text\nPane	บานหน้าต่าง\nข้อความ
++	That file is empty	ไฟล์นั้นว่างเปล่า
++	That picture is larger than 32 MB	รูปนั้นใหญ่เกิน 32 MB
++	The audience window has closed.	หน้าต่างผู้ชมปิดไปแล้ว
++	The audience window is not responding.	หน้าต่างผู้ชมไม่ตอบสนอง
++	The current slide as a compressed picture	สไลด์นี้เป็นรูปแบบบีบอัด
++	The current slide as a picture	สไลด์นี้เป็นรูปภาพ
++	The Eyedropper takes colours from a slide	หลอดดูดสีเก็บสีจากสไลด์
++	The file was not saved	ยังไม่ได้บันทึกไฟล์
++	The picture list is invalid	รายการรูปภาพไม่ถูกต้อง
++	The presentation changed while Replace Font was open. Close and reopen the dialog.	งานนำเสนอเปลี่ยนไประหว่างเปิดหน้าต่างแทนที่ฟอนต์ ปิดแล้วเปิดหน้าต่างใหม่
++	The presentation has no sections. Add one with Home › Section.	งานนำเสนอนี้ยังไม่มีส่วน เพิ่มได้ที่หน้าแรก › ส่วน
++	The presentation keeps its own file	งานนำเสนอยังใช้ไฟล์ของตัวเอง
++	The slide titles and bullet text as plain text	ชื่อสไลด์และหัวข้อย่อยเป็นข้อความธรรมดา
++	The slide titles and bullet text for word processors	ชื่อสไลด์และหัวข้อย่อยสำหรับโปรแกรมเอกสาร
++	The spelling check is complete. No issues found.	ตรวจตัวสะกดเสร็จแล้ว ไม่พบปัญหา
++	The web build inserts album pictures from data passed to insert.photoAlbum	รุ่นเว็บแทรกรูปอัลบั้มจากข้อมูลที่ส่งให้ insert.photoAlbum
++	Themes (whole presentation)	ธีม (ทั้งงานนำเสนอ)
++	There are no unsaved changes.	ไม่มีการแก้ไขที่ยังไม่บันทึก
++	There are no unsaved presentations to recover	ไม่มีงานนำเสนอที่ยังไม่บันทึกให้กู้คืน
++	Thick Thin	หนาบาง
++	Thin Thick	บางหนา
++	This Document	เอกสารนี้
++	This presentation has never been saved.	งานนำเสนอนี้ยังไม่เคยบันทึก
++	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	งานนำเสนอนี้ไม่มีการแสดงกำหนดเอง (นำเสนอสไลด์ ▸ การนำเสนอสไลด์กำหนดเอง)
++	This presentation has no custom shows.	งานนำเสนอนี้ไม่มีการแสดงกำหนดเอง
++	This presentation has unsaved changes. Revert goes back to the saved file.	งานนำเสนอนี้มีการแก้ไขที่ยังไม่บันทึก การย้อนคืนจะกลับไปใช้ไฟล์ที่บันทึกไว้
++	This slide has no animations	สไลด์นี้ไม่มีภาพเคลื่อนไหว
++	Three a page leaves lines for notes	สามสไลด์ต่อหน้าจะมีเส้นให้จดบันทึก
++	Three pt	สาม pt
++	Through Black	ผ่านสีดำ
++	Tick at least one slide to insert	ติ๊กสไลด์ที่จะแทรกอย่างน้อยหนึ่งสไลด์
++	Tile picture as texture	ปูรูปซ้ำเป็นพื้นผิว
++	Timing bar {n}	แถบเวลา {n}
++	To slide:	ถึงสไลด์:
++	Top bevel	ขอบนูนบน
++	Top Left Corner	มุมบนซ้าย
++	Transitions	การเปลี่ยนสไลด์
++	Translation needs a language model (not bundled)	การแปลต้องใช้โมเดลภาษา (ไม่ได้มาด้วย)
++	Translucent powder	ผงโปร่งแสง
++	Transparent background	พื้นหลังโปร่งใส
++	Trapezoid	สี่เหลี่ยมคางหมู
++	Trigger	ตัวกระตุ้น
++	Trim Media	ตัดสื่อ
++	Turns	การเลี้ยว
++	Two pt	สอง pt
++	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	พิมพ์สมการแบบบรรทัด (เช่น a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a)
++	Type and organise the diagram's text	พิมพ์และจัดข้อความในแผนภาพ
++	Type the text for the new text box	พิมพ์ข้อความของกล่องข้อความใหม่
++	Type your text here	พิมพ์ข้อความที่นี่
++	Uncover	เปิดออก
++	updates are handled by the browser: reload the page	เบราว์เซอร์จัดการอัปเดตให้: โหลดหน้าใหม่
++	Upward diagonal	ทแยงขึ้น
++	URL…	URL…
++	Use Destination Theme	ใช้ธีมปลายทาง
++	Use Timings	ใช้เวลาที่ตั้งไว้
++	Use timings, if present	ใช้เวลาที่ตั้งไว้ ถ้ามี
++	User Information	ข้อมูลผู้ใช้
++	Variants	รูปแบบย่อย
++	Vertical (in):	แนวตั้ง (นิ้ว):
++	Vertical Figure 8	เลขแปดแนวตั้ง
++	Vertical In	แนวตั้งเข้า
++	Very Loose	หลวมมาก
++	Very loose	หลวมมาก
++	Very Tight	ชิดมาก
++	Very tight	ชิดมาก
++	Video from File…	วิดีโอจากไฟล์…
++	Vortex	กระแสวน
++	Waiting for the audience window…	กำลังรอหน้าต่างผู้ชม…
++	Warm matte	ด้านโทนอุ่น
++	Wavy	หยัก
++	Web (150 ppi): good for web pages and projectors	เว็บ (150 ppi): เหมาะกับเว็บเพจและโปรเจกเตอร์
++	Web Page or File	เว็บเพจหรือไฟล์
++	Wedge	ลิ่ม
++	Wheel	วงล้อ
++	White on	ขาวบน
++	White Outline	เส้นขอบขาว
++	Whole presentation	ทั้งงานนำเสนอ
++	Whoosh	ฟิ้ว
++	Wide downward diagonal	ทแยงลงกว้าง
++	Wide upward diagonal	ทแยงขึ้นกว้าง
++	Widescreen (16:9)	จอกว้าง (16:9)
++	Width (in):	ความกว้าง (นิ้ว):
++	Width (pixels):	ความกว้าง (พิกเซล):
++	Width ({abbr}):	ความกว้าง ({abbr}):
++	Width: 	ความกว้าง: 
++	Width: enter {min} to {max} pixels	ความกว้าง: ใส่ {min} ถึง {max} พิกเซล
++	Window title bar	แถบชื่อหน้าต่าง
++	Wipe	ปาด
++	With	ด้วย
++	With Previous	พร้อมรายการก่อนหน้า
++	Word	คำ
++	WordArt style {n}	สไตล์อักษรศิลป์ {n}
++	Wrap text in shape	ตัดบรรทัดในรูปร่าง
++	Wrap Text in Shape	ตัดบรรทัดในรูปร่าง
++	X Rotation	หมุนแกน X
++	Y Rotation	หมุนแกน Y
++	Your name (comments)	ชื่อของคุณ (ในข้อคิดเห็น)
++	Your name (comments):	ชื่อของคุณ (ในข้อคิดเห็น):
++	Z Rotation	หมุนแกน Z
++	Zig zag	ซิกแซ็ก
++	Zoom and Rotate	ซูมและหมุน
++	Zoom level	ระดับการซูม
++	Zoom on	ซูมที่
++	{char}  Bullet	{char}  หัวข้อย่อย
++	{color} hex	{color} ฐานสิบหก
++	{kind} (click to change)	{kind} (คลิกเพื่อเปลี่ยน)
++	{label} value	ค่า{label}
++	{name}  (dictionary)	{name}  (พจนานุกรม)
++	{name} (opened presentation)	{name} (งานนำเสนอที่เปิดอยู่)
++@plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} สไลด์)
++@plural	{n} Column|{n} Columns	{n} คอลัมน์
++@plural	{n} contributor|{n} contributors	ผู้ร่วมพัฒนา {n} คน
++@plural	{n} presentation|{n} presentations	งานนำเสนอ {n} ไฟล์
++	{n} pt glow	เรืองแสง {n} pt
++@plural	{n} Slide|{n} Slides	{n} สไลด์
++	{path} — this file can't be found	{path} — หาไฟล์นี้ไม่พบ
++	“{font}” isn't used explicitly.	“{font}” ไม่ได้ถูกใช้โดยตรง
++	“{name}”	“{name}”
++	“{name}” is not available yet.	“{name}” ยังใช้ไม่ได้
++	■ Stop	■ หยุด
++	▶ Play All	▶ เล่นทั้งหมด
++	▶ Play From	▶ เล่นจาก
++	◀ Previous	◀ ก่อนหน้า
++	◉ on	◉ เปิด
++	✏ on	✏ เปิด
++	Aa	กข
++	Abc	กขค
++	Accept All	ยอมรับทั้งหมด
++	Accessibility issues	ปัญหาการเข้าถึง
++	Adjustment points	จุดปรับรูปร่าง
++	Advanced Animation	ภาพเคลื่อนไหวขั้นสูง
++	Album	อัลบั้ม
++	Available formats	รูปแบบที่มี
++	Background Styles	สไตล์พื้นหลัง
++	Black screen	จอดำ
++	Blank presentation	งานนำเสนอเปล่า
++	Bottom shadow	เงาด้านล่าง
++	Centered shadow	เงาตรงกลาง
++	Chart data must be rows of text cells	ข้อมูลแผนภูมิต้องเป็นแถวของเซลล์ข้อความ
++	Choose pictures to add to the album	เลือกรูปที่จะเพิ่มในอัลบั้ม
++	Close Master View	ปิดมุมมองต้นแบบ
++	Color to dark	สีไปหาเข้ม
++	Color to shade	สีไปหาเงาเข้ม
++	Color to transparent	สีไปหาโปร่งใส
++	Command unavailable	ใช้คำสั่งนี้ไม่ได้
++	Credits	เครดิต
++	Current slide	สไลด์นี้
++	Dansk	Dansk
++	Dash dot	ขีดจุด
++	Decorative Text styles	สไตล์ข้อความตกแต่ง
++	Deutsch (Deutschland)	Deutsch (Deutschland)
++	Deutsch (Schweiz)	Deutsch (Schweiz)
++	Diagram layouts	เค้าโครงแผนภาพ
++	Document navigation	การนำทางเอกสาร
++	Draw Borders	วาดเส้นขอบ
++	Edit Master	แก้ไขต้นแบบ
++	Edit Shape	แก้ไขรูปร่าง
++	Editing an album	กำลังแก้ไขอัลบั้ม
++	End show	จบการแสดง
++	Erase ink	ลบลายหมึก
++	Erase typed digit	ลบเลขที่พิมพ์
++	Escape	Escape
++	Every slide as its own compressed picture	ทุกสไลด์แยกเป็นรูปแบบบีบอัด
++	Every slide as its own picture	ทุกสไลด์แยกเป็นรูปภาพ
++	Fill type	ชนิดสีเติม
++	First slide	สไลด์แรก
++	Follow Path transforms	แปลงรูปตามเส้นทาง
++	Format Pane	บานหน้าต่างจัดรูปแบบ
++	From Beginning	ตั้งแต่ต้น
++	From Bottom-Right	จากล่างขวา
++	From Current Slide	จากสไลด์นี้
++	From Top-Left	จากบนซ้าย
++	From Top-Right	จากบนขวา
++	Go to slide	ไปที่สไลด์
++	Go to typed slide	ไปที่สไลด์ตามเลขที่พิมพ์
++	Hack	Hack
++	Has animation or transition	มีภาพเคลื่อนไหวหรือการเปลี่ยนสไลด์
++	Height (cm):	ความสูง (ซม.):
++	Height (pt):	ความสูง (pt):
++	Height (px):	ความสูง (px):
++	Horizontal In	แนวนอนเข้า
++	Horizontal Out	แนวนอนออก
++	Hyperlink…	ไฮเปอร์ลิงก์…
++	Icon sheet	แผ่นไอคอน
++	Inner shadow	เงาด้านใน
++	Inter	Inter
++	Invalid picture data	ข้อมูลรูปภาพไม่ถูกต้อง
++	Italiano	Italiano
++	Keep Mouse Cursor Visible	แสดงเมาส์ไว้ตลอด
++	Larger notes	ขยายบันทึกย่อ
++	Last slide	สไลด์สุดท้าย
++	Left Down	ซ้ายลง
++	Left Up	ซ้ายขึ้น
++	Liberation Serif	Liberation Serif
++	Light through color to shade	สว่างผ่านสีไปหาเข้ม
++	Light to color	สว่างไปหาสี
++	Line type	ชนิดเส้น
++	Lock aspect ratio must be true or false	การล็อกสัดส่วนต้องเป็นจริงหรือเท็จ
++	Long dash	ขีดยาว
++	Look up	ค้นหาความหมาย
++	Master Layout	เค้าโครงต้นแบบ
++	Master Views	มุมมองต้นแบบ
++	Masters	ต้นแบบ
++	Material	วัสดุ
++	Math	คณิตศาสตร์
++	Media Options	ตัวเลือกสื่อ
++	Missing source presentation	ไม่พบงานนำเสนอต้นทาง
++	Nederlands	Nederlands
++	New presentations	งานนำเสนอใหม่
++	No glow	ไม่เรืองแสง
++	No shadow	ไม่มีเงา
++	No soft edges	ไม่มีขอบนุ่ม
++	Not a hex color	ไม่ใช่รหัสสีฐานสิบหก
++	Noto Sans Arabic	Noto Sans Arabic
++	Noto Sans Hebrew	Noto Sans Hebrew
++	Noto Sans Symbols	Noto Sans Symbols
++	Office Theme	ธีม Office
++	Only multiple or exact line spacing is supported	ใช้ได้เฉพาะระยะบรรทัดแบบเท่าหรือแบบพอดี
++	Opening presentation	กำลังเปิดงานนำเสนอ
++	Opening theme	กำลังเปิดธีม
++	Outer shadow	เงาด้านนอก
++	Pause or resume timer	หยุดหรือเดินตัวจับเวลา
++	Perspective shadow	เงาทัศนมิติ
++	Picture options	ตัวเลือกรูปภาพ
++	Placeholders	ช่องเนื้อหา
++	Plaid	ลายสก็อต
++	Polski	Polski
++	Presentation Views	มุมมองงานนำเสนอ
++	Presenter window is closed.	หน้าต่างผู้นำเสนอปิดอยู่
++	Presenter window is unavailable.	ใช้หน้าต่างผู้นำเสนอไม่ได้
++	Presenter window update exceeds the message size limit.	ข้อมูลที่ส่งไปหน้าต่างผู้นำเสนอใหญ่เกินไป
++	Print preview	ตัวอย่างก่อนพิมพ์
++	Radial light to shade	รัศมีสว่างไปเข้ม
++	Rehearse	ซ้อม
++	Rehearse Timings	ซ้อมจับเวลา
++	Remove Section && Slides	เอาส่วนและสไลด์ออก
++	Reset timer	รีเซ็ตตัวจับเวลา
++	Right Down	ขวาลง
++	Right Up	ขวาขึ้น
++	Round dot	จุดกลม
++	Scaling requires a positive opening dimension	การปรับสเกลต้องมีขนาดเริ่มต้นมากกว่าศูนย์
++	Seconds	วินาที
++	Select text or a shape to apply a language to selected text.	เลือกข้อความหรือรูปร่างก่อนเพื่อกำหนดภาษา
++	Selection actions	การทำงานกับสิ่งที่เลือก
++	Selection band	กรอบการเลือก
++	Selection object	วัตถุที่เลือก
++	Set Up	ตั้งค่า
++	Shingle	แผ่นมุงหลังคา
++	Show Options	ตัวเลือกการแสดง
++	Size and scale must be finite numbers	ขนาดและสเกลต้องเป็นตัวเลขที่ใช้ได้
++	Slide layouts	เค้าโครงสไลด์
++	Slide picture	รูปของสไลด์
++	Slide preview	ตัวอย่างสไลด์
++	Slide Titles	ชื่อสไลด์
++	Slides per Handout Page	สไลด์ต่อหน้าเอกสารประกอบ
++	Slides Per Page	สไลด์ต่อหน้า
++	Smaller notes	ย่อบันทึกย่อ
++	Sphere	ทรงกลม
++	Srpski (latinica)	Srpski (latinica)
++	Starter templates	แม่แบบเริ่มต้น
++	Stealth	หัวหอก
++	Suomi	Suomi
++	Svenska	Svenska
++	That picture	รูปนั้น
++	The dropped file has no readable content	ไฟล์ที่ลากมาไม่มีเนื้อหาที่อ่านได้
++	The dropped file path is not valid Unicode	ชื่อไฟล์ที่ลากมาไม่ใช่ Unicode ที่ถูกต้อง
++	The file picker did not return an open file	หน้าเลือกไฟล์ไม่ได้ส่งไฟล์กลับมา
++	The opening attempt limit was reached	ลองเปิดเกินจำนวนครั้งที่กำหนดแล้ว
++	The people and models who built Aditech Slides.	คนและโมเดลที่สร้าง DeckCraft ซึ่งเป็นต้นฉบับของโปรแกรมนี้
++	The Replace Fonts dialog is no longer open.	หน้าต่างแทนที่ฟอนต์ปิดไปแล้ว
++	The resulting size must be finite	ขนาดที่ได้ต้องเป็นตัวเลขที่ใช้ได้
++	The save was cancelled	ยกเลิกการบันทึกแล้ว
++	Themes and presentations	ธีมและงานนำเสนอ
++	There are no slides to export	ไม่มีสไลด์ให้ส่งออก
++	This slide has no title placeholder.	สไลด์นี้ไม่มีช่องชื่อเรื่อง
++	Transition to This Slide	การเปลี่ยนมาสไลด์นี้
++	Trellis	ระแนง
++	Unknown size field	ไม่รู้จักช่องขนาดนี้
++	Unsupported hyperlink action	ไม่รองรับการทำงานของไฮเปอร์ลิงก์นี้
++	Unsupported hyperlink target	ไม่รองรับปลายทางไฮเปอร์ลิงก์นี้
++	Vertical Out	แนวตั้งออก
++	Warp transforms	แปลงรูปบิดข้อความ
++	Weave	สาน
++	White screen	จอขาว
++	Width (cm):	ความกว้าง (ซม.):
++	Width (pt):	ความกว้าง (pt):
++	Width (px):	ความกว้าง (px):
++	Window status bar	แถบสถานะหน้าต่าง
++	Zoom destinations	ปลายทางของการซูม
++	Zoom kind	ชนิดการซูม
++	100% Stacked Bar	แท่งเรียงซ้อน 100%
++	100% Stacked Column	คอลัมน์เรียงซ้อน 100%
++	3-D	สามมิติ
++	Accept	ยอมรับ
++	Accessibility Checker	ตัวตรวจสอบการช่วยการเข้าถึง
++	Account	บัญชี
++	Action	การดำเนินการ
++	Add Shape	เพิ่มรูปร่าง
++	Address:	ที่อยู่:
++	After	หลัง
++	After:	หลัง:
++	All caps	ตัวพิมพ์ใหญ่ทั้งหมด
++	Add to Quick Access Toolbar	เพิ่มในแถบเครื่องมือด่วน
++	Alt Text	ข้อความแสดงแทน
++	Alt text	ข้อความแสดงแทน
++	Alt\nText	ข้อความ\nแสดงแทน
++	Animations	ภาพเคลื่อนไหว
++	Apply to All	นำไปใช้กับทั้งหมด
++	Artistic Effects	เอฟเฟกต์ศิลป์
++	At	ณ
++	AutoCorrect	แก้คำอัตโนมัติ
++	AutoCorrect Options…	ตัวเลือกแก้คำอัตโนมัติ…
++	Back	ย้อนกลับ
++	Banded Columns	คอลัมน์สลับสี
++	Banded Rows	แถวสลับสี
++	Basic Cycle	วงจรพื้นฐาน
++	Basic List	รายการพื้นฐาน
++	Basic Process	กระบวนการพื้นฐาน
++	Bevel	เบเวล
++	Bubble	ฟอง
++	Bullets	หัวข้อย่อย
++	Capitalize Each Word	ตัวพิมพ์ใหญ่ทุกต้นคำ
++	Capitalize first letter of sentences	ขึ้นต้นประโยคด้วยตัวพิมพ์ใหญ่
++	Capitalize names of days	ขึ้นต้นชื่อวันด้วยตัวพิมพ์ใหญ่
++	Caps	หมวก
++	Cell Margins	ขอบในเซลล์
++	Center	กึ่งกลาง
++	Change Chart Type	เปลี่ยนชนิดแผนภูมิ
++	Change Colors	เปลี่ยนสี
++	Change File Type	เปลี่ยนชนิดไฟล์
++	Change Layout	เปลี่ยนเค้าโครง
++	Change Picture	เปลี่ยนรูปภาพ
++	Change Picture…	เปลี่ยนรูปภาพ…
++	Change Shape	เปลี่ยนรูปร่าง
++	Change to:	เปลี่ยนเป็น:
++	Change\nChart Type	เปลี่ยน\nชนิดแผนภูมิ
++	Character Spacing	ระยะห่างอักขระ
++	Chart	แผนภูมิ
++	Chart Design	ออกแบบแผนภูมิ
++	Check for Updates…	ตรวจสอบการอัปเดต…
++	Check\nAccessibility	ตรวจ\nการเข้าถึง
++	Clear All	ล้างทั้งหมด
++	Clear All Formatting	ล้างการจัดรูปแบบทั้งหมด
++	Click to add text	คลิกเพื่อเพิ่มข้อความ
++	Clustered Bar	แท่งแบบกลุ่ม
++	Clustered Column	คอลัมน์แบบกลุ่ม
++	Collapse the Ribbon	ยุบริบบอน
++	Colorful	หลากสี
++	Combo	รายการแบบดึงลง
++	Compress Pictures	บีบอัดรูปภาพ
++	Connect Shapes	เชื่อมรูปร่าง
++	Convert to Shapes	แปลงเป็นรูปร่าง
++	Convert to Text	แปลงเป็นข้อความ
++	Correct TWo INitial CApitals	แก้ตัวพิมพ์ใหญ่สองตัวแรก
++	Corrections	การปรับแก้
++	Crop	ครอบตัด
++	Customize Quick Access Toolbar	ปรับแต่งแถบเครื่องมือด่วน
++	Dark Mode	โหมดมืด
++	Dash	ขีด
++dash style	Dash	ขีด
++	Dash Dot	ขีดจุด
++	Date & Time	วันที่และเวลา
++	Decimal	ทศนิยม
++	Decorative Text	ข้อความตกแต่ง
++	Delete Columns	ลบคอลัมน์
++	Delete Comment	ลบข้อคิดเห็น
++	Delete Rows	ลบแถว
++	Delete Table	ลบตาราง
++	Demote	ลดระดับ
++	Design	ออกแบบ
++	Diagram	ไดอะแกรม
++	Diagram Design	ออกแบบแผนภาพ
++	Diagram Styles	สไตล์แผนภาพ
++	Distribute Columns	กระจายคอลัมน์เท่ากัน
++	Distribute Rows	กระจายแถวเท่ากัน
++	Distributed	กระจายเต็มแนว
++	Do not check spelling or grammar	ไม่ตรวจตัวสะกดหรือไวยากรณ์
++	Double	สองเส้น
++	Doughnut	โดนัท
++	Draw Table	วาดตาราง
++	Duration	ระยะเวลา
++	Edit Data	แก้ไขข้อมูล
++	Edit Text	แก้ไขข้อความ
++	Edit\nData	แก้ไข\nข้อมูล
++	Email Address	ที่อยู่อีเมล
++	End	End
++	English (United Kingdom)	อังกฤษ (สหราชอาณาจักร)
++	English (United States)	อังกฤษ (สหรัฐอเมริกา)
++	Equation	สมการ
++	Exactly	พอดี
++	Find what:	สิ่งที่ค้นหา:
++	First Column	คอลัมน์แรก
++	First line	บรรทัดแรก
++	Fit to Window	พอดีกับหน้าต่าง
++	Font Color	สีฟอนต์
++	Font…	ฟอนต์…
++	Footer	ท้ายกระดาษ
++	Foreground	เบื้องหน้า
++	Format Painter (double-click to keep it on)	ตัวคัดวางรูปแบบ (ดับเบิลคลิกเพื่อเปิดค้างไว้)
++	Format Shape	จัดรูปแบบรูปร่าง
++	Format Shape…	จัดรูปแบบรูปร่าง…
++	Format\nPane	บานหน้าต่าง\nรูปแบบ
++	Fragment	แฟรกเมนต์
++	French (France)	ฝรั่งเศส (ฝรั่งเศส)
++	Funnel	กรวย
++	Glow	เรืองแสง
++	Go to	ไปที่
++	Gradient fill	ไล่ระดับสี
++	Gradient stops	การไล่ระดับสีหยุด
++	Gradient…	ไล่ระดับสี…
++	Gridlines	เส้นตาราง
++	Header &\nFooter	หัวและ\nท้ายกระดาษ
++	Header Row	แถวส่วนหัว
++	Hierarchy	ลำดับชั้น
++	Highlighter	ปากกาเน้นข้อความ
++	Icons	ไอคอน
++	Indentation	การเยื้อง
++	Information	ข้อมูล
++	Ink to Shape	หมึกเป็นรูปร่าง
++	Ink to\nMath	ลายหมึกเป็น\nสมการ
++	Ink to\nShape	ลายหมึกเป็น\nรูปร่าง
++	Insert Above	แทรกด้านบน
++	Insert Below	แทรกด้านล่าง
++	Insert Hyperlink	แทรกลิงก์
++	Insert Left	แทรกด้านซ้าย
++	Insert Right	แทรกด้านขวา
++	Insert Table	แทรกตาราง
++	Insert Table…	แทรกตาราง…
++	Insert\nAbove	แทรก\nด้านบน
++	Insert…	แทรก…
++	Inset	ขอบจม
++	Interface language:	ภาษาของโปรแกรม:
++	Interface size	ขนาดหน้าจอโปรแกรม
++	Join the ArtCraft community on Discord	ชุมชน ArtCraft บน Discord
++	Keep Text Only	เก็บเฉพาะข้อความ
++	Last Column	คอลัมน์สุดท้าย
++	Line Spacing	ระยะห่างบรรทัด
++	Line Spacing Options…	ตัวเลือกระยะห่างบรรทัด…
++	Line with Markers	เส้นพร้อมเครื่องหมาย
++	Lock aspect ratio	ล็อกสัดส่วน
++	Long Dash	ขีดยาว
++	Long Dash Dot	ขีดยาวจุด
++	Mark as decorative	กำหนดว่าเป็นของตกแต่ง
++	Mark selected text as:	กำหนดข้อความที่เลือกเป็น:
++	Match case	ตรงตามตัวพิมพ์ใหญ่-เล็ก
++	Measurement units:	หน่วยวัด:
++	Missing alternative text	ไม่มีข้อความแสดงแทน
++	Metal	โลหะ
++	More Columns…	คอลัมน์เพิ่มเติม…
++	Multiple	หลายรายการ
++	Narrow	แคบ
++	New Comment	ข้อคิดเห็นใหม่
++	New\nComment	ข้อคิดเห็น\nใหม่
++	New\nWindow	หน้าต่าง\nใหม่
++	No Reflection	ไม่มีเงาสะท้อน
++	No Soft Edges	ไม่มีขอบนุ่ม
++	No contributor data was built into this copy.	สำเนานี้ไม่ได้รวมข้อมูลผู้ร่วมพัฒนาไว้
++	No Glow	ไม่เรืองแสง
++	No Shadow	ไม่มีเงา
++	No fill	ไม่เติมสี
++	No line	ไม่มีเส้น
++	No model credits were built into this copy.	สำเนานี้ไม่ได้รวมเครดิตของโมเดลไว้
++	Not saved yet	ยังไม่ได้บันทึก
++	Notes	หมายเหตุ
++	Nudge	ขยับทีละนิด
++	Number of columns:	จำนวนคอลัมน์:
++	Number of rows:	จำนวนแถว:
++	Numbering	ลำดับเลข
++	Opening {name}…	กำลังเปิด {name}…
++	Outline	เค้าร่าง
++	Page Setup…	การตั้งค่าหน้า…
++	Paragraph…	ย่อหน้า…
++	Paste (⌘V)	วาง (⌘V)
++	Paste Formatting	วางการจัดรูปแบบ
++	Paste Special…	วางแบบพิเศษ…
++	Picture	รูป
++	Picture Border	เส้นขอบรูปภาพ
++	Picture Format	รูปแบบรูปภาพ
++	Picture source	แหล่งรูปภาพ
++	Picture Styles	สไตล์รูปภาพ
++	Pictures	รูปภาพ
++	Pie	วงกลม
++	Position and Size	ตำแหน่งและขนาด
++	Post	โพสต์
++	Preset gradients	ชุดไล่สีสำเร็จรูป
++	Product Information	ข้อมูลผลิตภัณฑ์
++	Promote	โปรโมท
++	Quick Access Toolbar	แถบเครื่องมือด่วน
++	Radar	เรดาร์
++	Record	ระเบียน
++	Reflection	เงาสะท้อน
++	Reject	ไม่ใช้
++	Remove from Quick Access Toolbar	เอาออกจากแถบเครื่องมือด่วน
++	Remove from Recent	เอาออกจากรายการล่าสุด
++	Remove stop	ลบหยุด
++	Reopen	เปิดใหม่
++	Replace All	แทนที่ทั้งหมด
++	Replace text as you type	แทนที่ข้อความขณะพิมพ์
++	Replace with:	แทนที่ด้วย:
++	Replace…	แทนที่…
++	Reply…	ตอบกลับ…
++	Reset Crop	รีเซ็ตการครอบตัด
++	Reset Picture	รีเซ็ตรูปภาพ
++	Resolve	ทำเสร็จแล้ว
++	Revisions	การแก้ไข
++	Right-to-Left Text Direction	ทิศทางข้อความขวาไปซ้าย
++	Rotate Left 90°	หมุนซ้าย 90°
++	Rotate Right 90°	หมุนขวา 90°
++	Rotate all text 270°	หมุนข้อความทั้งหมด 270°
++	Rotate all text 90°	หมุนข้อความทั้งหมด 90°
++	Rotate with shape	หมุนไปกับรูปร่าง
++	Round Dot	จุดกลม
++	Rounded	มน
++	Save as type	บันทึกเป็นชนิด
++	Saved {name}	บันทึก {name} แล้ว
++	Scatter	กระจาย
++	ScreenTip:	คำแนะนำบนจอ:
++	Scroll ribbon left	เลื่อนริบบอนไปซ้าย
++	Scroll ribbon right	เลื่อนริบบอนไปขวา
++	Search icons	ค้นหาไอคอน
++	Select a chart first.	เลือกแผนภูมิก่อน
++	Selected text	ข้อความที่เลือก
++	Sentence case.	ตัวใหญ่ต้นประโยค
++	Shading	แรเงา
++	Shape Fill	สีเติมรูปร่าง
++	Shape Format	รูปแบบรูปร่าง
++	Shape Outline	เส้นกรอบรูปร่าง
++	Show\nComments	แสดง\nข้อคิดเห็น
++	Single	เส้นเดียว
++	Small caps	ตัวพิมพ์ใหญ่ขนาดเล็ก
++	SmartArt Design	ออกแบบ SmartArt
++	SmartArt Styles	สไตล์ SmartArt
++	Snap	ดูดติด
++	Soft Edges	ขอบนุ่ม
++	Solid	ทึบ
++	Solid fill	สีเติมทึบ
++	Solid line	เส้นทึบ
++	Spacing (pt):	ระยะห่าง (pt):
++	Split Cells	แยกเซลล์
++	Square Dot	จุดเหลี่ยม
++	Stacked Area	พื้นที่แบบเรียงซ้อน
++	Stacked Bar	แท่งแบบเรียงซ้อน
++	Stacked Column	คอลัมน์แบบเรียงซ้อน
++	Stacked Line	เส้นแบบเรียงซ้อน
++	Standard Colors	สีมาตรฐาน
++	Stock	หุ้น
++	Swedish	สวีเดน
++	Table Design	ออกแบบตาราง
++	Table Style Options	ตัวเลือกสไตล์ตาราง
++	Table Styles	สไตล์ตาราง
++	Tabs…	แท็บ…
++	Text Box	กล่องข้อความ
++	Text Direction	ทิศทางข้อความ
++	Text Effects	เอฟเฟกต์ข้อความ
++	Text Fill	สีเติมข้อความ
++	Text Highlight Color	สีเน้นข้อความ
++	Text Outline	เส้นกรอบข้อความ
++	Text Pane	บานหน้าต่างข้อความ
++	Text\nBox	กล่อง\nข้อความ
++	Theme Colors	สีของธีม
++	Themes	ธีม
++	Thesaurus	อรรถาภิธาน
++	Tight	ชิด
++	Timing	เวลา
++	Total Row	แถวผลรวม
++	Transition	การเปลี่ยนแปลง
++	Trim	ตัดแต่ง
++	Type Text	พิมพ์ข้อความ
++	Update automatically	อัปเดตอัตโนมัติ
++	Vertical alignment	การจัดแนวตั้ง
++	Volume	ปีที่ (Volume)
++	Waterfall	น้ำตก
++	Wide	กว้าง
++	With:	ด้วย:
++	Zoom to	ซูมไปที่
++	{name} options	{name} options
++	Add comments	เพิ่มความคิดเห็น
++	Align Center	กึ่งกลาง
++	All Borders	เส้นขอบทั้งหมด
++	Bottom Border	เส้นขอบล่าง
++	Bottom left	ล่างซ้าย
++	Bottom right	ล่างขวา
++	Box	กรอบ
++	Cap type	ปลายเส้น
++	Check Accessibility	ตรวจสอบการช่วยสำหรับการเข้าถึง
++	Checking for updates…	กำลังตรวจสอบการอัปเดต…
++	Contract	สัญญา
++	Create PDF	สร้าง PDF
++	Cube	คิวบ์
++	Dissolve	ละลาย
++	Emphasis	เน้น
++	Fade	จางลง
++	Fill Color	เติมสี
++	Format Painter	คัดลอกรูปแบบ
++	From Left	จากซ้าย
++	From Right	จากขวา
++	Gallery	แกลเลอรี
++	Grab bag	เบ็ดเตล็ด
++	In	ใน
++	Inside Borders	เส้นขอบภายใน
++	Inside Horizontal Border	เส้นขอบแนวนอนด้านใน
++	Inside Vertical Border	เส้นขอบแนวตั้งด้านใน
++	Layouts	เค้าโครง
++	Left Border	เส้นขอบซ้าย
++	Link…	ลิงก์…
++	No Border	ไม่มีเส้นขอบ
++	No Fill	ไม่เติมสี
++	No Outline	ไม่มีเส้นกรอบ
++	No Transform	ไม่แปลงรูป
++	Out	ออก
++	Outside Borders	เส้นขอบภายนอก
++	Page Number	เลขหน้า
++	PDF (*.pdf)	PDF (*.pdf)
++	pt	pt
++	Right Border	เส้นขอบขวา
++	Ripple	ระลอกคลื่น
++	Selection Pane	บานหน้าต่างการเลือก
++	Spin	สปิน
++	tOGGLE cASE	สลับตัวพิมพ์เล็กใหญ่
++	Top Border	เส้นขอบบน
++	Top left	บนซ้าย
++	Top right	บนขวา
++	Wind	ลม
++	Zigzag	ซิกแซก
++	Zoom…	ย่อ/ขยาย…
++	Selection	ส่วนที่เลือก
++	Comments	ข้อคิดเห็น
++	Editor	บรรณาธิการ
++	Previous	ก่อนหน้า
++	Next	ถัดไป
++	Cancel	ยกเลิก
++	Reset	รีเซ็ต
++	Zoom	ย่อ/ขยาย
++	Black	ดำ
++	White	ขาว
++	Resume	ดำเนินการต่อ
++	Pause	หยุดชั่วคราว
++	Ribbon	ริบบอน
++	Home	หน้าแรก
++	Layout	การจัดหน้า
++	Insert	แทรก
++	Draw	วาด
++	Review	ตรวจทาน
++	View	มุมมอง
++	File	ไฟล์
++	Regular	ปกติ
++	Bold	ตัวหนา
++	Status Bar	แถบสถานะ
++	Language	ภาษา
++	Normal	ปกติ
++	Zoom Out	ย่อ
++	Zoom In	ขยาย
++	New	สร้าง
++	Open	เปิด
++	Info	ข้อมูล
++	Save As	บันทึกเป็น
++	Print	พิมพ์
++	Export	ส่งออก
++	About	เกี่ยวกับ
++	Save	บันทึก
++	Close	ปิด
++	Options	ตัวเลือก
++	Audio	เสียง
++	Video	วีดีโอ
++	Presentation	การนำเสนอ
++	Enter	ป้อน
++	Backspace	Backspace
++	Delete	ลบ
++	Tab	แท็บ
++	Left	ซ้าย
++	Right	ขวา
++	Up	ขึ้น
++	Down	ลง
++	Space	ช่องว่าง
++	Ruler	ไม้บรรทัด
++	Guides	เส้นไกด์
++	Grayscale	ระดับสีเทา
++	New Window	หน้าต่างใหม่
++	Preferences…	การตั้งค่า…
++	Interface Language	ภาษาของหน้าจอ
++	Open…	เปิด…
++	Save As…	บันทึกเป็น…
++	Export…	ส่งออก…
++	Find…	ค้นหา…
++	Tool	เครื่องมือ
++	Fill	เติม
++	Line	เส้น
++	Columns	คอลัมน์
++	Effects	ผลกระทบ
++	Automatic	อัตโนมัติ
++	Color	สี
++	Transparency	ความโปร่งใส
++	Gradient	การไล่ระดับสี
++	Width	ความกว้าง
++	Triple	สามเส้น
++	Flat	เรียบ
++	Round	มน
++	Square	สี่เหลี่ยมจัตุรัส
++	Miter	ตุ้มปี่
++	None	ไม่มี
++	Arrow	ลูกศร
++	Diamond	สี่เหลี่ยมข้าวหลามตัด
++	Oval	วงรี
++	Small	เล็ก
++	Medium	ปานกลาง
++	Large	ใหญ่
++	Top	บน
++	Bottom	ล่าง
++	Horizontal	แนวนอน
++	Vertical	แนวตั้ง
++	Both	ทั้งคู่
++	Alignment	การจัดแนว
++	Middle	ตรงกลาง
++	Brightness	Brightness
++	Contrast	Contrast
++	Saturation	ความอิ่มตัว
++	Rename	เปลี่ยนชื่อ
++	Bring Forward	นำมาข้างหน้า
++	Send Backward	ส่งไปข้างหลัง
++	Show All	แสดงทั้งหมด
++	Hide All	ซ่อนทั้งหมด
++	Bring to Front	นำมาไว้ข้างหน้า
++	Send to Back	ส่งกลับ
++	Show	แสดง
++	Hide	ซ่อน
++	Unlock	ปลดล็อก
++	Lock	ล็อก
++	Top Left	ซ้ายบน
++	Top Right	ขวาบน
++	Bottom Left	ล่างซ้าย
++	Bottom Right	ล่างขวา
++	Mirror	Mirror
++	Shadow	เงา
++	Ignore All	ละเว้นทั้งหมด
++	Add to Dictionary	เพิ่มในพจนานุกรม
++	Spelling	การสะกดคำ
++	Direction	ทิศทาง
++	Type	ชนิด
++	Angle	มุม
++	Pattern	รูปแบบ
++	Stop color	สีของจุดไล่สี
++	Linear	เชิงเส้น
++	Rectangular	สี่เหลี่ยม
++	Path	เส้นทาง
++	Radial	เรเดียล
++	Cross	กากบาท
++	Wave	คลื่น
++	Background	พื้นหลัง
++	Repeat	ทำซ้ำ
++	Animation	ภาพเคลื่อนไหว
++	Move Up	ย้ายขึ้น
++	Move Down	ย้ายลง
++	Remove	เอาออก
++	Synonyms	คำพ้องความหมาย
++	Full	เต็ม
++	Size	ขนาด
++	Blur	เบลอ
++	Distance	ระยะทาง
++	Height	ความสูง
++	Depth	ความลึก
++	Contour	คอนทัวร์
++	Lighting	แสงสว่าง
++	Presets	ค่าสำเร็จรูป
++	Position	ตำแหน่ง
++	From	จาก
++	Rotation	การหมุน
++	Preview	ตัวอย่าง
++	Align	จัดแนว
++	Rotate	หมุน
++	Arrange	จัดเรียง
++	Group	จัดกลุ่ม
++	Ungroup	ยกเลิกการจัดกลุ่ม
++	Flip Vertical	พลิกแนวตั้ง
++	Flip Horizontal	พลิกแนวนอน
++	Align Left	จัดชิดซ้าย
++	Align Right	จัดชิดขวา
++	Undo	เลิกทำ
++	Redo	ทำซ้ำ
++	Find	ค้นหา
++	Fit	พอดี
++	Window	หน้าต่าง
++	Appearance	ลักษณะที่ปรากฏ
++	Start	เริ่ม
++	Exit	ออก
++	To	ถึง
++	Colors	สี
++	Fonts	แบบอักษร
++	Customize	ปรับแต่ง
++	Headings	หัวแถวและคอลัมน์
++	Learn More	เรียนรู้เพิ่มเติม
++	Play	เล่น
++	Low	ต่ำ
++	High	สูง
++	Adjust	ปรับ
++	Remove Background	ลบพื้นหลัง
++	Resolution	ความละเอียด
++	Tables	ตาราง
++	Table	ตาราง
++	Images	รูปภาพ
++	Shapes	รูปร่าง
++	Links	ลิงก์
++	Link	ลิงก์
++	Comment	ข้อคิดเห็น
++	Text	ข้อความ
++	Symbols	สัญลักษณ์
++	Illustrations	ภาพประกอบ
++	Chart types	ชนิดแผนภูมิ
++	Header & Footer	หัวและท้ายกระดาษ
++	Symbol	สัญลักษณ์
++	Tools	เครื่องมือ
++	Pens	ปากกา
++	Convert	แปลง
++	Select	เลือก
++	Eraser	ยางลบ
++	Pencil	ดินสอ
++	Weight	น้ำหนัก
++	Arrows	ลูกศร
++	List	รายการ
++	Process	กระบวนการ
++	Cycle	วงจร
++	Relationship	ความสัมพันธ์
++	Matrix	เมทริกซ์
++	Pyramid	พีระมิด
++	Centered	กึ่งกลาง
++	Perspective	เปอร์สเปกทีฟ
++	Preserve	อนุรักษ์
++	Title	ชื่อเรื่อง
++	Header	หัวกระดาษ
++	Date	วันที่
++	Page Layout	เค้าโครงหน้ากระดาษ
++	Paste	วาง
++	Cut	ตัด
++	Copy	คัดลอก
++	Format	รูปแบบ
++	Font	ฟอนต์
++	Font size	ขนาดแบบอักษร
++	Change Case	เปลี่ยนตัวพิมพ์
++	No Color	ไม่มีสี
++	Bullet	หัวข้อย่อย
++	Align Text	จัดแนวข้อความ
++	Shape Effects	เอฟเฟกต์รูปร่าง
++	Clipboard	คลิปบอร์ด
++	Paragraph	ย่อหน้า
++	Drawing	ภาพวาด
++	Editing	การแก้ไข
++	Replace	แทนที่
++	Increase Font Size	เพิ่มขนาดฟอนต์
++	Decrease Font Size	ลดขนาดฟอนต์
++	Italic	ตัวเอียง
++	Underline	ขีดเส้นใต้
++	Strikethrough	ขีดทับ
++	Superscript	ตัวยก
++	Subscript	ตัวห้อย
++	Justify	เต็มแนว
++	Stacked	ซ้อนตั้ง
++	Borders	เส้นขอบ
++	Dot	จุด
++	Rows & Columns	แถวและคอลัมน์
++	Merge	ผสาน
++	Cell Size	ขนาดเซลล์
++	Translate	แปลภาษา
++	Compare	เปรียบเทียบ
++	Proofing	การพิสูจน์อักษร
++	Accessibility	การช่วยสำหรับการเข้าถึง
++	Show Comments	แสดงข้อคิดเห็น
++	Search commands	ค้นหาคำสั่ง
++	Create Graphic	สร้างกราฟิก
++	Transform	แปลงร่าง
++	Warp	บิด
++	Insert Shapes	แทรกรูปร่าง
++	Shape Styles	สไตล์รูปร่าง
++	Decorative Text Styles	สไตล์ข้อความตกแต่ง
++	Create	สร้าง
++	Add	เพิ่ม
++	General	ทั่วไป
++	Interface language	ภาษาของหน้าจอ
++	Inches	นิ้ว
++	Centimeters	เซนติเมตร
++	Preferences	การตั้งค่า
++	Punctuation	เครื่องหมายวรรคตอน
++	Currency	สกุลเงิน
++	Greek	ภาษากรีก
++	Update	อัปเดต
++	Paper	กระดาษ
++	Text box	กล่องข้อความ
++	Rectangle	สี่เหลี่ยมผืนผ้า
++	Name:	ชื่อ:
++	Graphic	กราฟิก
++	Name	ชื่อ
++	Custom	กำหนดเอง
++	Select All	เลือกทั้งหมด
++	Display	การแสดงผล
++	OK	ตกลง
++	Orientation:	การวางแนว:
++	Portrait	แนวตั้ง
++	Landscape	แนวนอน
++	Size:	ขนาด:
++	Format:	รูปแบบ:
++	Apply	นำไปใช้
++	Your changes will be lost if you don't save them.	การเปลี่ยนแปลงของคุณจะหายไปหากไม่บันทึก
++	Paste Special	วางแบบพิเศษ
++	Date and Time	วันที่และเวลา
++	Japanese	ญี่ปุ่น
++	Chart data	ข้อมูลแผนภูมิ
++	Spacing	ระยะห่าง
++	AaBbCcDd	กขคง AaBb
++	Dotted	ลายจุด
++	Baseline	พื้นฐาน
++	Rulers	ไม้บรรทัด
++	Grid	เส้นตาราง
++	Canvas	ผ้าใบ
++	English (Australia)	อังกฤษ (ออสเตรเลีย)
++	English (Canada)	อังกฤษ (แคนาดา)
++	Pen	ปากกา
++	All	ทั้งหมด
++	Properties	คุณสมบัติ
++	Subject	เรื่อง
++	Tags	แท็ก
++	Categories	หมวดหมู่
++	Company	บริษัท
++	Author	ผู้เขียน
++	Revert	ย้อนกลับเป็นฉบับที่บันทึกไว้
++	Location	ตำแหน่งที่ตั้ง
++	Download	ดาวน์โหลด
++	Light	สว่าง
++	Dark	มืด
++	Templates	แม่แบบ
++	Recent	ล่าสุด
++	Browse	เรียกดู
++	Settings	การตั้งค่า
++	Orientation	การวางแนว
++	File type	ชนิดไฟล์
++	% of all commits	% ของคอมมิตทั้งหมด
++	(Custom)	(กำหนดเอง)
++	(none)	(ไม่มี)
++	1 file	1 ไฟล์
++	16 bit	16 บิต
++	24 bits/pixel	24 บิต/พิกเซล
++	32 bits/pixel	32 บิต/พิกเซล
++	8 bit	8 บิต
++	Absolute	แน่นอน
++	Absolute Colorimetric	การวัดสีแบบสัมบูรณ์
++	Accented Edges	ขอบเน้น
++	Accurate	แม่นยำ
++	Actions	การทำงาน
++	Activate Panel	เปิดใช้งานแผง
++	Active	ใช้งานอยู่
++	Actual Size	ขนาดจริง
++	Adaptive	ปรับตัว
++	Add a comment	เพิ่มความคิดเห็น
++	Add to favorites	เพิ่มในรายการโปรด
++	Add to Swatches	เพิ่มลงในสวอตช์
++	Adjustments	การปรับแต่ง
++	Advanced	ขั้นสูง
++	Align left	จัดชิดซ้าย
++	Align right	จัดชิดขวา
++	Alignment:	การจัดแนว:
++	All Caps	ตัวพิมพ์ใหญ่ทั้งหมด
++	All files	ไฟล์ทั้งหมด
++	All Layers	ทุกเลเยอร์
++	All pages	ทุกหน้า
++	All Slices	ชิ้นทั้งหมด
++	Alpha	อัลฟ่า
++	Alt	Alt
++	Always	เสมอ
++	Amount	จำนวน
++	Amount:	จำนวน:
++	Angle:	มุม:
++	Animation effects	เอฟเฟกต์ภาพเคลื่อนไหว
++	Anti-Alias	ต่อต้านนามแฝง
++	Anti-alias	ต่อต้านนามแฝง
++	Any	อะไรก็ได้
++	Appearance Settings…	การตั้งค่าลักษณะที่ปรากฏ…
++	Application	แอปพลิเคชัน
++	Apply Character Style	ใช้สไตล์อักขระ
++	Apply Data Set	ใช้ชุดข้อมูล
++	Apply to:	ใช้กับ:
++	Arc	อาร์ค
++	Area	พื้นที่
++	Artboard	อาร์ตบอร์ด
++	Artboards	อาร์ตบอร์ด
++	ArtCraft	อาร์ตคราฟต์
++	ArtCraft Website	เว็บไซต์อาร์ตคราฟต์
++	ArtCraft website	เว็บไซต์ ArtCraft
++	Artistic	เชิงศิลปะ
++	Ascending	น้อยไปมาก
++	Aspect Ratio	อัตราส่วนภาพ
++	Assign	กำหนด
++	Assign Profile…	กำหนดโปรไฟล์…
++	Author:	ผู้เขียน:
++	Auto	อัตโนมัติ
++	Auto ({percent}%)	อัตโนมัติ ({percent}%)
++	Auto Color	สีอัตโนมัติ
++	Automate	อัตโนมัติ
++	Automatically	อัตโนมัติ
++	AutoSave	บันทึกอัตโนมัติ
++	Available	พร้อมใช้งาน
++	Average	เฉลี่ย
++	Background Color	สีพื้นหลัง
++	Background Contents	เนื้อหาพื้นหลัง
++	Balance	ยอดคงเหลือ
++	Bar	แท่ง
++	Baseline Shift	การเปลี่ยนแปลงพื้นฐาน
++	Basic	ขั้นพื้นฐาน
++	Basic Latin	ภาษาละตินขั้นพื้นฐาน
++	Batch	แบทช์
++	Batch…	แบทช์…
++	Bend:	โค้งงอ:
++	Bicubic	ไบคิวบิค
++	Binary assets added	ไฟล์ไบนารีที่เพิ่ม
++	Binary assets removed	ไฟล์ไบนารีที่เอาออก
++	Bitmap	บิตแมป
++	Black & White	ขาวดำ
++	Black and white	ขาวดำ
++	Black Intensity	ความเข้มของสีดำ
++	Blacks	คนผิวดำ
++	Blend Mode	โหมดผสมผสาน
++	Blending Mode	โหมดการผสม
++	Block	บล็อก
++	Blocks	บล็อก
++	Blue	สีฟ้า
++	Blur Angle	มุมเบลอ
++	Both sides	ทั้งสองด้าน
++	Bottom:	ล่าง:
++	Break Link	ตัดลิงก์
++	Browse…	เรียกดู…
++	Brush Strokes	แปรงจังหวะ
++	Brushes	แปรง
++	Bulge	นูน
++	Calculate	คำนวณ
++	Caption	คำบรรยายภาพ
++	Cascade	น้ำตก
++	Case Sensitive	คำนึงถึงขนาดตัวพิมพ์
++	Category:	หมวดหมู่:
++	Center X	เซ็นเตอร์เอ็กซ์
++	Center Y	เซ็นเตอร์ วาย
++	Change	เปลี่ยน
++	Change All	เปลี่ยนทั้งหมด
++	Change Panel Layout	เปลี่ยนเค้าโครงแผง
++	Channel	ช่อง
++	Channel Mixer	มิกเซอร์ช่อง
++	Channels	ช่อง
++	Character	ตัวละคร
++	Character Styles	ลักษณะตัวละคร
++	Characters	ตัวอักษร
++	Check for Updates	ตรวจสอบการอัปเดต
++	Check for updates	ตรวจหาการอัปเดต
++	Check Spelling…	ตรวจสอบการสะกด…
++	Checkerboard	กระดานหมากรุก
++	Choose…	เลือก…
++	Circle	วงกลม
++	City	เมือง
++	Clarity	ความชัดเจน
++	Classic	คลาสสิค
++	Clear	ล้าง
++	Clear Guides	ล้างคำแนะนำ
++	Clear History	ล้างประวัติ
++	Clear Recent Files	ล้างไฟล์ล่าสุด
++	Clipping Mask	คลิปปิ้งมาสก์
++	Close (Esc)	ปิด (Esc)
++	Close All	ปิดทั้งหมด
++	Close Panel	ปิดแผง
++	Cmd	คำสั่ง
++	CMYK Color	สี CMYK
++	CMYK:	สี CMYK:
++	Coarse Dots	จุดหยาบ
++	Collapse	ยุบ
++	Collate	เรียงชุด
++	Color Balance	ความสมดุลของสี
++	Color Burn	ทับสี
++	Color Dodge	ทับแสงสี
++	Color Management	การจัดการสี
++	Color Mode	โหมดสี
++	Color Picker	ตัวเลือกสี
++	Color Settings	การตั้งค่าสี
++	Color Settings…	การตั้งค่าสี…
++	Color Swatches	ตัวอย่างสี
++	Color Table	ตารางสี
++	Color:	สี:
++	Colorize	ปรับสี
++	Colors:	สี:
++	Color…	สี…
++	Colour	สี
++	Column width	ความกว้างของคอลัมน์
++	Columns:	คอลัมน์:
++	Combine	รวม
++	Command	คำสั่ง
++	Commands:	คำสั่ง:
++	Commits	คอมมิต
++	Comparison	การเปรียบเทียบ
++	Compatibility	ความเข้ากันได้
++	Compression	การบีบอัด
++	Cone	กรวย
++	Contains	มีคำว่า
++	Continue	ดำเนินการต่อ
++	Contributors	ผู้ร่วมพัฒนา
++	Convert to Shape	แปลงเป็นรูปร่าง
++	Convert to sRGB	แปลงเป็น sRGB
++	Copies	สำเนา
++	Copies:	จำนวนสำเนา:
++	Copyright	ลิขสิทธิ์
++	Copyrighted	มีลิขสิทธิ์
++	Corner	มุม
++	Corners	มุม
++	Correction	การแก้ไข
++	Couldn't open {name}: {e}	เปิด {name} ไม่ได้: {e}
++	Country	ประเทศ
++	Create Clipping Mask	สร้างมาสก์ตัด
++	Crosshatch	ครอสแฮทช์
++	Crystallize…	ตกผลึก…
++	Ctrl	กดปุ่ม Ctrl
++	Current	ปัจจุบัน
++	Current page	หน้าปัจจุบัน
++	Curve	เส้นโค้ง
++	Curves	เส้นโค้ง
++	Curves…	เส้นโค้ง…
++	Customize…	ปรับแต่ง…
++	Cyan	สีฟ้า
++	Dark Gray	สีเทาเข้ม
++	Dark gray	สีเทาเข้ม
++	Dark Strokes	จังหวะมืด
++	Dark Theme	ธีมสีเข้ม
++	Darken	ทำให้มืดลง
++	Darkness	ความมืด
++	Dashed	เส้นประ
++	Data	ข้อมูล
++	Data Sets	ชุดข้อมูล
++	Date format	รูปแบบวันที่
++	Dates	วันที่
++	Default	ค่าเริ่มต้น
++	Delete Brush	ลบแปรง
++	Delete Group	ลบกลุ่ม
++	Delete Layer	ลบเลเยอร์
++	Delete Style	ลบสไตล์
++	Delete Workspace	ลบพื้นที่ทำงาน
++	Deleted	ลบแล้ว
++	Desaturate	ลดความอิ่มตัว
++	Descending	มากไปน้อย
++	Description	คำอธิบาย
++	Description:	คำอธิบาย:
++	Deselect	ยกเลิกการเลือก
++	Deselect All	ยกเลิกการเลือกทั้งหมด
++	Destination	จุดหมายปลายทาง
++	Details	รายละเอียด
++	Diagonal	เส้นทแยงมุม
++	Diameter	เส้นผ่านศูนย์กลาง
++	Diameter:	เส้นผ่านศูนย์กลาง:
++	Difference	แตกต่าง
++	Diffuse Glow	กระจายแสง
++	Diffusion	การแพร่กระจาย
++	Digits	ตัวเลข
++	Direct Selection Tool	เครื่องมือการเลือกโดยตรง
++	Direction Balance	ทิศทางสมดุล
++	Direction:	ทิศทาง:
++	Discard	ละทิ้ง
++	Discord	ความไม่ลงรอยกัน
++	Discretionary Ligatures	ดุลยพินิจผูกมัด
++	Dismiss	ยกเลิก
++	Display name	ชื่อที่แสดง
++	Distort	บิดเบี้ยว
++	Distortion	การบิดเบือน
++	Distribute	แจกจ่าย
++	Divide	แบ่ง
++	Dock Panel	แผงท่าเรือ
++	Document	เอกสาร
++	Document Title	ชื่อเรื่องเอกสาร
++	Documents	เอกสาร
++	Don't Save	ไม่บันทึก
++	Done	เสร็จสิ้น
++	Dots	จุด
++	Double-click	ดับเบิลคลิก
++	Draft	ร่าง
++	Drop Shadow	วางเงา
++	Drop Shadow…	วางเงา…
++	Duplicate	ทำซ้ำ
++	Duplicate Layer	เลเยอร์ซ้ำ
++	Duplicate…	ทำสำเนา…
++	Duplication	การทำสำเนา
++	Dutch	ดัตช์
++	Dynamic	ไดนามิก
++	Edge	ขอบ
++	Edge Brightness	ความสว่างของขอบ
++	Edge Intensity	ความเข้มของขอบ
++	Edge Only	ขอบเท่านั้น
++	Edge Simplicity	ความเรียบง่ายแบบขอบ
++	Edge Thickness	ความหนาของขอบ
++	Edge Width	ความกว้างของขอบ
++	Edit	แก้ไข
++	Edit Contents	แก้ไขเนื้อหา
++	Edit Toolbar	แก้ไขแถบเครื่องมือ
++	Edit…	แก้ไข…
++	Elevation	ระดับความสูง
++	Eliminate	กำจัด
++	Ellipse	วงรี
++	Ellipse Tool	เครื่องมือวงรี
++	Ellipsis	จุดไข่ปลา
++	Em Dash	ขีดยาว (Em)
++	Em Space	ช่องว่าง Em
++	Emboss	ลายนูน
++	En Dash	ขีดกลาง (En)
++	En Space	ช่องว่าง En
++	Enable	เปิดใช้งาน
++	Endpoint	จุดปลาย
++	Entire Font	แบบอักษรทั้งหมด
++	Envelope DL	ซองจดหมาย DL
++	Erase	ลบ
++	Eraser Tool	เครื่องมือยางลบ
++	Error	เกิดข้อผิดพลาด
++	Even Fields	แม้กระทั่งฟิลด์
++	Even pages only	เฉพาะหน้าคู่
++	Exact	แน่นอน
++	Example: {sample}	ตัวอย่าง: {sample}
++	Exclusion	ยกเว้น
++	Expand	ขยาย
++	Export As	ส่งออกเป็น
++	Export As…	ส่งออกเป็น…
++	Export PDF	ส่งออก PDF
++	Export to	ส่งออกไปที่
++	Exported to {path}	ส่งออกไปที่ {path} แล้ว
++	Exported {path}	ส่งออก {path} แล้ว
++	Exposure	การเปิดรับแสง
++	Expression	นิพจน์
++	Extract	แยกออกมา
++	Eyedropper	ยาหยอดตา
++	Eyedropper Tool	เครื่องมือหยดสี
++	Faded Film	ฟิล์มซีด
++	Feather	ขนนก
++	Field	ช่อง
++	Field properties	คุณสมบัติช่อง
++	Fields	ช่อง
++	Fields:	ฟิลด์:
++	File Handling	การจัดการไฟล์
++	File Info…	ข้อมูลไฟล์…
++	File Name	ชื่อไฟล์
++	Files	ไฟล์
++	Fill:	กรอก:
++	Filter	กรอง
++	Find and Replace	ค้นหาและแทนที่
++	Find Next	ค้นหาถัดไป
++	Find:	ค้นหา:
++	Fine Dots	จุดละเอียด
++	Finish	Finish
++	First	แรก
++	First commit	คอมมิตแรก
++	Fit in View	พอดีในมุมมอง
++	Fixed	แก้ไขแล้ว
++	Flatten	รวมเข้ากับหน้า
++	Flip	พลิก
++	Focus	โฟกัส
++	Folder	โฟลเดอร์
++	Font Size	ขนาดฟอนต์
++	Font Size:	ขนาดตัวอักษร:
++	Font:	แบบอักษร:
++	Fractions	เศษส่วน
++	Frame	กรอบ
++	Free	ฟรี
++	Free Transform	แปลงอิสระ
++	Frequency	ความถี่
++	Frosted	ฝ้า
++	Full Screen	เต็มหน้าจอ
++	Full Screen Mode	โหมดเต็มหน้าจอ
++	Functions	ฟังก์ชั่น
++	Gamma	แกมมา
++	Gamma Correction	การแก้ไขแกมมา
++	Gamut Warning	คำเตือนขอบเขต
++	Gaussian Blur	เกาส์เซียนเบลอ
++	Gaussian Blur…	เบลอแบบเกาส์เซียน…
++	General…	ทั่วไป…
++	Generate	สร้าง
++	Geometry	เรขาคณิต
++	GitHub	GitHub
++	Glass	แก้ว
++	Global	ทั่วโลก
++	Glow Brightness	ความสว่างสดใส
++	Glow Size	ขนาดเรืองแสง
++	Glyphs	ร่ายมนตร์
++	Good	ดี
++	Gradient Tool	เครื่องมือไล่ระดับสี
++	Gradients	การไล่ระดับสี
++	Grain	ธัญพืช
++	Graininess	ความหยาบ
++	Grainy Dots	จุดหยาบ
++	Graphics	กราฟิก
++	Gray	สีเทา
++	Gray Gamma 2.2	แกมมาสีเทา 2.2
++	Green	สีเขียว
++	Grid Size:	ขนาดตาราง:
++	Grid view	มุมมองตาราง
++	Gridline every	เส้นตารางทุกๆ
++	Group with	กลุ่มด้วย
++	Groups	กลุ่ม
++	Halftone Pattern	รูปแบบฮาล์ฟโทน
++	Hand Tool	เครื่องมือมือ
++	Hard	ยาก
++	Hard Light	แสงแข็ง
++	Hard Mix	ฮาร์ดมิกซ์
++	Heart	หัวใจ
++	Height:	ความสูง:
++	Help	วิธีใช้
++	Hexagon	หกเหลี่ยม
++	Hidden	ซ่อน
++	Hidden text	ข้อความที่ซ่อนอยู่
++	Hide Grid	ซ่อนกริด
++	Hide Others	ซ่อนผู้อื่น
++	High Resolution	ความละเอียดสูง
++	High resolution	ความละเอียดสูง
++	Highlight Area	พื้นที่ไฮไลท์
++	Highlights	ไฮไลท์
++	Hindi	ฮินดี
++	Histogram	ฮิสโตแกรม
++	History	ประวัติศาสตร์
++	Hollow	กลวง
++	Horizontal scale	ขนาดแนวนอน
++	Horizontally	แนวนอน
++	Hue	สี
++	Hue/Saturation…	สี/ความอิ่มตัว…
++	Hyphenation	การใส่ยัติภังค์
++	Icon	ไอคอน
++	Ignore	ไม่สนใจ
++	Image	ภาพ
++	Image Size	ขนาดภาพ
++	Import	นำเข้า
++	Import…	นำเข้า…
++	Index	ดัชนี
++	Inflate	พองตัว
++	Inner Glow…	เปล่งประกายภายใน…
++	Input:	อินพุต:
++	Inside	ข้างใน
++	Inspect Document	ตรวจเอกสาร
++	Install Plug-in	ติดตั้งปลั๊กอิน
++	Install Plug-in…	ติดตั้งปลั๊กอิน…
++	Intensity	ความเข้ม
++	Interface	อินเทอร์เฟซ
++	Interface Theme	ธีมโปรแกรม
++	Interlaced	อินเทอร์เลซ
++	Intersection	จุดตัด
++	Invert	กลับสี
++	Invert Mask	กลับด้านมาสก์
++	Italian	อิตาลี
++	Join our Discord	เข้าร่วม Discord ของเรา
++	Join the ArtCraft Discord	เข้าร่วม ArtCraft Discord
++	Join the ArtCraft Discord…	เข้าร่วม ArtCraft Discord…
++	Join us on Discord	เข้าร่วมกับเราบน Discord
++	just now	เมื่อครู่
++	Justification	การให้เหตุผล
++	Kerning	การจัดช่องไฟ
++	Keyboard Shortcuts	แป้นพิมพ์ลัด
++	Keyboard Shortcuts…	แป้นพิมพ์ลัด…
++	Keywords	คำสำคัญ
++	Kind	ชนิด
++	Korean	เกาหลี
++	Lab	แล็บ
++	Label	ป้ายกำกับ
++	Labels	ป้ายชื่อ
++	Language Options	ตัวเลือกภาษา
++	Lasso	ลาสโซ
++	Lasso Tool	เครื่องมือบ่วง
++	Last	ล่าสุด
++	Last commit	คอมมิตล่าสุด
++	Later	ภายหลัง
++	Layer	เลเยอร์
++	Layers	เลเยอร์
++	Leading	เป็นผู้นำ
++	Left Diagonal	เส้นทแยงมุมซ้าย
++	Left:	ซ้าย:
++	Legal	กฎหมาย
++	Length	ความยาว
++	Length:	ความยาว:
++	Less	น้อยลง
++	Letter	จดหมาย
++	Level	ระดับ
++	Levels	ระดับ
++	Levels…	ระดับ…
++	Libraries	ห้องสมุด
++	Library	ห้องสมุด
++	Light Blue	ฟ้าอ่อน
++	Light Direction	ทิศทางแสง
++	Light Gray	สีเทาอ่อน
++	Light gray	สีเทาอ่อน
++	Light Intensity	ความเข้มของแสง
++	Light Theme	ธีมแสง
++	Light Type	ประเภทแสง
++	Lighten	ทำให้สว่างขึ้น
++	Lighter Color	สีอ่อนกว่า
++	Lightness	ความเบา
++	Line delta	ผลต่างบรรทัด
++	Line spacing	ระยะห่างบรรทัด
++	Linear Burn	การเผาไหม้เชิงเส้น
++	Linear Gradient	การไล่ระดับสีเชิงเส้น
++	Linear Light	แสงเชิงเส้น
++	Lines	เส้น
++	Lines +/−	บรรทัด +/−
++	Lines added	บรรทัดที่เพิ่ม
++	Lines deleted	บรรทัดที่ลบ
++	List view	มุมมองรายการ
++	Location:	ที่ตั้ง:
++	Lock Guides	ล็อคคำแนะนำ
++	Lock Slices	ล็อคชิ้น
++	Locked	ล็อคแล้ว
++	Long Lines	เส้นยาว
++	Long Strokes	จังหวะยาว
++	lowercase	ตัวพิมพ์เล็ก
++	Luminance	ความสว่าง
++	Luminosity	ความสว่าง
++	Magenta	สีม่วงแดง
++	Magic Wand Tool	เครื่องมือไม้กายสิทธิ์
++	Magnification	การขยาย
++	Margins	ระยะขอบ
++	Mask	มาสก์
++	Matte	แมท
++	Maximize	ขยายใหญ่สุด
++	Maximum	ค่าสูงสุด
++	Measure	วัด
++	Median	ค่ามัธยฐาน
++	Medium Dots	จุดกลาง
++	Medium Gray	สีเทากลาง
++	Medium Lines	เส้นกลาง
++	Merge Cells	ผสานเซลล์
++	Merge Layers	รวมเลเยอร์
++	Merged PRs	PR ที่ผสานแล้ว
++	Mesh	ตาข่าย
++	Message:	ข้อความ:
++	Metadata	ข้อมูลเมตา
++	Method	วิธีการ
++	Mezzotint…	เมซโซตินต์…
++	Midpoint	จุดกึ่งกลาง
++	Midtones	มิดโทน
++	Millimeters	มิลลิเมตร
++	Minimize	ย่อเล็กสุด
++	Minimum	ค่าต่ำสุด
++	Mobile	มือถือ
++	Mode	โหมด
++	Mode:	โหมด:
++	Model	โมเดล
++	Models	แบบจำลอง AI
++	Modern	ทันสมัย
++	Modified	แก้ไขเมื่อ
++	Modify	แก้ไข
++	Monitor RGB	ตรวจสอบ RGB
++	Monochrome	ขาวดำ
++	More	เพิ่มเติม
++	Motion	การเคลื่อนไหว
++	Move	ย้าย
++	Move Panel	ย้ายแผง
++	Multiply	คูณ
++	Name (A–Z)	ชื่อ (A–Z)
++	Navigation	การนำทาง
++	Navigator	นาวิเกเตอร์
++	Neon Glow	นีออนโกลว์
++	Never	ไม่เคย
++	New Document	เอกสารใหม่
++	New document	เอกสารใหม่
++	New from Template	สร้างจากแม่แบบ
++	New Group	กลุ่มใหม่
++	New Guide	คู่มือใหม่
++	New Layer	เลเยอร์ใหม่
++	New Layer…	เลเยอร์ใหม่…
++	New Style…	รูปแบบใหม่…
++	New Swatch…	สวอตช์ใหม่…
++	New Workspace	พื้นที่ทำงานใหม่
++	New Workspace…	พื้นที่ทำงานใหม่…
++	New…	สร้าง…
++	Next Appearance Mode	โหมดรูปลักษณ์ถัดไป
++	Next Change	การแก้ไขถัดไป
++	Next Page	หน้าถัดไป
++	Next page	หน้าถัดไป
++	No	ไม่
++	No Dither	ไม่มีดิเธอร์
++	No Document	ไม่มีเอกสาร
++	No document	ไม่มีเอกสาร
++	No document open	ไม่มีการเปิดเอกสาร
++	No limit	ไม่จำกัด
++	No matches.	ไม่พบ
++	No matching commands	ไม่พบคำสั่งที่ตรงกัน
++	No recent files	ไม่มีไฟล์ล่าสุด
++	No results	ไม่พบผลลัพธ์
++	No Selection	ไม่มีการคัดเลือก
++	No selection	ไม่มีการเลือก
++	Noise	สัญญาณรบกวน
++	Nonbreaking Space	ช่องว่างไม่ตัดบรรทัด
++	NTSC Colors	สี NTSC
++	Number	ตัวเลข
++	Object	วัตถุ
++	Octagon	แปดเหลี่ยม
++	Odd Fields	สนามคี่
++	Odd pages only	เฉพาะหน้าคี่
++	Off	ปิด
++	Offset	ออฟเซ็ต
++	Omit	ละไว้
++	On	เปิด
++	Only Web Colors	เฉพาะสีเว็บเท่านั้น
++	Opacity	ความทึบ
++	Opacity:	ความทึบ:
++	Open link	เปิดลิงก์
++	Open Recent	เปิดล่าสุด
++	OpenType	OpenType
++	Optimized	ปรับให้เหมาะสม
++	Options…	ตัวเลือก…
++	Orange	ส้ม
++	Ordinals	ลำดับ
++	Original	ต้นฉบับ
++	Other	อื่น ๆ
++	Outer Glow…	ภายนอกเรืองแสง…
++	Output	เอาท์พุต
++	Output:	เอาท์พุท:
++	Outside	ภายนอก
++	Overlap:	ส่วนซ้อนทับ:
++	Overlay	โอเวอร์เลย์
++	Package…	แพ็คเกจ…
++	Page	หน้า
++	Page {page} of {pages}	หน้า {page} จาก {pages}
++	Pages	หน้า
++	Painting	จิตรกรรม
++	Panel menu	เมนูแผง
++	Panel Options…	ตัวเลือกแผง…
++	Panels	แผง
++	Paragraph Styles	ลักษณะย่อหน้า
++	Password	รหัสผ่าน
++	Path:	เส้นทาง:
++	Paths	เส้นทาง
++	Pattern Type	ประเภทรูปแบบ
++	Pen Tool	เครื่องมือปากกา
++	Pencil Tool	เครื่องมือดินสอ
++	Pentagon	เพนตากอน
++	Percent	เปอร์เซ็นต์
++	Percentage	เปอร์เซ็นต์
++	Performance	ประสิทธิภาพ
++	Perimeter	เส้นรอบวง
++	Photo	ภาพ
++	Photocopy	ถ่ายเอกสาร
++	Picas	ปิกัส
++	Pin Light	พินไลท์
++	Pink	ชมพู
++	Pixel	พิกเซล
++	Pixelate	พิกเซลเลต
++	Pixels	พิกเซล
++	Plug-ins	ปลั๊กอิน
++	Point	จุด
++	Pointillize…	เล็ง…
++	Points	พอยต์
++	Polygon	รูปหลายเหลี่ยม
++	Polygon Tool	เครื่องมือรูปหลายเหลี่ยม
++	Polyline	เส้นหลายช่วง
++	Position:	ตำแหน่ง:
++	Postcard	โปสการ์ด
++	Poster	โปสเตอร์
++	Poster Edges	ขอบโปสเตอร์
++	Posterization	การทำโปสเตอร์
++	Posterize	โปสเตอร์
++	Prefix	คำนำหน้า
++	Preserve Luminosity	รักษาความส่องสว่าง
++	Preset	ที่ตั้งไว้ล่วงหน้า
++	Preset:	ที่ตั้งไว้ล่วงหน้า:
++	Presets:	ค่าที่ตั้งล่วงหน้า:
++	Press keys…	กดปุ่ม…
++	Pressure	ความกดดัน
++	Previous Change	การแก้ไขก่อนหน้า
++	Previous Page	หน้าก่อนหน้า
++	Previous page	หน้าก่อนหน้า
++	Printer	เครื่องพิมพ์
++	Printer:	เครื่องพิมพ์:
++	Printing	การพิมพ์
++	Print…	พิมพ์…
++	Profile	โปรไฟล์
++	Progressive	ก้าวหน้า
++	Proof Setup	การตั้งค่าการพิสูจน์
++	Protect	ป้องกัน
++	PRs	PR
++	Public Domain	โดเมนสาธารณะ
++	Purple	สีม่วง
++	Quality	คุณภาพ
++	Quick Actions	การดำเนินการด่วน
++	Radial Blur	เรเดียลเบลอ
++	Radial Blur…	เรเดียลเบลอ…
++	Radial Gradient	การไล่ระดับสีแบบเรเดียล
++	Radius	รัศมี
++	Radius:	รัศมี:
++	Random	สุ่ม
++	Range	พิสัย
++	Range:	ช่วง:
++	Rasterize	แรสเตอร์ไรซ์
++	Ratio	อัตราส่วน
++	Ready	พร้อม
++	Real name	ชื่อจริง
++	Recent Colors	สีล่าสุด
++	Recent Files	ไฟล์ล่าสุด
++	Recover	กู้คืน
++	Rectangle Tool	เครื่องมือสี่เหลี่ยมผืนผ้า
++	Red	สีแดง
++	Reduce Noise	ลดเสียงรบกวน
++	Refine	ปรับแต่ง
++	Reflected	สะท้อนออกมา
++	Refresh	รีเฟรช
++	Relative	ญาติ
++	Relative Colorimetric	การวัดสีสัมพัทธ์
++	Relaxed	ผ่อนคลาย
++	Reload	โหลดใหม่
++	Remove from favorites	ลบออกจากรายการโปรด
++	Rename Group…	เปลี่ยนชื่อกลุ่ม…
++	Rename Style	เปลี่ยนชื่อสไตล์
++	Rename…	เปลี่ยนชื่อ…
++	Replace:	แทนที่:
++	Reply	ตอบกลับ
++	Report	รายงาน
++	Report an Issue…	รายงานปัญหา…
++	Reselect	เลือกใหม่
++	Reset Preferences	รีเซ็ตการตั้งค่า
++	Reset…	คืนค่า…
++	Resize panel window	ปรับขนาดหน้าต่างแผง
++	Resize panels	ปรับขนาดแผง
++	Resolution:	ความละเอียด:
++	Restore	คืนขนาด
++	Result	ผลลัพธ์
++	Reveal in Finder	เปิดเผยใน Finder
++	Reverse	ย้อนกลับ
++	Reverse the order	กลับลำดับ
++	RGB Color	สี RGB
++	RGB:	RGB:
++	Right Diagonal	เส้นทแยงมุมขวา
++	Right:	ขวา:
++	Rotate:	หมุน:
++	Rotation:	การหมุน:
++	Rounded Rectangle	สี่เหลี่ยมมุมมน
++	Roundness	ความกลม
++	Roundness:	ความกลม:
++	Rows	แถว
++	Rulers & Grids	ไม้บรรทัดและกริด
++	Russian	รัสเซีย
++	Save a Copy	บันทึกสำเนา
++	Save a Copy…	บันทึกสำเนา…
++	Save as PDF	บันทึกเป็น PDF
++	Save as Template	บันทึกเป็นแม่แบบ
++	Save Preset…	บันทึกค่าที่ตั้งล่วงหน้า…
++	Save Selection	บันทึกการเลือก
++	Save Selection…	บันทึกการเลือก…
++	Saved	บันทึกแล้ว
++	Save…	บันทึก…
++	Scale	มาตราส่วน
++	Scale:	ขนาด:
++	Scaling	การปรับขนาด
++	Scratch Disks	รอยขีดข่วนดิสก์
++	Scratch Disks…	รอยขีดข่วนดิสก์…
++	Screen	สกรีน
++	Screen Mode	โหมดหน้าจอ
++	Scripts	สคริปต์
++	Search	ค้นหา
++	Security	ความปลอดภัย
++	Select Objects	เลือกวัตถุ
++	Select:	เลือก:
++	Selected pages	หน้าที่เลือก
++	Selective	คัดเลือก
++	Sensitivity	ความไว
++	Sent to {printer}	Sent to {printer}
++	Services	บริการ
++	Set	ตั้งค่า
++	Set as Default	ตั้งเป็นค่าเริ่มต้น
++	Set:	ชุด:
++	Settings…	การตั้งค่า…
++	Shadows	เงา
++	Shape	รูปร่าง
++	Shape:	รูปร่าง:
++	Share	แชร์
++	Sharpen	ทำให้คมชัด
++	Sharpness	ความคม
++	Shift	กะ
++	Short Lines	เส้นสั้น
++	Short Strokes	จังหวะสั้น
++	Shortcut	ทางลัด
++	Shortcuts	ทางลัด
++	Show Grid	แสดงกริด
++	Show Guides	แสดงคำแนะนำ
++	Show in Folder	แสดงในโฟลเดอร์
++	Show Mask	โชว์มาสก์
++	Show Mesh	แสดงตาข่าย
++	Show Rulers	แสดงผู้ปกครอง
++	Show rulers	แสดงผู้ปกครอง
++	Show:	แสดง:
++	Sides:	ด้านข้าง:
++	Sketch	ร่าง
++	Skew	เอียง
++	Slice Options	ตัวเลือกชิ้น
++	Slice Options…	ตัวเลือกชิ้น…
++	Slice Tool	เครื่องมือชิ้น
++	Slices	ชิ้น
++	Small Caps	หมวกเล็ก
++	Smart Blur	สมาร์ทเบลอ
++	Smart Blur…	สมาร์ทเบลอ…
++	Smart Guides	ไกด์อัจฉริยะ
++	Smart quotes	คำพูดที่ชาญฉลาด
++	Smoothness	ความเรียบเนียน
++	Snap to Grid	จัดชิดไปที่กริด
++	Soft	นุ่มนวล
++	Soft Light	แสงนุ่ม
++	Soften	นุ่มลง
++	Softness	ความนุ่มนวล
++	Solarize	แสงอาทิตย์
++	Sort	เรียงลำดับ
++	Sort by	เรียงลำดับตาม
++	Source	แหล่งที่มา
++	Spaces	ช่องว่าง
++	Spacing:	ระยะห่าง:
++	Spatter	โปรยลงมา
++	Special	พิเศษ
++	Speed	ความเร็ว
++	Split	แบ่ง
++	Spot Color	สีเฉพาะจุด
++	Spray Radius	รัศมีสเปรย์
++	Stamp	แสตมป์
++	Standard	มาตรฐาน
++	Standard Ligatures	ลิเกเจอร์มาตรฐาน
++	Star	ดาว
++	Start at:	เริ่มที่:
++	Statistics	สถิติ
++	Status	สถานะ
++	Stop	หยุด
++	Strength	ความแข็งแกร่ง
++	Stretch	ยืดกล้ามเนื้อ
++	Stroke	โรคหลอดเลือดสมอง
++	Stroke Color	สีเส้นโครงร่าง
++	Stroke Length	ความยาวช่วงชัก
++	Stroke Options	ตัวเลือกจังหวะ
++	Stroke:	โรคหลอดเลือดสมอง:
++	Studio	สตูดิโอ
++	Style	ลักษณะ
++	Style:	สไตล์:
++	Styles	สไตล์
++	Stylize	จัดสไตล์
++	Subdivisions	เขตการปกครอง
++	Subset	เซตย่อย
++	Subtract	ลบ
++	Sumi-e	ซูมิ-อี
++	Summary	สรุป
++	Swatches	สวอตช์
++	Sync with system	ซิงค์กับระบบ
++	System	ระบบ
++	Table style	สไตล์ตาราง
++	Tabloid	แท็บลอยด์
++	Tabs	แท็บ
++	Taper	เรียว
++	Target	เป้าหมาย
++	Target:	เป้าหมาย:
++	Temperature	อุณหภูมิ
++	Text color	สีข้อความ
++	Text:	ข้อความ:
++	Texture	พื้นผิว
++	The passwords don't match.	รหัสผ่านไม่ตรงกัน
++	Theme	ธีม
++	Thickness	ความหนา
++	This document has no bookmarks.	เอกสารนี้ไม่มีบุ๊กมาร์ก
++	Threshold	เกณฑ์
++	Thumbnails	ภาพขนาดย่อ
++	Tile	กระเบื้อง
++	Time	เวลา
++	Timecode	รหัสเวลา
++	Timeline	ไทม์ไลน์
++	Tint	โทนสี
++	Tolerance	ความอดทน
++	Tolerance:	ความอดทน:
++	Toolbars	แถบเครื่องมือ
++	Top:	ด้านบน:
++	Total	ผลรวม
++	Total:	รวม:
++	Tracking	การติดตาม
++	Transparent	โปร่งใส
++	Trap…	กับดัก…
++	Triangle	สามเหลี่ยม
++	Twirl	หมุนวน
++	Twist	บิด
++	Type:	ตัวอักษร:
++	Typewriter	พิมพ์ดีด
++	Type…	ตัวอักษร…
++	Typing	การพิมพ์
++	Undo {action}	เลิกทำ {action}
++	Uniform	เครื่องแบบ
++	Union	ยูเนียน
++	Units	หน่วย
++	Unknown	ไม่ทราบ
++	Unsaved changes	การแก้ไขที่ยังไม่บันทึก
++	Unsharp Mask	มาสก์ที่ไม่คมชัด
++	Untitled	ยังไม่ตั้งชื่อ
++	Updates	อัพเดท
++	UPPERCASE	ตัวพิมพ์ใหญ่
++	Use Default	ใช้ค่าเริ่มต้น
++	Username	ชื่อผู้ใช้
++	Value	ค่า
++	Value:	ค่า:
++	Variables	ตัวแปร
++	Version	รุ่น
++	Version {version}	เวอร์ชัน {version}
++	Vertical Alignment	การจัดแนวตั้ง
++	Vertical Type Tool	เครื่องมือตัวอักษรแนวตั้ง
++	Vertically	ในแนวตั้ง
++	Very High	สูงมาก
++	Vibrance	ความมีชีวิตชีวา
++	Violet	สีม่วง
++	Visibility	การมองเห็น
++	Vivid Light	แสงสดใส
++	Voice	เสียง
++	W:	ว:
++	Warnings	คำเตือน
++	Watermark	ลายน้ำ
++	Wave…	คลื่น…
++	Web	เว็บ
++	Website	เว็บไซต์
++	Wet	เปียก
++	White Intensity	ความเข้มของสีขาว
++	White Is High	สีขาวอยู่สูง
++	Whites	คนผิวขาว
++	Width and Height	ความกว้างและความสูง
++	Width:	ความกว้าง:
++	Windows	หน้าต่าง
++	Words	คำ
++	Working CMYK	การทำงานของ CMYK
++	Workspace	พื้นที่ทำงาน
++	Workspaces	พื้นที่ทำงาน
++	Yellow	สีเหลือง
++	Yes	ใช่
++	yesterday	เมื่อวาน
++	Zoom in	ซูมเข้า
++	Zoom out	ซูมออก
++	Zoom Tool	เครื่องมือซูม
++	{n} files	{n} ไฟล์
++	{n} h ago	{n} ชม. ก่อน
++@plural	{n} item|{n} items	{n} รายการ
++@plural	{n} Layer|{n} Layers	{n} เลเยอร์
++	{n} min ago	{n} นาทีก่อน
++@plural	{n} step|{n} steps	{n} ขั้นตอน
++	−Bin	−Bin
++	Border	เส้นขอบ
++	Border Thickness	ความหนาของเส้นขอบ
++	Brick	อิฐ
++	Brush Size	ขนาดแปรง
++	Burlap	ผ้ากระสอบ
++	Category	หมวดหมู่
++	Clone	โคลน
++	Crack Brightness	แตกความสว่าง
++	Crack Depth	ความลึกของรอยแตก
++	Crack Spacing	ระยะห่างของรอยแตก
++	Crystallize	ตกผลึก
++	Current Time	เวลาปัจจุบัน
++	Date Created	วันที่สร้าง
++	De-Interlace	เดอ-อินเทอร์เลซ
++	Delete Mask	ลบมาสก์
++	Delete…	ลบ…
++	Dynamics	ไดนามิกส์
++	Enlarged	ขยายใหญ่ขึ้น
++	Export Options	ตัวเลือกการส่งออก
++	Fast	เร็ว
++	File Format	รูปแบบไฟล์
++	File Size	ขนาดไฟล์
++@id	file.close	ปิด
++	Flash	แฟลช
++	Grain Type	ประเภทเกรน
++	Grout Width	ความกว้างของยาแนว
++	Hand	มือ
++	High Pass	ผ่านสูง
++	Interpolation	การแก้ไข
++	Lens Flare	เลนส์แฟลร์
++	Level 1	ระดับ 1
++	Level 2	ระดับ 2
++	Level 3	ระดับ 3
++	Level 4	ระดับ 4
++	Lighting Effects	เอฟเฟกต์แสง
++	Masks	มาสก์
++	Mezzotint	เมซโซตินท์
++	Mosaic	โมเสก
++	Mosaic Tiles	กระเบื้องโมเสก
++	Panel	แผง
++	Patchwork	การเย็บปะติดปะต่อกัน
++	Pointillize	ชี้นิ้ว
++	Preset Manager	ผู้จัดการที่ตั้งไว้ล่วงหน้า
++	Relief	บรรเทา
++	RGB	RGB
++	Sample Size	ขนาดตัวอย่าง
++	Sandstone	หินทราย
++	Settings:	การตั้งค่า:
++	Speckle	จุด
++	Spherize	ทรงกลม
++	Square Size	ขนาดสี่เหลี่ยมจัตุรัส
++	sRGB IEC61966-2.1	sRGB IEC61966-2.1
++	Stained Glass	กระจกสี
++	Stippled	แต้ม
++	Subtitle	ชื่อเรื่องรอง
++	Tile Size	ขนาดกระเบื้อง
++	Tilt	เอียง
++	Tint Color	สีอ่อน
++	Turbulent	วุ่นวาย
++	Warning	คำเตือน
++	X	เอ็กซ์
++	Y	ย
++@msg	Couldn't open {name}: {e}	เปิด {name} ไม่ได้: {e}
++unit	{n} KB	{n} KB
++unit	{n} MB	{n} MB
++@plural	{n} commit|{n} commits	{n} คอมมิต
++unit	{n} B	{n} B
++unit	{n} GB	{n} GB
++unit	{n} GiB	{n} GiB
++unit	{n} KiB	{n} KiB
++unit	{n} MiB	{n} MiB
++unit	{n} TB	{n} TB
++unit	{n} TiB	{n} TiB
++	Add Guide	เพิ่มเส้นช่วย
++	Align center	จัดกึ่งกลาง
++	Align to Selection	จัดตามสิ่งที่เลือก
++	All Categories	ทุกหมวด
++	Angular	มุม
++	Brown	น้ำตาล
++	Chamfer	ตัดมุม
++	Color Space	ปริภูมิสี
++	Community	ชุมชน
++	Curvature	ความโค้ง
++	Destination:	ปลายทาง:
++	Dimensions	ขนาด
++	Edit Original	แก้ไขต้นฉบับ
++	Effect	เอฟเฟกต์
++	Embed	ฝัง
++	Favorites	รายการโปรด
++	French	ฝรั่งเศส
++	German	เยอรมัน
++	Hue Shift	เลื่อนเฉดสี
++	Intersect	ส่วนที่ซ้อนกัน
++	Isolate	แยกเดี่ยว
++	Join	รวม
++	Keep:	เก็บ:
++	Language:	ภาษา:
++	Layout:	เค้าโครง:
++	Left to Right	ซ้ายไปขวา
++	List View	มุมมองรายการ
++	Method:	วิธี:
++	Missing	หายไป
++	Mono	โมโน
++	Not available	ใช้ไม่ได้
++	Offline	ออฟไลน์
++	Offset:	ระยะเยื้อง:
++	Portuguese	โปรตุเกส
++	Rays	รังสี
++	Save as Template…	บันทึกเป็นแม่แบบ…
++	Segments	ส่วนย่อย
++	Selection Tool	เครื่องมือเลือก
++	Show Tool Tips	แสดงคำแนะนำเครื่องมือ
++	Simplify	ลดความซับซ้อน
++	Slice	ตัดแบ่ง
++	Source code on GitHub	ต้นฉบับบน GitHub
++	Spanish	สเปน
++	Type Tool	เครื่องมือข้อความ
++	User	ผู้ใช้
++	● Recording	● กำลังบันทึก
++	24 bit	24 บิต
++	32 bit	32 บิต
++	Composite	รวมทุกสี
++	Slide {number}	สไลด์ {number}
++	★ {kind}	★ {kind}
++	Slide {slide} of {count}	สไลด์ {slide} จาก {count}
++	{language} (not checked)	{language} (ไม่ตรวจ)
++	Slide inserted after {slide}	แทรกสไลด์หลังสไลด์ {slide}
++	Slide {slide} deleted	ลบสไลด์ {slide} แล้ว
++	Slide {slide} changed	สไลด์ {slide} มีการแก้ไข
++	{name} Slide Master	ต้นแบบสไลด์ {name}
++	{name} ({count})	{name} ({count})
++	{label} color	สี{label}
++	{radius} pt glow	เรืองแสง {radius} pt
++	{radius} pt soft edges	ขอบนุ่ม {radius} pt
++	{word}	{word}
++	Rotation {rot}°, brightness {brightness}, contrast {contrast}	หมุน {rot}° ความสว่าง {brightness} คอนทราสต์ {contrast}
++	Slide {slide}   Total {total}	สไลด์ {slide}   รวม {total}
++	inches	นิ้ว
++	centimeters	เซนติเมตร
++	About {app}	เกี่ยวกับ {app}
++	{app} Help	วิธีใช้ {app}
++	Main menu	เมนูหลัก
++	File view	มุมมองไฟล์
++	Next row	แถวถัดไป
++	Previous row	แถวก่อนหน้า
++	Find text	ค้นหาข้อความ
++	Searching… {s}/{p}	กำลังค้นหา… {s}/{p}
++	No matches	ไม่พบ
++	{c} of {n}{more}	{c} จาก {n}{more}
++	Find options	ตัวเลือกการค้นหา
++	Whole words only	เฉพาะทั้งคำ
++	Case-sensitive	ตรงตัวพิมพ์เล็กใหญ่
++	Show replace	แสดงการแทนที่
++	Whole words	ทั้งคำ
++	Use wildcards	ใช้อักขระตัวแทน
++	Search Options	ตัวเลือกการค้นหา
++	Ignore punctuation characters	ไม่สนเครื่องหมายวรรคตอน
++	Ignore white-space characters	ไม่สนช่องว่าง
++	Regular expressions	นิพจน์ทั่วไป
++	Replace & Find	แทนที่แล้วค้นหา
++	All done. We made {n} replacements.	เสร็จแล้ว แทนที่ {n} แห่ง
++	{app} can't find “{text}”.	{app} หา “{text}” ไม่พบ
++	Highlight All	เน้นทั้งหมด
++	Clear Highlighting	ล้างการเน้น
++	Default tab stops:	ระยะแท็บเริ่มต้น:
++	Tab stop position:	ตำแหน่งแท็บ:
++	Leader	เส้นนำ
++	Tab stops to be cleared:	แท็บที่จะล้าง:
++	Check Spelling	ตรวจตัวสะกด
++	Not in Dictionary:	ไม่มีในพจนานุกรม:
++	Repeated Word:	คำซ้ำ:
++	Change To:	เปลี่ยนเป็น:
++	Suggestions:	คำแนะนำ:
++	Spell check complete.	ตรวจตัวสะกดเสร็จแล้ว
++	Font family	ตระกูลฟอนต์
++	Set font style	ตั้งลักษณะตัวอักษร
++	Set font size	ตั้งขนาดตัวอักษร
++	Number must be a whole number from {min} to {max}	ต้องเป็นจำนวนเต็มตั้งแต่ {min} ถึง {max}
++	Spacing must be from {min} to {max}	ระยะห่างต้องอยู่ระหว่าง {min} ถึง {max}
++	{field} must be from {min} to {max}	{field} ต้องอยู่ระหว่าง {min} ถึง {max}
++	Width and spacing	ความกว้างและระยะห่าง
++	Equal column width	ความกว้างคอลัมน์เท่ากัน
++	First Line Indent	เยื้องบรรทัดแรก
++	Hanging Indent	เยื้องแบบห้อย
++	Left Indent	เยื้องซ้าย
++	Right Indent	เยื้องขวา
++	Edit Hyperlink	แก้ไขไฮเปอร์ลิงก์
++	Link to:	ลิงก์ไปที่:
++	Existing File or Web Page	ไฟล์หรือเว็บเพจที่มีอยู่
++	Place in This Document	ตำแหน่งในเอกสารนี้
++	E-mail Address	ที่อยู่อีเมล
++	Text to display:	ข้อความที่แสดง:
++	E-mail address:	ที่อยู่อีเมล:
++	Subject:	เรื่อง:
++	Select a place in this document:	เลือกตำแหน่งในเอกสารนี้:
++	Remove Link	เอาลิงก์ออก
++	Left align text	จัดข้อความชิดซ้าย
++	Center text	จัดข้อความกึ่งกลาง
++	Right align text	จัดข้อความชิดขวา
++	Bulleted list	รายการหัวข้อย่อย
++	Numbered list	รายการลำดับเลข
++	Paragraph spacing	ระยะห่างย่อหน้า
++	Character spacing	ระยะห่างตัวอักษร
++	At least	อย่างน้อย
++	Sample Text	ข้อความตัวอย่าง
++	Indents and Spacing	การเยื้องและระยะห่าง
++	Line and Page Breaks	ตัวแบ่งบรรทัดและหน้า
++	Asian Typography	การพิมพ์แบบเอเชีย
++	Left-to-right	ซ้ายไปขวา
++	Right-to-left	ขวาไปซ้าย
++	{name} X	{name} X
++	{name} Y	{name} Y
++	Slider	แถบเลื่อน
++	Mixed	ผสม
++	A value between {low} and {high} is required. Closest value inserted.	ต้องเป็นค่าระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
++	A number between {low} and {high} is required. Closest value inserted.	ต้องเป็นตัวเลขระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
++	An integer between {low} and {high} is required. Closest value inserted.	ต้องเป็นจำนวนเต็มระหว่าง {low} ถึง {high} ใส่ค่าที่ใกล้ที่สุดให้แล้ว
++	Page Up	เลื่อนหน้าขึ้น
++	Page Down	เลื่อนหน้าลง
++	Toolbar	แถบเครื่องมือ
++	Menu	เมนู
++	Menu bar	แถบเมนู
++	Search menus	ค้นหาเมนู
++	More options	ตัวเลือกเพิ่มเติม
++	More tabs	แท็บเพิ่มเติม
++	Close {tab}	ปิด {tab}
++	{tab}, modified	{tab} มีการแก้ไข
++	No icons match your search.	ไม่พบไอคอนที่ค้นหา
++	Undo History	ประวัติการเลิกทำ
++	Today	วันนี้
++	Preferences saved	บันทึกค่ากำหนดแล้ว
++	Preferences can't be saved	บันทึกค่ากำหนดไม่ได้
++	Delete thread	ลบเธรด
++	{n} comments	{n} ข้อคิดเห็น
++	Search comments	ค้นหาข้อคิดเห็น
++	Add a reply	เพิ่มการตอบกลับ
++	Resolved	เสร็จแล้ว
++	Copy text	คัดลอกข้อความ
++	No comments match.	ไม่พบข้อคิดเห็นที่ตรงกัน
++	Filter comments	กรองข้อคิดเห็น
++	No comments yet.	ยังไม่มีข้อคิดเห็น
++	Slide {label}	สไลด์ {label}
++	Show all	แสดงทั้งหมด
++	Highlight	เน้นข้อความ
++	Line width	ความหนาเส้น
++	{app} {running} is the newest version.	{app} {running} เป็นรุ่นล่าสุดแล้ว
++	The update check failed.	ตรวจหารุ่นใหม่ไม่ได้
++	Check Again	ตรวจอีกครั้ง
++	Check Now	ตรวจตอนนี้
++	Reset All…	รีเซ็ตทั้งหมด…
++	Reset All	รีเซ็ตทั้งหมด
++	Search:	ค้นหา:
++	All Commands	คำสั่งทั้งหมด
++	Commands	คำสั่ง
++	Conflicts	ข้อขัดแย้ง
++	Current shortcuts:	แป้นลัดปัจจุบัน:
++	New shortcut:	แป้นลัดใหม่:
++	Not assigned	ยังไม่กำหนด
++	Currently assigned to:	ใช้อยู่กับ:
++	Categories:	หมวด:
++	Defaults	ค่าเริ่มต้น
++	Files you open show here.	ไฟล์ที่เปิดจะแสดงที่นี่
++	Last Opened	เปิดล่าสุด
++	Created	สร้างเมื่อ
++	Pinned Folders	โฟลเดอร์ที่ปักหมุด
++	Pin the folders you open often.	ปักหมุดโฟลเดอร์ที่เปิดบ่อย
++	Looking for files…	กำลังหาไฟล์…
++	Folder unavailable	เปิดโฟลเดอร์ไม่ได้
++	No files	ไม่มีไฟล์
++	Show more	แสดงเพิ่ม
++	Show less	แสดงน้อยลง
++	Unpin	เลิกปักหมุด
++	Pin Folder…	ปักหมุดโฟลเดอร์…
++	Recent file	ไฟล์ล่าสุด
++	Pinned folder	โฟลเดอร์ที่ปักหมุด
++	{title} — Edited	{title} — แก้ไขแล้ว
++	Degrees	องศา
++	Centimetres	เซนติเมตร
++	Millimetres	มิลลิเมตร
++	Don't show again	ไม่ต้องแสดงอีก
++	Reset to default	คืนค่าเริ่มต้น
++	The file is missing	ไม่พบไฟล์
++	The picture could not be read	อ่านรูปนี้ไม่ได้
++	Still rendering…	กำลังวาด…
++	Search commands, tools and panels…	ค้นหาคำสั่ง เครื่องมือ และแผง…
++	{shown} of {n} results. Keep typing to narrow them.	{shown} จาก {n} ผลลัพธ์ พิมพ์ต่อเพื่อให้แคบลง
++	{n} of {total}	{n} จาก {total}
++	Thumbnail size	ขนาดภาพย่อ
++	Search settings	ค้นหาการตั้งค่า
++	Clear search	ล้างการค้นหา
++	No matching settings	ไม่พบการตั้งค่าที่ตรงกัน
++	Prev	ก่อนหน้า
++	Reset Section	รีเซ็ตส่วนนี้
++	Licenses	สัญญาอนุญาต
++	License	สัญญาอนุญาต
++	by {developer}	โดย {developer}
++	AI Integrations	การเชื่อมต่อ AI
++	Free presentations and slide shows by Aditech, based on DeckCraft by the ArtCraft team.	โปรแกรมทำสไลด์และนำเสนอฟรีจาก Aditech พัฒนาต่อจาก DeckCraft ของทีม ArtCraft
++	New versions are on aditech-free.pages.dev. This program never goes online by itself.	รุ่นใหม่อยู่ที่ aditech-free.pages.dev โปรแกรมนี้ไม่ต่อเน็ตเอง
++	DeckCraft source code: github.com/storytold/deckcraft	ต้นฉบับ DeckCraft: github.com/storytold/deckcraft
++	MIT OR Apache-2.0. © 2026 ArtCraft Team and the DeckCraft contributors. Changes by Aditech.	MIT หรือ Apache-2.0 © 2026 ArtCraft Team และผู้ร่วมพัฒนา DeckCraft ดัดแปลงโดย Aditech
++	Month names are listed for Thai and English. Other languages list the numeric date and 24-hour time.	ภาษาไทยและอังกฤษมีชื่อเดือนให้เลือก ภาษาอื่นมีวันที่แบบตัวเลขและเวลาแบบ 24 ชั่วโมง
++	Thai digits ๑๒๓	เลขไทย ๑๒๓
++	Arabic digits 123	เลขอารบิก 123
++	Thai	ไทย

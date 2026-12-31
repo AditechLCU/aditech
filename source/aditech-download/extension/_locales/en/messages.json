@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Hands files you download in the browser to Aditech Download"
+ },
+ "link": {
+  "message": "Download with Aditech"
+ },
+ "on": {
+  "message": "Send downloads to Aditech"
+ },
+ "open": {
+  "message": "The program is open and ready"
+ },
+ "closed": {
+  "message": "The program is closed. The browser downloads files itself for now"
+ },
+ "small": {
+  "message": "Leave files under 1 MB to the browser"
+ }
+}

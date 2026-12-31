@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #0b0b0d;
+  --color-ink-900: #111114;
+  --color-ink-850: #16161a;
+  --color-ink-800: #1c1c21;
+  --color-ink-700: #26262d;
+  --color-ink-600: #34343d;
+  --color-ink-500: #5d5d68;
+  --color-ink-400: #7c7c88;
+  --color-ink-300: #a6a6b1;
+  --color-ink-200: #c8c8d0;
+  --color-ink-100: #e9e9ee;
+  --color-gold-300: #f0d48c;
+  --color-gold-400: #e2bc63;
+  --color-gold-500: #d4a84b;
+  --color-gold-600: #b48a33;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", "Leelawadee UI", "Noto Sans Thai", "Microsoft YaHei UI", "Yu Gothic UI", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+  --animate-fade-in: fade-in 180ms ease-out;
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+html { color-scheme: dark; }
+html, body, #root { height: 100%; }
+option { background: var(--color-ink-850); color: var(--color-ink-100); }
+body {
+  margin: 0;
+  background: var(--color-ink-950);
+  color: var(--color-ink-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  overflow: hidden;
+}
+.selectable { user-select: text; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--color-ink-700); border-radius: 8px; border: 2px solid var(--color-ink-900); }
+::-webkit-scrollbar-track { background: transparent; }
+:focus-visible { outline: 2px solid var(--color-gold-500); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* "Black" theme: deeper backgrounds for OLED / dark rooms */
+[data-theme="black"] {
+  --color-ink-950: #000000;
+  --color-ink-900: #070708;
+  --color-ink-850: #0c0c0e;
+  --color-ink-800: #131316;
+}
+
+.select-arrow {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a6a6b1' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+}

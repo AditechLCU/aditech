@@ -1,0 +1,345 @@
+{
+  "updated": "2026-12-31",
+  "apps": [
+    {
+      "id": "dlm",
+      "name": "Aditech Download",
+      "exe": "AditechDownload.exe",
+      "version": "2026.12.31",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Download-2026.12.31-Windows.zip",
+      "sha256": "7131939E93053B0DFC22E0CD39F5CE4A93EEB3EEF417D39B0381BC8833E17816",
+      "page": "https://aditech-free.pages.dev/download-manager.html",
+      "short_th": "ช่วยดาวน์โหลดไฟล์ใหญ่ หยุดแล้วโหลดต่อได้ รับไฟล์จากเบราว์เซอร์ ตั้งเวลา และเลือกโหลดเฉพาะบางไฟล์ใน ZIP"
+    },
+    {
+      "id": "archiver",
+      "name": "Aditech Archiver",
+      "exe": "AditechArchiver.exe",
+      "version": "2026.12.31",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Archiver-2026.12.31-Windows.zip",
+      "sha256": "DC2A5B5598BE0AB0EDF54D9F8D4CE06A478A2BAB57D01D429994918CE3131539",
+      "page": "https://aditech-free.pages.dev/archiver.html",
+      "short_th": "เปิด แตก และบีบไฟล์ 7z, ZIP, RAR, TAR, ISO ชื่อไฟล์ไทยไม่เพี้ยน แบ่งไฟล์ให้พอดีอีเมล เตือนไฟล์อันตราย และกู้ ZIP ที่เสีย"
+    },
+    {
+      "id": "toon",
+      "name": "Aditech Toon",
+      "exe": "AditechToon.exe",
+      "version": "2026.12.31",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Toon-2026.12.31-Windows.zip",
+      "sha256": "5F84291494A3EE71A41C63BB561B36EEE8FCC7337775FE22F3778E545C9A61B9",
+      "page": "https://aditech-free.pages.dev/aditech-toon.html",
+      "short_th": "โปรแกรมทำการ์ตูนเคลื่อนไหว ใส่เสียงพูดแล้วตัวการ์ตูนพูดตาม ทำสติกเกอร์ LINE ทั้งชุด ทำรูปนิ่งให้ขยับ และแปลง GIF กับวิดีโอ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "mat",
+      "name": "Aditech Material",
+      "exe": "AditechMaterial.exe",
+      "version": "2026.12.31",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Material-2026.12.31-Windows.zip",
+      "sha256": "C9D50B7251E2CB2D5C2C75FF93EE191EADF961560EAE5803D72E2F296C343C67",
+      "page": "https://aditech-free.pages.dev/aditech-material.html",
+      "short_th": "โปรแกรมทำเท็กซ์เจอร์ไร้รอยต่อ ถ่ายรูปผนังหรือผ้ามาทำวัสดุ เลือกพื้นผิวสำเร็จรูป 33 แบบ ทำลายผ้าจากโลโก้ และลองปูกระเบื้องในห้อง (รุ่นทดสอบ)"
+    },
+    {
+      "id": "tex",
+      "name": "Aditech Texture",
+      "exe": "AditechTexture.exe",
+      "version": "2026.12.30",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Texture-2026.12.30-Windows.zip",
+      "sha256": "636424593579F6F8C53C996FDD8ABFC5F64422C335E14B0A024200513482F168",
+      "page": "https://aditech-free.pages.dev/aditech-texture.html",
+      "short_th": "โปรแกรมลงสีโมเดล 3D เลือกวัสดุ สี และรอยสึก ใส่โลโก้กับข้อความไทย ทำโมเดลหมุนได้ แปลงเท็กซ์เจอร์ข้ามเอนจิน และตรวจโมเดล (รุ่นทดสอบ)"
+    },
+    {
+      "id": "ui",
+      "name": "Aditech UI",
+      "exe": "AditechUI.exe",
+      "version": "2026.12.29",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-UI-2026.12.29-Windows.zip",
+      "sha256": "FA1C02812A218A766E865F1A699C3873CDF5BC1BDCAE95FDADFAE445C306D6DD",
+      "page": "https://aditech-free.pages.dev/aditech-ui.html",
+      "short_th": "โปรแกรมออกแบบหน้าจอแอป พิมพ์รายการแล้วได้หน้าจอที่กดได้จริง ทำโพสต์ครบทุกขนาด ภาพลงสโตร์ ชุดไอคอนแอป และตรวจดีไซน์ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "effect",
+      "name": "Aditech Effect",
+      "exe": "AditechEffect.exe",
+      "version": "2026.12.28",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Effect-2026.12.28-Windows.zip",
+      "sha256": "5C640CB335E77C4B1703EE7809C97E284D2D3182EB8B207A384001D6D7948017",
+      "page": "https://aditech-free.pages.dev/aditech-effect.html",
+      "short_th": "โปรแกรมทำเอฟเฟกต์วิดีโอ คำบรรยายสว่างทีละคำ ป้ายชื่อผู้พูด เปิดตัวโลโก้ วิดีโอเพลง กราฟเคลื่อนไหว และลบฉากเขียว (รุ่นทดสอบ)"
+    },
+    {
+      "id": "cad",
+      "name": "Aditech CAD",
+      "exe": "AditechCAD.exe",
+      "version": "2026.12.27",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-CAD-2026.12.27-Windows.zip",
+      "sha256": "6C331B8E6E8E4710E3D75120EF4221CADB01718B0BFA197FDEFFC2AAC38B562F",
+      "page": "https://aditech-free.pages.dev/aditech-cad.html",
+      "short_th": "โปรแกรมเขียนแบบ เปิดไฟล์ DWG และ DXF ทำแปลนบ้านจากรายการห้อง ผังที่ดินจากโฉนด แบ่งแปลงขาย แบบบันได และถอดปริมาณ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "beat",
+      "name": "Aditech Beat",
+      "exe": "AditechBeat.exe",
+      "version": "2026.12.26",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Beat-2026.12.26-Windows.zip",
+      "sha256": "94343D74F4756015150B16441D2A8FF8D241025BF789CCED30A8ED16C5D8ECAE",
+      "page": "https://aditech-free.pages.dev/aditech-beat.html",
+      "short_th": "โปรแกรมทำเพลงที่มีเครื่องดนตรีไทยในตัว แต่งเพลงทั้งเพลงให้ตามสไตล์ ทำดนตรีจากคอร์ด เพลงประกอบคลิป และเปลี่ยนเสียงฮัมเป็นโน้ต (รุ่นทดสอบ)"
+    },
+    {
+      "id": "cut",
+      "name": "Aditech Cut",
+      "exe": "AditechCut.exe",
+      "version": "2026.12.25",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Cut-2026.12.25-Windows.zip",
+      "sha256": "FD31862F8EC4D06095F0D6E838FA1391E70132C6DEE0C808AAE92E7F29CFCE7B",
+      "page": "https://aditech-free.pages.dev/aditech-cut.html",
+      "short_th": "เตรียมไฟล์สำหรับเครื่องเลเซอร์และเครื่องตัดสติกเกอร์ ทำลายฉลุที่ไส้ตัวอักษรไม่หลุด ป้ายปักเค้ก พวงกุญแจชื่อ กล่องประกอบลิ้น และรูปแยกสี (รุ่นทดสอบ)"
+    },
+    {
+      "id": "font",
+      "name": "Aditech Font",
+      "exe": "AditechFont.exe",
+      "version": "2026.12.25",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Font-2026.12.25-Windows.zip",
+      "sha256": "D0BA18F640C13B9F05468BD75CAE7700801256FA4900BB16FBD186D2A8662728",
+      "page": "https://aditech-free.pages.dev/aditech-font.html",
+      "short_th": "โปรแกรมจัดการฟอนต์ที่เข้าใจภาษาไทย ตรวจสระลอย หาชื่อฟอนต์จากรูป บอกฟอนต์ที่เอกสารขาด รวมฟอนต์ไทยกับอังกฤษ และซ่อมฟอนต์รุ่นเก่า (รุ่นทดสอบ)"
+    },
+    {
+      "id": "design",
+      "name": "Aditech Design",
+      "exe": "AditechDesign.exe",
+      "version": "2026.12.25",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Design-2026.12.25-Windows.zip",
+      "sha256": "BEFC986C1E04B987530F8A7010BABEBE24CB025E01A6A233023076F7C949761B",
+      "page": "https://aditech-free.pages.dev/aditech-design.html",
+      "short_th": "โปรแกรมจัดหน้าสิ่งพิมพ์ ทำเมนูอาหาร แคตตาล็อก แผ่นพับ หนังสือ ปฏิทิน และเกียรติบัตรจากไฟล์ Excel หรือ Word ที่มีอยู่แล้ว ตัดบรรทัดไทยตรงคำ ส่งโรงพิมพ์ได้ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "light",
+      "name": "Aditech Light",
+      "exe": "AditechLight.exe",
+      "version": "2026.12.25",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Light-2026.12.25-Windows.zip",
+      "sha256": "3D2A918359629FF09473E172AEE505D966DA52D913746D1C0C880F87FD1BF74B",
+      "page": "https://aditech-free.pages.dev/aditech-light.html",
+      "short_th": "โปรแกรมจัดการและแต่งรูปถ่ายทีละโฟลเดอร์ แต่งแสงสีให้พอดีทีละรูป คัดรูปเบลอและรูปซ้ำ ทำแผ่นเลขให้ลูกค้าเลือก ใส่ลายน้ำ จัดตามวันที่ เปิด RAW ได้ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "vector",
+      "name": "Aditech Vector",
+      "exe": "AditechVector.exe",
+      "version": "2026.12.24",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Vector-2026.12.24-Windows.zip",
+      "sha256": "CEB4C0C4C273EEBC8C2B9E488237434E94C6BFE45090323DE8D43A4E478241FB",
+      "page": "https://aditech-free.pages.dev/aditech-vector.html",
+      "short_th": "โปรแกรมงานโลโก้และงานพิมพ์ เปลี่ยนรูปโลโก้ให้คมทุกขนาด ทำสติกเกอร์พร้อมเส้นตัด ป้ายไวนิล คิวอาร์โค้ด และป้ายราคาจาก Excel มีหน้าวาดภาพเวกเตอร์เต็มรูปแบบ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "film",
+      "name": "Aditech Film",
+      "exe": "AditechFilm.exe",
+      "version": "2026.12.30",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Film-2026.12.30-Windows.zip",
+      "sha256": "0D949A74B1136B3DB3CF7089F451903F1731420529E4DBBA9796992A728DD6D6",
+      "page": "https://aditech-free.pages.dev/aditech-film.html",
+      "short_th": "โปรแกรมวิดีโอที่ย่อไฟล์ให้พอส่ง ตัดช่วงเงียบ ทำแนวตั้ง ฝังซับไทย ใส่โลโก้ และทำวิดีโอจากรูปได้ในปุ่มเดียว มีหน้าตัดต่อหลายแทร็ก (รุ่นทดสอบ)"
+    },
+    {
+      "id": "sound",
+      "name": "Aditech Sound",
+      "exe": "AditechSound.exe",
+      "version": "2026.12.24",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Sound-2026.12.24-Windows.zip",
+      "sha256": "C51E8A135D0FBAB32951A4AA776E10FA9B9F3876D3AA8D7A58E544DC86D9FE79",
+      "page": "https://aditech-free.pages.dev/aditech-sound.html",
+      "short_th": "โปรแกรมเสียงที่ทำเสียงพูดให้ชัด ทำคาราโอเกะและเปลี่ยนคีย์ ทำเสียงประกาศพร้อมเพลง ตัด แปลง รวม และแบ่งไฟล์เสียง มีหน้าตัดต่อหลายแทร็ก (รุ่นทดสอบ)"
+    },
+    {
+      "id": "photo",
+      "name": "Aditech Photo",
+      "exe": "AditechPhoto.exe",
+      "version": "2026.12.23",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Photo-2026.12.23-Windows.zip",
+      "sha256": "02B085066063D12D94C8F01455D89966FB6A6A4DD72544BFA0DE6CD6FB0DAB0E",
+      "page": "https://aditech-free.pages.dev/aditech-photo.html",
+      "short_th": "โปรแกรมแต่งภาพแบบมีเลเยอร์ เปิดไฟล์ PSD ได้ ทำรูปติดบัตรเรียงเต็มกระดาษ ประทับข้อความบนสำเนาเอกสาร และทำภาพสินค้าพื้นขาว (รุ่นทดสอบ)"
+    },
+    {
+      "id": "slides",
+      "name": "Aditech Slides",
+      "exe": "AditechSlides.exe",
+      "version": "2026.12.23",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Slides-2026.12.23-Windows.zip",
+      "sha256": "2103023A4C2A13F821FB29A3A1A8399F7E355413DFA3B76DD08B95F051573B5B",
+      "page": "https://aditech-free.pages.dev/aditech-slides.html",
+      "short_th": "โปรแกรมทำสไลด์ที่มีแม่แบบไทยออกแบบพร้อมใช้ ตัดคำไทยไม่ขาดกลางคำ ใส่วันที่ พ.ศ. ได้ เปิดและบันทึกไฟล์ PowerPoint ได้ (รุ่นทดสอบ)"
+    },
+    {
+      "id": "docs",
+      "name": "Aditech Docs",
+      "exe": "AditechDocs.exe",
+      "version": "2026.12.23",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Docs-2026.12.23-Windows.zip",
+      "sha256": "DEEB5F4DD7EA671A4E546D464073B42F7F3E81803E38AA637152B4BA04150F7B",
+      "page": "https://aditech-free.pages.dev/aditech-docs.html",
+      "short_th": "โปรแกรมพิมพ์เอกสารที่ตัดบรรทัดตามคำไทย ใส่วันที่ พ.ศ. และเลขไทยได้ มีหนังสือราชการ บันทึกข้อความ และใบลาพร้อมใช้ เปิดและบันทึกไฟล์ Word ได้"
+    },
+    {
+      "id": "sheets",
+      "name": "Aditech Sheets",
+      "exe": "AditechSheets.exe",
+      "version": "2026.12.25",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-Sheets-2026.12.25-Windows.zip",
+      "sha256": "550C86B1DCA16005DCAC78EC9FDE18E38084A9AA7E61841D08E135D1C0F048B1",
+      "page": "https://aditech-free.pages.dev/aditech-sheets.html",
+      "short_th": "ตารางคำนวณที่เข้าใจงานไทย: พิมพ์วันที่ พ.ศ. ได้เลย เปิดไฟล์ CSV ไทยรุ่นเก่าไม่เป็นภาษาต่างดาว มีใบกำกับภาษีและบัญชีรายรับ-รายจ่ายพร้อมใช้ เปิดและบันทึกไฟล์ Excel ได้"
+    },
+    {
+      "id": "pdf",
+      "name": "Aditech PDF",
+      "exe": "AditechPDF.exe",
+      "version": "2026.12.23",
+      "zip": "https://aditech-free.pages.dev/downloads/big/Aditech-PDF-2026.12.23-Windows.zip",
+      "sha256": "9D0D705ABF004B34B3A02B0F7FE15B61E50F8B3DEDAF2233B75DA2C1F6A50736",
+      "page": "https://aditech-free.pages.dev/aditech-pdf.html",
+      "short_th": "ทำงาน PDF ให้จบในโปรแกรมเดียว: รวม แยก ย่อให้ไม่เกินขนาดที่เว็บกำหนด เซ็นชื่อ กรอกฟอร์ม แปลงเป็น Word และอ่านตัวหนังสือไทยในไฟล์สแกน ทำงานในเครื่องทั้งหมด"
+    },
+    {
+      "id": "ecu",
+      "name": "Aditech ECU Studio",
+      "exe": "AditechECUStudio.exe",
+      "version": "2026.12.30",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-ECU-Studio-2026.12.30-Windows.zip",
+      "sha256": "1DA3C3141DFEF106B19A816F9A651A9A39275292410E34F7AF7D497D654FBD2E",
+      "page": "https://aditech-free.pages.dev/ecu-studio.html",
+      "short_th": "เครื่องมือวิเคราะห์ยานยนต์ฟรี: เปิด เทียบ แก้ไฟล์กล่อง ECU ดูแมปแบบ 2D/3D คลังไฟล์ต้นฉบับไว้จูนกลับ อธิบายรหัสปัญหาเป็นภาษาไทย อ่านรถผ่าน ELM327 และวิเคราะห์ Datalog/Dyno"
+    },
+    {
+      "id": "bootmaker",
+      "name": "Aditech BootMaker",
+      "exe": "AditechBootMaker.exe",
+      "version": "2026.12.22.2",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-BootMaker-2026.12.22.2-Windows.zip",
+      "sha256": "808EC9C802CB14D5115AD62BB94D145D3E2371DDE39960D2DDAF9174E08CC201",
+      "page": "https://aditech-free.pages.dev/bootmaker.html",
+      "short_th": "PC เครื่องเดียว ทำแฟลชไดรฟ์บูตให้ได้ทุกอุปกรณ์: Windows, Linux, Mac, Raspberry Pi, Steam Deck, Chromebook ข้าม TPM ใส่ไดรเวอร์ หลาย ISO ในลูกเดียว ตรวจแฟลชไดรฟ์ปลอม และเขียนแผ่น CD/DVD"
+    },
+    {
+      "id": "cipher",
+      "name": "Aditech Cipher",
+      "exe": "AditechCipher.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Cipher-2026.12.22-Windows.zip",
+      "sha256": "DA1C328630152FAF0CC01E71F877A7CD400C5D4ED6A02AA7CA1307E4A6E65185",
+      "page": "https://aditech-free.pages.dev/cipher.html",
+      "short_th": "ล็อกข้อความและไฟล์ด้วยรหัสผ่านแบบเข้ารหัสจริง เล่นรหัสสนุก ๆ อย่างมอร์สไทย ทำ QR ซ่อนข้อความในรูป และกด Ctrl+Alt+E เข้ารหัสได้ในทุกโปรแกรม"
+    },
+    {
+      "id": "allconvert",
+      "name": "Aditech AllConvert",
+      "exe": "AditechAllConvert.exe",
+      "version": "2026.12.30",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-AllConvert-2026.12.30-Windows.zip",
+      "sha256": "F1553FEE1C2DCB21305967BCEE5323BE2D69716B24172BDE690BACFA31835AAD",
+      "page": "https://aditech-free.pages.dev/allconvert.html",
+      "short_th": "แปลงไฟล์ได้แทบทุกอย่างในโปรแกรมเดียว รูปภาพ PDF เอกสาร เสียง วิดีโอ ไฟล์บีบอัด โมเดล 3D พร้อมเครื่องมือนักพัฒนาและจัดการไฟล์ ทำในเครื่อง ไม่อัปโหลด"
+    },
+    {
+      "id": "scanner",
+      "name": "Aditech IP Scanner",
+      "exe": "AditechIPScanner.exe",
+      "version": "2026.12.31",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-IP-Scanner-2026.12.31-Windows.zip",
+      "sha256": "D80FCC0B76892C10B3E6B15ECE458BB45E99C5C4DED286D7C7197BB29BAE3AC3",
+      "page": "https://aditech-free.pages.dev/ip-scanner.html",
+      "short_th": "สแกนวงแลนในไม่กี่วินาที ดูว่าเครื่องไหนออนไลน์ ชื่ออะไร และ IP ไหนยังว่าง"
+    },
+    {
+      "id": "monitor",
+      "name": "Aditech IP Monitor",
+      "exe": "AditechIPMonitor.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-IP-Monitor-2026.12.22-Windows.zip",
+      "sha256": "E27084B2ED0F4CBD8D2B553178947B82A0F2AEAAA5287E97AF28BAC4FEBE9DC9",
+      "page": "https://aditech-free.pages.dev/ip-monitor.html",
+      "short_th": "เฝ้าดูเครื่องที่ต้องเปิดตลอดเวลา เช่น จอแสดงผล เครื่องขายตั๋ว เซิร์ฟเวอร์ หลุดเมื่อไรเตือนทันที"
+    },
+    {
+      "id": "spec",
+      "name": "Aditech PC Spec",
+      "exe": "AditechPCSpec.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-PC-Spec-2026.12.22-Windows.zip",
+      "sha256": "E67AFDD62B771C0B0DD9652F567978296D5A5F5E1DEEC073E62A70BDBBF72004",
+      "page": "https://aditech-free.pages.dev/pc-spec.html",
+      "short_th": "ดูสเปกเครื่องแบบละเอียดทุกชิ้น ซีพียู แรมทีละแผง การ์ดจอ สุขภาพ SSD แบตเตอรี่ และเช็คความพร้อม Windows 11"
+    },
+    {
+      "id": "net",
+      "name": "Aditech Net Test",
+      "exe": "AditechNetTest.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Net-Test-2026.12.22-Windows.zip",
+      "sha256": "769C823EF78843E08D779D4E5572BE2F095EB59BAF5FACA90D1B7814A6BAEA30",
+      "page": "https://aditech-free.pages.dev/net-test.html",
+      "short_th": "วัดความเร็วเน็ต Download Upload และ ping ตอนใช้งานหนัก พร้อม ping แบบสด และบอกว่าปัญหาอยู่ในบ้านหรือที่ผู้ให้บริการ"
+    },
+    {
+      "id": "clicker",
+      "name": "Aditech Auto Clicker",
+      "exe": "AditechAutoClicker.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Auto-Clicker-2026.12.22-Windows.zip",
+      "sha256": "3AA48D29477AD87DFE4407F89495D4800E73D7B355F546D7E212D5EEAAB31968",
+      "page": "https://aditech-free.pages.dev/auto-clicker.html",
+      "short_th": "คลิกเมาส์หรือกดคีย์ซ้ำอัตโนมัติ คลิกหลายจุดตามลำดับ และอัดมาโครแล้วเล่นซ้ำ สั่งเริ่ม/หยุดด้วยปุ่ม F6 จากที่ไหนก็ได้"
+    },
+    {
+      "id": "fps",
+      "name": "Aditech FPS Overlay",
+      "exe": "AditechFPSOverlay.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-FPS-Overlay-2026.12.22-Windows.zip",
+      "sha256": "0425D29338BA2054430818AD07EB9C97334560E10FDBBBAA11542082E96EB77E",
+      "page": "https://aditech-free.pages.dev/fps-overlay.html",
+      "short_th": "แสดง FPS, CPU, RAM, GPU ลอยทับบนเกม เลือกได้ว่าจะโชว์แค่ FPS หรือละเอียดทุกค่า คลิกทะลุได้ กด F10 ซ่อน/แสดง"
+    },
+    {
+      "id": "usb",
+      "name": "Aditech USB Lock",
+      "exe": "AditechUSBLock.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-USB-Lock-2026.12.22-Windows.zip",
+      "sha256": "CCD8227FDD28D284573EE3CC07001816DC0EDD9B4A79B13269136A329932CD05",
+      "page": "https://aditech-free.pages.dev/usb-lock.html",
+      "short_th": "ล็อกแฟลชไดรฟ์ SD Card แผ่น CD/DVD และมือถือ กันข้อมูลรั่วออกจากคอมองค์กร ใช้ได้กับเครื่องออฟไลน์ กดครั้งเดียวจบ"
+    },
+    {
+      "id": "cleaner",
+      "name": "Aditech Cleaner",
+      "exe": "AditechCleaner.exe",
+      "version": "2026.12.22",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Cleaner-2026.12.22-Windows.zip",
+      "sha256": "95FB62CC189E099BF7AC27435F1C745747D76EF804EFCE23E172BDB295F9A230",
+      "page": "https://aditech-free.pages.dev/cleaner.html",
+      "short_th": "ล้างขยะแบบจัดเต็ม Temp แคชเบราว์เซอร์ อัปเดต Windows crash dump แคชเกม WinSxS แต่ไม่แตะไฟล์ระบบและไฟล์งานของคุณ"
+    },
+    {
+      "id": "sua",
+      "name": "Aditech Software Update All",
+      "exe": "AditechSoftwareUpdateAll.exe",
+      "version": "2026.12.22.2",
+      "zip": "https://aditech-free.pages.dev/downloads/Aditech-Software-Update-All-2026.12.22.2-Windows.zip",
+      "sha256": "6D3922957F4B980FD8049C54E87883FD121039BA9E99625E6E25E4FBE1256AAE",
+      "page": "https://aditech-free.pages.dev/software-update-all.html",
+      "short_th": "อัปเดตทุกอย่างในเครื่องที่เดียว แอป ไดรเวอร์ เมาส์ ปริ้นเตอร์ BIOS Windows และโปรแกรม Aditech เอง จากแหล่งทางการเท่านั้น"
+    }
+  ]
+}

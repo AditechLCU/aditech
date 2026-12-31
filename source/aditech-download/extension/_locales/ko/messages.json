@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "브라우저 다운로드를 Aditech Download로 보냅니다"
+ },
+ "link": {
+  "message": "Aditech로 다운로드"
+ },
+ "on": {
+  "message": "다운로드를 Aditech로 보내기"
+ },
+ "open": {
+  "message": "프로그램이 열려 있습니다"
+ },
+ "closed": {
+  "message": "프로그램이 닫혀 있어 지금은 브라우저가 다운로드합니다"
+ },
+ "small": {
+  "message": "1 MB보다 작은 파일은 브라우저에 맡기기"
+ }
+}

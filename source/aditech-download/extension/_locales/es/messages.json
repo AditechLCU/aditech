@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Pasa las descargas del navegador a Aditech Download"
+ },
+ "link": {
+  "message": "Descargar con Aditech"
+ },
+ "on": {
+  "message": "Enviar descargas a Aditech"
+ },
+ "open": {
+  "message": "El programa está abierto y listo"
+ },
+ "closed": {
+  "message": "El programa está cerrado. Por ahora descarga el navegador"
+ },
+ "small": {
+  "message": "Dejar al navegador los archivos de menos de 1 MB"
+ }
+}

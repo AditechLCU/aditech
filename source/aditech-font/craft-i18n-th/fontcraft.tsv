@@ -1,0 +1,1216 @@
+# Thai catalog by Aditech.
+	Library sidebar	แถบข้างคลังฟอนต์
+	Resize sidebar	ปรับความกว้างแถบข้าง
+	Library actions	คำสั่งของคลัง
+	Places	ตำแหน่ง
+	Library	คลัง
+	All Fonts	ฟอนต์ทั้งหมด
+	Recently Added	เพิ่มล่าสุด
+	Favourites	รายการโปรด
+	Collections	คอลเลกชัน
+	Smart Filters	ฟิลเตอร์อัจฉริยะ
+	Tags	แท็ก
+	Folders	โฟลเดอร์
+	Online	ออนไลน์
+	Google Fonts, Noto and Craft Fonts	Google Fonts, Noto และ Craft Fonts
+	Add Folder…	เพิ่มโฟลเดอร์…
+	Add a Folder of Fonts	เพิ่มโฟลเดอร์ฟอนต์
+	Folder	โฟลเดอร์
+	Remove from Library…	เอาออกจากคลัง…
+	Remove {folder} from the library?	เอา {folder} ออกจากคลังไหม
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	โฟลเดอร์และฟอนต์ยังอยู่ในเครื่องเหมือนเดิม คอลเลกชัน แท็ก และรายการโปรดยังจำฟอนต์ไว้ และจะกลับมาเมื่อเพิ่มโฟลเดอร์นี้อีกครั้ง
+	Remove	เอาออก
+	Unavailable	ใช้ไม่ได้
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	เข้าถึง {n} โฟลเดอร์ไม่ได้ ฟอนต์ในนั้นยังอยู่ในคลังเหมือนเดิมจนกว่าโฟลเดอร์จะกลับมา
+	Reading fonts: {done} of {total}	กำลังอ่านฟอนต์ {done} จาก {total}
+	Rescanning folders…	กำลังสแกนโฟลเดอร์ใหม่…
+	Folders rescanned	สแกนโฟลเดอร์ใหม่แล้ว
+	Your library data couldn't be read	อ่านข้อมูลคลังไม่ได้
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	ยังแก้โฟลเดอร์ คอลเลกชัน แท็ก และรายการโปรดไม่ได้จนกว่าคุณจะเลือกว่าจะกู้ข้อมูลสำรองล่าสุดหรือเริ่มใหม่ด้วยคลังว่าง ไฟล์ปัจจุบันจะเก็บไว้ข้างกัน
+	Restore Backup	กู้ข้อมูลสำรอง
+	Start Over	เริ่มใหม่
+	That didn't work: {error}	ทำไม่สำเร็จ: {error}
+	The library couldn't be changed: {error}	แก้คลังไม่ได้: {error}
+	the library data can't be changed until you restore the backup or start over	แก้ข้อมูลคลังไม่ได้จนกว่าจะกู้ข้อมูลสำรองหรือเริ่มใหม่
+	there is no backup to restore	ไม่มีข้อมูลสำรองให้กู้
+	the backup can't be read either	อ่านข้อมูลสำรองไม่ได้เหมือนกัน
+	Only folders can be added to the library.	เพิ่มเข้าคลังได้เฉพาะโฟลเดอร์
+	Add to the library	เพิ่มเข้าคลัง
+	No font folders yet	ยังไม่มีโฟลเดอร์ฟอนต์
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	เพิ่มโฟลเดอร์ฟอนต์ หรือลากมาวางที่นี่ ฟอนต์จะอยู่ที่เดิมไม่ถูกย้าย
+	No fonts here	ไม่มีฟอนต์ตรงนี้
+	Font families	ตระกูลฟอนต์
+@plural	{n} style|{n} styles	{n} สไตล์
+	Library toolbar	แถบเครื่องมือคลัง
+	Search	ค้นหา
+	Search the library, or try -word or is:variable	ค้นหาในคลัง หรือลองพิมพ์ -คำ หรือ is:variable
+	Search Guide	วิธีค้นหา
+	How to search: leave words out with -, pick among words with +, and filter with name:, in:, is:, has: and more	วิธีค้นหา: ตัดคำออกด้วย - เลือกจากหลายคำด้วย + และกรองด้วย name: in: is: has: และอื่น ๆ
+	'{name}:' is not a search filter, so it is searched as plain text.	'{name}:' ไม่ใช่ตัวกรอง จึงค้นหาเป็นข้อความธรรมดา
+	The filter '{filter}:' doesn't know '{value}', so it finds nothing.	ตัวกรอง '{filter}:' ไม่รู้จัก '{value}' จึงไม่พบอะไร
+	The filter '{filter}:' doesn't know '{value}', so that word is ignored.	ตัวกรอง '{filter}:' ไม่รู้จัก '{value}' จึงข้ามคำนี้ไป
+	Online fonts are searched by name only. Here -, +, = and quotes, and filters such as is: and in:, are read as part of the name.	ฟอนต์ออนไลน์ค้นได้จากชื่อเท่านั้น เครื่องหมาย - + = อัญประกาศ และตัวกรองอย่าง is: กับ in: จะถูกอ่านเป็นส่วนหนึ่งของชื่อ
+	Search online fonts by name	ค้นหาฟอนต์ออนไลน์ตามชื่อ
+	Sort	จัดเรียง
+	Name A–Z	ชื่อ A–Z
+	Name Z–A	ชื่อ Z–A
+	Recently added	เพิ่มล่าสุด
+	Most styles	มีสไตล์มากที่สุด
+	New Smart Filter…	ตัวกรองอัจฉริยะใหม่…
+	Smart filter	ตัวกรองอัจฉริยะ
+	Edit…	แก้ไข…
+	Duplicate	ทำสำเนา
+	Delete…	ลบ…
+	{name} copy	{name} สำเนา
+	Delete the smart filter {name}?	ลบตัวกรองอัจฉริยะ {name} ไหม
+	The fonts stay in your library.	ฟอนต์ยังอยู่ในคลังของคุณ
+	Delete	ลบ
+	Save Search as Smart Filter…	บันทึกการค้นหาเป็นตัวกรองอัจฉริยะ…
+	Type something in the search field first.	พิมพ์อะไรสักอย่างในช่องค้นหาก่อน
+	A smart filter can't hold this search. It can't have + words beside other words, a filter for a style, a place, characters, italics, monospaced fonts, where a font comes from or problems, a - in front of added: or a styles: range, or a value a filter doesn't know.	ตัวกรองอัจฉริยะเก็บการค้นหาแบบนี้ไม่ได้ ใช้คำที่มี + ร่วมกับคำอื่นไม่ได้ และใช้ตัวกรองสไตล์ ที่อยู่ ตัวอักษร ตัวเอียง ฟอนต์ความกว้างคงที่ ที่มาของฟอนต์ หรือปัญหาไม่ได้ รวมถึง - หน้า added: หรือช่วงของ styles: และค่าที่ตัวกรองไม่รู้จัก
+	The library data can't be changed until you restore the backup or start over.	แก้ข้อมูลคลังไม่ได้จนกว่าจะกู้ข้อมูลสำรองหรือเริ่มใหม่
+	Give the filter a name.	ตั้งชื่อตัวกรอง
+	New Smart Filter	ตัวกรองอัจฉริยะใหม่
+	Edit Smart Filter	แก้ตัวกรองอัจฉริยะ
+	Save	บันทึก
+	Name	ชื่อ
+	Match	ให้ตรง
+	All rules	ตรงทุกข้อ
+	Any rule	ตรงข้อใดข้อหนึ่ง
+	Field	ช่อง
+	Comparison	การเปรียบเทียบ
+	Value	ค่า
+	Designer	ผู้ออกแบบ
+	Foundry	ค่ายฟอนต์
+	Class	ประเภท
+	Automatic tag	แท็กอัตโนมัติ
+	Tag	แท็ก
+	Collection	คอลเลกชัน
+	Script	สคริปต์
+	File format	รูปแบบไฟล์
+	Variable font	ฟอนต์แบบปรับได้
+	Favourite	รายการโปรด
+	Number of styles	จำนวนสไตล์
+	Date added	วันที่เพิ่ม
+	is	คือ
+	is not	ไม่ใช่
+	contains	มีคำว่า
+	does not contain	ไม่มีคำว่า
+	is before	ก่อน
+	is after	หลัง
+	is fewer than	น้อยกว่า
+	is more than	มากกว่า
+	Yes	ใช่
+	No	ไม่ใช่
+	Mac suitcase	ชุดฟอนต์ Mac (suitcase)
+	a date	วันที่
+	days ago	วันที่แล้ว
+	Kind of date	ชนิดของวันที่
+	YYYY-MM-DD	ปปปป-ดด-วว
+	Number	หมายเลข
+	Add Rule	เพิ่มเงื่อนไข
+	Remove Rule	เอาเงื่อนไขออก
+	A rule this version doesn't know	เงื่อนไขที่รุ่นนี้ไม่รู้จัก
+	This comparison isn't known to this version.	รุ่นนี้ไม่รู้จักการเปรียบเทียบแบบนี้
+	This comparison doesn't apply to this field.	ใช้การเปรียบเทียบนี้กับช่องนี้ไม่ได้
+	This value doesn't fit the field.	ค่านี้ไม่เหมาะกับช่องนี้
+	Nothing has that name.	ไม่มีอะไรชื่อนี้
+@plural	{n} family matches|{n} families match	ตรง {n} ตระกูล
+	Sample text	ข้อความตัวอย่าง
+	Each family's own sample	ตัวอย่างประจำแต่ละตระกูล
+	Size	ขนาด
+	Layout	การจัดวาง
+	List	รายการ
+	Tiles	แผ่นกระเบื้อง
+	Too large to preview	ใหญ่เกินกว่าจะแสดงตัวอย่าง
+	Can't be previewed	แสดงตัวอย่างไม่ได้
+	{family} styles	สไตล์ของ {family}
+	This family has no styles.	ตระกูลนี้ไม่มีสไตล์
+	An active font's file can't be moved or renamed. Deactivate it first.	ย้ายหรือเปลี่ยนชื่อไฟล์ของฟอนต์ที่เปิดใช้อยู่ไม่ได้ ปิดใช้ก่อน
+	Can't be used: the file is damaged.	ใช้ไม่ได้ ไฟล์เสียหาย
+	Details	รายละเอียด
+	Details of {family}	รายละเอียดของ {family}
+	the file header or a table directory can't be read	อ่านส่วนหัวไฟล์หรือสารบัญตารางไม่ได้
+	it lists far more tables than a font has	มีรายการตารางมากกว่าที่ฟอนต์ควรมีไปไกล
+	the {table} table lies outside the file	ตาราง {table} อยู่นอกไฟล์
+	the {first} and {second} tables share bytes	ตาราง {first} กับ {second} ทับข้อมูลกัน
+	the {table} table is missing	ไม่มีตาราง {table}
+	the file has no glyph data	ไฟล์ไม่มีข้อมูลตัวอักษร
+	the {table} table can't be read	อ่านตาราง {table} ไม่ได้
+	the header lacks the font magic number	ส่วนหัวไม่มีเลขประจำฟอนต์
+	the units per em, {units}, are out of range	จำนวนหน่วยต่อ em ({units}) อยู่นอกช่วงที่ใช้ได้
+	the glyph locations go backwards	ตำแหน่งตัวอักษรเรียงย้อนกลับ
+	the glyph locations point past the end of the glyph table	ตำแหน่งตัวอักษรชี้เลยท้ายตาราง
+	the tables disagree on how many glyphs there are	ตารางต่าง ๆ บอกจำนวนตัวอักษรไม่ตรงกัน
+	the character map points to glyphs that don't exist	ตารางตัวอักษรชี้ไปยังตัวที่ไม่มีอยู่
+	it has no PostScript name	ไม่มีชื่อ PostScript
+	its PostScript name is not valid	ชื่อ PostScript ไม่ถูกต้อง
+	the checksum of the {table} table is wrong	ผลรวมตรวจสอบของตาราง {table} ผิด
+	the file's checksum adjustment is wrong	ค่าปรับผลรวมตรวจสอบของไฟล์ผิด
+	it has no family name for Windows	ไม่มีชื่อตระกูลสำหรับ Windows
+	it has no version	ไม่มีเลขรุ่น
+	Font family	ตระกูลฟอนต์
+	Collection or tag	คอลเลกชันหรือแท็ก
+	New Collection	คอลเลกชันใหม่
+	New Tag	แท็กใหม่
+	Rename	เปลี่ยนชื่อ
+	Colour	สี
+	Colour {n}	สีที่ {n}
+	Change Colour {n}…	เปลี่ยนสีที่ {n}…
+	New Colour…	สีใหม่…
+	There is no room for another colour. Change one of these instead.	ไม่มีที่สำหรับสีเพิ่มแล้ว เปลี่ยนสีใดสีหนึ่งแทน
+	The settings can't be saved, so a new colour would be lost.	บันทึกการตั้งค่าไม่ได้ สีใหม่จะหายไป
+	Delete the collection {name}?	ลบคอลเลกชัน {name} ไหม
+	Delete the tag {name}?	ลบแท็ก {name} ไหม
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	มีฟอนต์อยู่ {n} ตัว ฟอนต์ยังอยู่ในคลัง
+	It may hold more fonts than you see here, as its saved data can't be read. The fonts stay in the library.	อาจมีฟอนต์มากกว่าที่เห็นตรงนี้ เพราะอ่านข้อมูลที่บันทึกไว้ไม่ได้ ฟอนต์ยังอยู่ในคลัง
+	Add to Collection	เพิ่มเข้าคอลเลกชัน
+	New Collection…	คอลเลกชันใหม่…
+	New Tag…	แท็กใหม่…
+	Remove from This Collection	เอาออกจากคอลเลกชันนี้
+	Remove from This Tag	เอาออกจากแท็กนี้
+	Add to Favourites	เพิ่มเป็นรายการโปรด
+	Remove from Favourites	เอาออกจากรายการโปรด
+	Partly in this collection	อยู่ในคอลเลกชันนี้บางส่วน
+	Partly with this tag	มีแท็กนี้บางส่วน
+	The library data is read-only until you restore the backup or start over.	ข้อมูลคลังแก้ไม่ได้จนกว่าจะกู้ข้อมูลสำรองหรือเริ่มใหม่
+	Serif	เซริฟ
+	Slab	เชิงหนา
+	Sans	ไม่มีเชิง
+	Mono	ความกว้างคงที่
+	Handwritten	เขียนด้วยลายมือ
+	Blackletter	จดหมายสีดำ
+	Decorative	ตัวตกแต่ง
+	Variable	ตัวแปร
+	Italic	เอียง
+	Light	แสง
+	Heavy	หนัก
+	Condensed	ตัวแคบ
+	Wide	กว้าง
+	High contrast	เส้นหนาบางต่างกันมาก
+	Monoline	เส้นหนาเท่ากัน
+	Large x-height	ตัวเล็กสูง
+	Small x-height	ตัวเล็กเตี้ย
+	Add {family} to Favourites	เพิ่ม {family} เป็นรายการโปรด
+	Remove {family} from Favourites	เอา {family} ออกจากรายการโปรด
+	Matching places	ที่ที่ตรงกัน
+	Search also finds	การค้นหายังพบ
+	Collections, tags and folders	คอลเลกชัน แท็ก และโฟลเดอร์
+	{name} {count}	{name} {count}
+	Collection: {name}	คอลเลกชัน: {name}
+	Tag: {name}	แท็ก: {name}
+	Smart filter: {name}	ตัวกรองอัจฉริยะ: {name}
+	Folder: {name}	โฟลเดอร์: {name}
+	 · 	 · 
+@plural	{n} family|{n} families	{n} ตระกูล
+@plural	{n} selected|{n} selected	เลือกอยู่ {n}
+	Needs Attention	ต้องดูแล
+	Activate	เปิดใช้
+	Deactivate	ปิดใช้
+	Activate {family}	เปิดใช้ {family}
+	Deactivate {family}	ปิดใช้ {family}
+	Active	ใช้งานอยู่
+	{on}/{total}	{on}/{total}
+	{on} of {total} styles active	เปิดใช้ {on} จาก {total} สไตล์
+	Installed	ติดตั้งแล้ว
+	Installed on this computer	ติดตั้งในเครื่องนี้แล้ว
+	Needs attention: some styles couldn't be activated or deactivated	ต้องดูแล: บางสไตล์เปิดหรือปิดใช้ไม่ได้
+	Changing activation	กำลังเปลี่ยนการเปิดใช้
+	Another copy of Aditech Font is managing activation.	Aditech Font อีกหน้าต่างกำลังจัดการการเปิดใช้อยู่
+	Activation can't be changed: {reason}	เปลี่ยนการเปิดใช้ไม่ได้: {reason}
+	Font activation isn't available: {reason}	เปิดใช้ฟอนต์ไม่ได้: {reason}
+@plural	{n} font activated|{n} fonts activated	เปิดใช้แล้ว {n} ฟอนต์
+@plural	{n} font deactivated|{n} fonts deactivated	ปิดใช้แล้ว {n} ฟอนต์
+@plural	{n} skipped|{n} skipped	ข้ามไป {n}
+	, 	, 
+	Activation	การเปิดใช้
+	Partly active	เปิดใช้บางส่วน
+	Inactive	ไม่ได้ใช้
+	Waiting	กำลังรอ
+	Conflict	ชนกัน
+	Damaged	เสียหาย
+	Fonts Need a Decision	มีฟอนต์ที่ต้องตัดสินใจ
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	ฟอนต์เหล่านี้ชื่อเหมือนกับฟอนต์ในเครื่องหรือในชุดที่สั่ง เลือกว่าจะทำอย่างไรกับแต่ละตัว ตัวอื่นในชุดทำเสร็จแล้ว
+@plural	{n} font needs a decision|{n} fonts need a decision	มี {n} ฟอนต์ที่ต้องตัดสินใจ
+	In your library: {detail}	ในคลังของคุณ: {detail}
+	Already on this system: {detail}	มีในเครื่องแล้ว: {detail}
+	Active from your library: {detail}	เปิดใช้อยู่จากคลังของคุณ: {detail}
+	shipped with the system	มากับระบบ
+	font store	ที่เก็บฟอนต์
+	downloaded from {source}	ดาวน์โหลดจาก {source}
+	installed by you or another app	คุณหรือโปรแกรมอื่นติดตั้งไว้
+	Blocked: the system ships a font with this name, so this one can't be activated.	เปิดใช้ไม่ได้ เพราะระบบมีฟอนต์ชื่อนี้มาด้วย
+	Skip	ข้าม
+	Activate anyway	เปิดใช้อยู่ดี
+	Keep the active one	ใช้ตัวที่เปิดอยู่ต่อ
+	Use this one	ใช้ตัวนี้
+	Choice for {font}	ตัวเลือกของ {font}
+	Apply to all like this	ทำแบบนี้กับทุกตัวที่เหมือนกัน
+	{font}: several files in this request have this name. Only one can be active.	{font}: มีหลายไฟล์ในชุดนี้ที่ชื่อเดียวกัน เปิดใช้ได้ไฟล์เดียว
+	Use one of the files for {font}	ใช้ไฟล์ใดไฟล์หนึ่งสำหรับ {font}
+	Damaged files	ไฟล์เสียหาย
+	These files can't be activated.	เปิดใช้ไฟล์เหล่านี้ไม่ได้
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	ฟอนต์ที่เปิดใช้ {n} ตัวกำลังรอโฟลเดอร์ที่ไม่ได้ต่ออยู่
+	{folder} is connected again. Its active fonts are on.	{folder} กลับมาแล้ว ฟอนต์ที่เปิดใช้ในนั้นทำงานแล้ว
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	ไฟล์ของฟอนต์ที่เปิดใช้ {n} ตัวหายไปจากคลัง
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	ใช้ {n} ฟอนต์ไม่ได้ เพราะไฟล์เสียหาย หรือจะไปแทนฟอนต์ที่มากับระบบ
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	ไม่พบ {n} ฟอนต์ในคลัง
+	Activate Many Fonts	เปิดใช้ฟอนต์จำนวนมาก
+@plural	Activate {n} font at once?|Activate {n} fonts at once?	เปิดใช้ {n} ฟอนต์พร้อมกันไหม
+	Every app that lists fonts will load them all, which can make those apps slower to start. You can deactivate them again at any time.	ทุกโปรแกรมที่แสดงรายชื่อฟอนต์จะโหลดฟอนต์ทั้งหมดนี้ ทำให้เปิดช้าลงได้ คุณปิดใช้เมื่อไรก็ได้
+@plural	Activate {n} Font|Activate {n} Fonts	เปิดใช้ {n} ฟอนต์
+@plural	{n} font couldn't be activated or deactivated.|{n} fonts couldn't be activated or deactivated.	เปิดหรือปิดใช้ {n} ฟอนต์ไม่ได้
+	Activation changes couldn't be saved: {error}	บันทึกการเปิดใช้ไม่ได้: {error}
+	Activation is read-only	การเปิดใช้แก้ไม่ได้ตอนนี้
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	ใช้บันทึกฟอนต์ที่เปิดอยู่ไม่ได้ ({reason}) เปิดหรือปิดใช้ฟอนต์ไม่ได้จนกว่าจะกู้ข้อมูลสำรอง
+	Appearance	ลักษณะ
+	The language of the menus, buttons and messages. Automatic follows the system's language.	ภาษาของเมนู ปุ่ม และข้อความ แบบอัตโนมัติจะใช้ภาษาของระบบ
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	ฟอนต์ที่เปิดใช้จะอยู่จนกว่าคุณจะออกจากระบบ โปรแกรมจะเปิดให้ใหม่เมื่อเริ่มทำงาน การปิดใช้มีผลทันที
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	ฟอนต์ที่เปิดใช้จะยังอยู่แม้เปิดเครื่องใหม่ การปิดใช้มีผลทันที
+	Deactivate all fonts when the app quits	ปิดใช้ทุกฟอนต์เมื่อออกจากโปรแกรม
+	Deactivate All Now	ปิดใช้ทั้งหมดเดี๋ยวนี้
+	Settings	การตั้งค่า
+	Library panes	บานหน้าต่างคลัง
+	Resize details	ปรับความกว้างรายละเอียด
+	Search bar	แถบค้นหา
+	File	ไฟล์
+	Edit	แต่งรูป
+	View	มุมมอง
+	Fonts	ฟอนต์
+	Help	ช่วยเหลือ
+	A font manager with quick jobs for Thai fonts. Based on FontCraft by the ArtCraft team, changed by Aditech. The ArtCraft team does not make or endorse this version. MIT OR Apache-2.0.	โปรแกรมจัดการฟอนต์พร้อมงานด่วนสำหรับฟอนต์ไทย พัฒนาต่อจาก FontCraft ของทีม ArtCraft โดย Aditech ทีม ArtCraft ไม่ได้ทำหรือรับรองเวอร์ชันนี้ สัญญาอนุญาต MIT หรือ Apache-2.0
+	Aditech Font website	หน้าเว็บ Aditech Font
+	FontCraft on GitHub (the original)	FontCraft บน GitHub (ต้นฉบับ)
+	Sort and Filter	เรียงและกรอง
+	Samples	ตัวอย่าง
+@plural	{n} active font in this folder will be deactivated.|{n} active fonts in this folder will be deactivated.	ฟอนต์ที่เปิดใช้ {n} ตัวในโฟลเดอร์นี้จะถูกปิดใช้
+	Swap Colours	สลับสี
+	RTL	RTL
+	Right to left: fonts for Arabic, Hebrew and other right-to-left scripts show a sample in their own script, from the right	ขวาไปซ้าย: ฟอนต์อาหรับ ฮีบรู และอักษรอื่นที่เขียนจากขวาจะแสดงตัวอย่างด้วยอักษรของตัวเองจากทางขวา
+	Alignment	การจัดตำแหน่ง
+	Start	เริ่ม
+	Centre	กึ่งกลาง
+	End	ปลาย
+	Selection	ส่วนที่เลือก
+	Clear	ล้าง
+	Add	เพิ่ม
+	Details tabs	แท็บรายละเอียด
+	Styles	สไตล์
+	Info	ข้อมูล
+	Family	ตระกูล
+	Collections and tags	คอลเลกชันและแท็ก
+	Active in all apps	ใช้ได้ในทุกโปรแกรม
+	Not active	ไม่ได้เปิดใช้
+	Installed — always available	ติดตั้งแล้ว ใช้ได้เสมอ
+@plural	Waiting: {n} wanted style isn't active|Waiting: {n} wanted styles aren't active	กำลังรอ: ยังไม่ได้เปิดใช้ {n} สไตล์ที่ต้องการ
+	Format	รูปแบบ
+	Version	เวอร์ชัน
+	Scripts	สคริปต์
+	Added	เพิ่มเมื่อ
+	Looks	ลักษณะ
+	PostScript name	ชื่อ PostScript
+	Active from another folder	เปิดใช้จากโฟลเดอร์อื่น
+	In this folder	ในโฟลเดอร์นี้
+	File size	ขนาดไฟล์
+	Copy PostScript Name	คัดลอกชื่อ PostScript
+	Integrity	ความสมบูรณ์
+	Technical notes	บันทึกทางเทคนิค
+	No problems found	ไม่พบปัญหา
+	No fonts in this collection yet	ยังไม่มีฟอนต์ในคอลเลกชันนี้
+	No fonts have this tag yet	ยังไม่มีฟอนต์ที่ติดแท็กนี้
+	Drag fonts onto it in the sidebar.	ลากฟอนต์มาวางบนชื่อในแถบข้าง
+	No favourites yet	ยังไม่มีรายการโปรด
+	Mark a family with the star to find it here.	กดดาวที่ตระกูลฟอนต์ แล้วจะเจอได้ที่นี่
+	No active fonts	ไม่มีฟอนต์ที่เปิดใช้
+	Activate a family with its circle.	กดวงกลมของตระกูลเพื่อเปิดใช้
+	Latin	ละติน
+	Greek	ภาษากรีก
+	Cyrillic	ซีริลลิก
+	Armenian	อาร์มีเนีย
+	Georgian	จอร์เจีย
+	Hebrew	ฮีบรู
+	Arabic	อาหรับ
+	Devanagari	เทวนาครี
+	Bengali	เบงกาลี
+	Gurmukhi	คุรมุขี
+	Gujarati	คุชราต
+	Odia	โอเดีย
+	Tamil	ทมิฬ
+	Telugu	เตลูกู
+	Kannada	กันนาดา
+	Malayalam	มลยาฬัม
+	Thai	ไทย
+	Lao	ลาว
+	Tibetan	ทิเบต
+	Myanmar	พม่า
+	Khmer	เขมร
+	Sinhala	สิงหล
+	Ethiopic	เอธิโอเปีย
+	Hangul	ฮันกึล
+	Hiragana	ฮิระงะนะ
+	Katakana	คะตะคะนะ
+	Han	อักษรจีน
+	Symbols	สัญลักษณ์
+	Math	คณิตศาสตร์
+	Emoji	อีโมจิ
+	Glyphs	รูปอักขระ
+	Features	ลูกเล่น OpenType
+	Style	สไตล์
+	{size} pt: {text}	{size} pt: {text}
+	Axes	แกน
+	Reading the axes	กำลังอ่านแกน
+	The axes of this style could not be read.	อ่านแกนของสไตล์นี้ไม่ได้
+	COLR v{version}	COLR v{version}
+@plural	{n} palette|{n} palettes	{n} จานสี
+	Bitmap (sbix)	บิตแมป (sbix)
+	Bitmap (CBDT)	บิตแมป (CBDT)
+	SVG (not shown)	SVG (ไม่แสดง)
+	{name} ({count})	{name} ({count})
+	By Script	ตามอักษร
+	Reset	คืนค่า
+	This font has no features to turn on	ฟอนต์นี้ไม่มีลูกเล่นให้เปิด
+	Other	อื่นๆ
+	Lining figures	ตัวเลขสูงเท่ากัน
+	Oldstyle figures	ตัวเลขแบบเก่า
+	Proportional figures	ตัวเลขกว้างตามตัว
+	Tabular figures	ตัวเลขกว้างเท่ากัน
+	Slashed zero	เลขศูนย์มีขีด
+	Fractions	เศษส่วน
+	Superscript	ตัวยก
+	Subscript	ตัวห้อย
+	Ordinals	ลำดับ
+	Small capitals	ตัวพิมพ์ใหญ่ขนาดเล็ก
+	Capitals to small capitals	ตัวพิมพ์ใหญ่เป็นตัวพิมพ์ใหญ่ขนาดเล็ก
+	Petite capitals	ตัวพิมพ์ใหญ่ขนาดจิ๋ว
+	Capitals to petite capitals	ตัวพิมพ์ใหญ่เป็นตัวพิมพ์ใหญ่ขนาดจิ๋ว
+	Case-sensitive forms	เครื่องหมายเข้ากับตัวพิมพ์ใหญ่
+	Titling	ตัวพาดหัว
+	Standard ligatures	ตัวควบมาตรฐาน
+	Discretionary ligatures	ตัวควบประดับ
+	Historical ligatures	ตัวควบแบบโบราณ
+	Contextual alternates	ตัวเปลี่ยนตามบริบท
+	Stylistic alternates	ตัวเลือกอื่น
+	Swashes	ตัวตวัดหาง
+	Contextual swashes	ตัวตวัดหางตามบริบท
+	Historical forms	รูปแบบโบราณ
+	Alternate annotation forms	ตัวในวงกลมหรือกรอบ
+	Kerning	ช่องไฟระหว่างคู่อักษร
+	Stylistic set {number}	ชุดลีลาที่ {number}
+	Character variant {number}	รูปแบบตัวอักษรที่ {number}
+	Reset Text	คืนข้อความเดิม
+	Comparison controls	ปุ่มเปรียบเทียบ
+	{family}, {style}	{family}, {style}
+	Style of {family}	สไตล์ของ {family}
+	Remove {family} from the comparison	เอา {family} ออกจากการเปรียบเทียบ
+	A comparison holds at most {most} families.	เปรียบเทียบได้ไม่เกิน {most} ตระกูล
+@plural	Comparing {n} family|Comparing {n} families	กำลังเปรียบเทียบ {n} ตระกูล
+@plural	{n} family added to the comparison|{n} families added to the comparison	เพิ่ม {n} ตระกูลเข้าการเปรียบเทียบแล้ว
+@plural	{n} family removed from the comparison|{n} families removed from the comparison	เอา {n} ตระกูลออกจากการเปรียบเทียบแล้ว
+	{family} moved to place {at} of {total}	ย้าย {family} ไปลำดับ {at} จาก {total}
+	Comparison cleared	ล้างการเปรียบเทียบแล้ว
+	Find a glyph	หาตัวอักษร
+	Character, U+0026 or name	ตัวอักษร, U+0026 หรือชื่อ
+	Extra glyphs	กลิฟเพิ่มเติม
+	Matches for “{query}”	ผลที่ตรงกับ “{query}”
+	No glyphs in this category	ไม่มีตัวอักษรในหมวดนี้
+	This font's glyphs can't be shown: its file can't be read or is too large.	แสดงตัวอักษรของฟอนต์นี้ไม่ได้ เพราะอ่านไฟล์ไม่ได้หรือไฟล์ใหญ่เกินไป
+	This glyph has no character of its own, so it can't be copied as text.	กลิฟนี้ไม่มีตัวอักษรของตัวเอง จึงคัดลอกเป็นข้อความไม่ได้
+	Copied “{text}”	คัดลอก “{text}” แล้ว
+	Glyph	รูปอักขระ
+	Comparison layout	การจัดวางเปรียบเทียบ
+	Rows	แถว
+	Columns	คอลัมน์
+	Guides	เส้นช่วย
+	No {feature}	ไม่มี{feature}
+	{family}, {style}, {note}	{family}, {style}, {note}
+	System	ระบบ
+	Web Download	ดาวน์โหลดจากเว็บ
+	Also in {sources}	มีใน {sources} ด้วย
+	{source} (same build)	{source} (ไฟล์เดียวกัน)
+	{source} (different build)	{source} (คนละรุ่น)
+	Installed fonts are always available	ฟอนต์ที่ติดตั้งแล้วใช้ได้เสมอ
+	Select a font first	เลือกฟอนต์ก่อน
+	Nothing here can be activated or deactivated	ไม่มีอะไรตรงนี้ให้เปิดหรือปิดใช้
+	No installed fonts here	ไม่มีฟอนต์ที่ติดตั้งแล้วตรงนี้
+	Fonts installed on this computer show here.	ฟอนต์ที่ติดตั้งในเครื่องจะแสดงที่นี่
+	{folder} ({parent})	{folder} ({parent})
+	{installed}/{total}	{installed}/{total}
+	{installed} of {total} families installed	ติดตั้งแล้ว {installed} จาก {total} ตระกูล
+	Category	หมวดหมู่
+	Sans serif	ไม่มีเชิง
+	Script & handwriting	ลายมือและตัวเขียน
+	Display	จอแสดงผล
+	Symbols & icons	สัญลักษณ์และไอคอน
+	Maths	คณิตศาสตร์
+	Japanese	ญี่ปุ่น
+	Chinese	จีน
+	Korean	เกาหลี
+	No main script	ไม่มีอักษรหลัก
+	Clear Filters	ล้างตัวกรอง
+@plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	ซ่อนฟอนต์สัญลักษณ์ คณิตศาสตร์ และอีโมจิ {n} ตัว
+@plural	{n} family shown|{n} families shown	แสดง {n} ตระกูล
+	Main script	อักษรหลัก
+	Compare mode on: click a family to add it or take it out	เปิดโหมดเปรียบเทียบแล้ว กดที่ตระกูลเพื่อเพิ่มหรือเอาออก
+	Compare mode off	ปิดโหมดเปรียบเทียบแล้ว
+	Click families in the list to compare them.	กดตระกูลในรายการเพื่อเปรียบเทียบ
+	In the comparison, {at} of {total}	ในการเปรียบเทียบ ลำดับ {at} จาก {total}
+	Filters	ฟิลเตอร์
+	Sample bar	แถบข้อความตัวอย่าง
+	Type to preview…	พิมพ์ข้อความเพื่อดูตัวอย่าง…
+	{shown} of {families}	{shown} จาก {families}
+	Copy Name	คัดลอกชื่อ
+	Source	ต้นทาง
+	Google Fonts	Google Fonts
+	Status	สถานะ
+	Any	อะไรก็ได้
+	Symbols, maths & emoji	สัญลักษณ์ คณิตศาสตร์ และอีโมจิ
+	Language	ภาษา
+	Any language	ทุกภาษา
+	Properties	คุณสมบัติ
+	Monospaced	ความกว้างเท่ากันทุกตัว
+	Has italics	มีตัวเอียง
+	Filters set	ใช้ตัวกรองอยู่
+@plural	{n} font can't show this text|{n} fonts can't show this text	มี {n} ฟอนต์แสดงข้อความนี้ไม่ได้
+	Show them	แสดง
+	Hide them	ซ่อน
+@plural	Missing {n} character|Missing {n} characters	ขาด {n} ตัวอักษร
+	Only fonts with every character	เฉพาะฟอนต์ที่มีครบทุกตัว
+	Widen	ขยายกว้าง
+	Back to list	กลับไปรายการ
+@plural	{n} character|{n} characters	{n} ตัวอักษร
+@plural	{n} extra glyph|{n} extra glyphs	กลิฟเพิ่มเติม {n}
+	Glyph {gid}	กลิฟ {gid}
+	Selected glyph	กลิฟที่เลือก
+	Copy	คัดลอก
+	Copy Character	คัดลอกตัวอักษร
+	Copy Code Point	คัดลอกรหัสตัวอักษร
+	Copy HTML Entity	คัดลอกรหัส HTML
+	Copy Glyph Name	คัดลอกชื่อกลิฟ
+	Sample	เก็บสี
+	Your text	ข้อความของคุณ
+	Contextual ligatures	ตัวควบตามบริบท
+	Numerators	ตัวเศษ
+	Denominators	ตัวส่วน
+	Scientific inferiors	ตัวห้อยวิทยาศาสตร์
+	Test	ทดลองพิมพ์
+	Waterfall	ไล่ขนาด
+	Text	ข้อความ
+	Show default below	แสดงแบบปกติไว้ข้างล่าง
+@plural	{n} feature in {family}|{n} features in {family}	มี {n} ลูกเล่นใน {family}
+	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	ลูกเล่นคือสวิตช์ที่ฝังมาในไฟล์ฟอนต์ เลือกดูว่าทำอะไร แล้วติ๊กเพื่อเห็นความต่าง
+	Ligatures & contextual	ตัวควบและตามบริบท
+	Numerals	ตัวเลข
+	Capitals & case	ตัวพิมพ์ใหญ่และเล็ก
+	Stylistic sets & variants	ชุดลีลาและรูปแบบ
+	Use {row}	ใช้ {row}
+	On	เปิด
+	On by default	เปิดมาแต่แรก
+	Use it for:	เหมาะกับ:
+	Feature sample	ตัวอย่างลูกเล่น
+	Without {tag}	ไม่ใช้ {tag}
+	With {tag}	ใช้ {tag}
+	CSS for the ticked features	CSS ของลูกเล่นที่ติ๊กไว้
+	Reset to defaults	กลับเป็นค่าเริ่มต้น
+	Copy CSS	คัดลอก CSS
+	Sets figures at the height of capitals, all standing on the baseline.	ตัวเลขสูงเท่าตัวพิมพ์ใหญ่และวางบนเส้นฐานเดียวกันทั้งหมด
+	Tables, forms and text in capitals, where figures should line up with the letters around them.	ตาราง แบบฟอร์ม และข้อความตัวพิมพ์ใหญ่ ที่ตัวเลขควรเรียงเสมอกับตัวอักษรรอบข้าง
+	Sets figures with rising and falling strokes, like lowercase letters, so they blend into running text.	ตัวเลขมีส่วนสูงและส่วนห้อยเหมือนตัวพิมพ์เล็ก จึงกลืนไปกับข้อความ
+	Body text with dates and numbers, where lining figures would stand out.	เนื้อความที่มีวันที่และตัวเลข ซึ่งเลขสูงเท่ากันจะดูโดดออกมา
+	Gives each figure its own width, so a narrow 1 takes less room than a wide 0.	แต่ละเลขกว้างตามตัว เลข 1 ที่แคบจึงกินที่น้อยกว่าเลข 0
+	Numbers in running text, where even spacing reads better than aligned columns.	ตัวเลขในเนื้อความ ที่ช่องไฟสม่ำเสมออ่านง่ายกว่าการเรียงเป็นคอลัมน์
+	Gives every figure the same width, so digits line up in columns.	ทุกเลขกว้างเท่ากัน หลักจึงตรงกันเป็นคอลัมน์
+	Tables, prices, timers and any numbers that change in place or must align.	ตาราง ราคา นาฬิกาจับเวลา และตัวเลขที่เปลี่ยนอยู่กับที่หรือต้องเรียงตรงกัน
+	Draws zero with a slash or a dot, so it can't be taken for the capital O.	เลขศูนย์มีขีดหรือจุด จึงไม่สับสนกับตัว O
+	Codes, serial numbers and data where 0 and O must be told apart.	รหัส หมายเลขเครื่อง และข้อมูลที่ต้องแยก 0 กับ O ให้ออก
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	เปลี่ยนเลขรอบเครื่องหมายทับ เช่น 1/2 เป็นเศษส่วนตัวเดียว
+	Recipes, measurements and any text that writes fractions with a slash.	สูตรอาหาร การวัด และข้อความที่เขียนเศษส่วนด้วยเครื่องหมายทับ
+	Sets figures as the small figures that stand above a fraction bar.	ทำตัวเลขเป็นเลขเล็กที่อยู่เหนือเส้นเศษส่วน
+	Building fractions by hand, together with denominators.	ทำเศษส่วนเองคู่กับตัวส่วน
+	Sets figures as the small figures that stand below a fraction bar.	ทำตัวเลขเป็นเลขเล็กที่อยู่ใต้เส้นเศษส่วน
+	Building fractions by hand, together with numerators.	ทำเศษส่วนเองคู่กับตัวเศษ
+	Sets figures small and lowered below the baseline.	ทำตัวเลขให้เล็กและต่ำกว่าเส้นฐาน
+	Chemical formulas such as H2O and scientific notation.	สูตรเคมี เช่น H2O และสัญกรณ์วิทยาศาสตร์
+	Swaps characters for small raised forms the designer drew for the purpose.	เปลี่ยนเป็นตัวยกขนาดเล็กที่ผู้ออกแบบวาดไว้โดยเฉพาะ
+	Footnote marks and exponents: they keep the weight of the text, where shrunk and raised text looks thin.	เลขเชิงอรรถและเลขยกกำลัง เส้นหนาเท่าข้อความ ต่างจากการย่อตัวปกติที่จะดูบาง
+	Swaps characters for small lowered forms the designer drew for the purpose.	เปลี่ยนเป็นตัวห้อยขนาดเล็กที่ผู้ออกแบบวาดไว้โดยเฉพาะ
+	Chemical formulas and indices, in place of shrunk and lowered text.	สูตรเคมีและดัชนี แทนการย่อตัวปกติแล้วเลื่อนลง
+	Raises the letters after a number, as in 1st or 2º, into small ordinal forms.	ยกตัวอักษรหลังตัวเลข เช่น 1st หรือ 2º เป็นตัวลำดับขนาดเล็ก
+	Dates and rankings, above all in languages that write ordinals with raised letters.	วันที่และอันดับ โดยเฉพาะภาษาที่เขียนลำดับด้วยตัวยก
+	Turns lowercase letters into capitals drawn about as tall as lowercase.	เปลี่ยนตัวพิมพ์เล็กเป็นตัวพิมพ์ใหญ่ที่สูงประมาณตัวพิมพ์เล็ก
+	Acronyms in running text, headings and the first words of a chapter.	ตัวย่อในเนื้อความ หัวเรื่อง และคำแรกของบท
+	Turns capital letters into small capitals.	เปลี่ยนตัวพิมพ์ใหญ่เป็นตัวพิมพ์ใหญ่ขนาดเล็ก
+	Together with small capitals, to set a word or an acronym all in small capitals.	ใช้คู่กับตัวพิมพ์ใหญ่ขนาดเล็ก เพื่อให้ทั้งคำเป็นแบบเดียวกัน
+	Turns lowercase letters into capitals smaller still than small capitals, close to the height of lowercase.	เปลี่ยนตัวพิมพ์เล็กเป็นตัวพิมพ์ใหญ่ที่เล็กลงไปอีก ใกล้ความสูงตัวพิมพ์เล็ก
+	Fonts with short lowercase, where small capitals still look too large.	ฟอนต์ที่ตัวพิมพ์เล็กเตี้ย ซึ่งตัวพิมพ์ใหญ่ขนาดเล็กยังดูใหญ่ไป
+	Turns capital letters into petite capitals.	เปลี่ยนตัวพิมพ์ใหญ่เป็นตัวพิมพ์ใหญ่ขนาดจิ๋ว
+	Together with petite capitals, to set a word all in petite capitals.	ใช้คู่กับตัวพิมพ์ใหญ่ขนาดจิ๋ว เพื่อให้ทั้งคำเป็นแบบเดียวกัน
+	Moves brackets, hyphens, colons and similar marks up to suit capitals.	เลื่อนวงเล็บ ยัติภังค์ ทวิภาค และเครื่องหมายคล้ายกันขึ้นให้เข้ากับตัวพิมพ์ใหญ่
+	Text in capitals and figures among capitals, such as (NEW) or 10:30.	ข้อความตัวพิมพ์ใหญ่และตัวเลขในหมู่ตัวพิมพ์ใหญ่ เช่น (NEW) หรือ 10:30
+	Swaps in capitals drawn for large sizes, often finer than the text capitals.	ใช้ตัวพิมพ์ใหญ่ที่วาดสำหรับขนาดใหญ่ มักละเอียดกว่าตัวในเนื้อความ
+	Headlines and display lines set large in capitals.	พาดหัวและข้อความเด่นที่ใช้ตัวพิมพ์ใหญ่ขนาดใหญ่
+	Joins letters that would collide, such as fi and fl, into one shape.	รวมตัวอักษรที่จะชนกัน เช่น fi กับ fl เป็นตัวเดียว
+	Leave on for text. Turn off for letter-spaced text, or where each character must stay separate.	เปิดไว้สำหรับข้อความทั่วไป ปิดเมื่อถ่างช่องไฟหรือต้องการให้แยกทีละตัว
+	Joins letters into one shape only where the letters around them call for it.	รวมตัวอักษรเป็นตัวเดียวเฉพาะเมื่อตัวรอบข้างต้องการ
+	Leave on for text. Turn off where a join looks wrong in a word.	เปิดไว้สำหรับข้อความทั่วไป ปิดเมื่อการรวมดูผิดในคำนั้น
+	Joins letters into decorative ligatures, such as ct or st, that the font offers as an extra.	รวมตัวอักษรเป็นตัวควบประดับ เช่น ct หรือ st ที่ฟอนต์แถมมา
+	Display type, invitations and period styles, used sparingly.	ตัวพาดหัว การ์ดเชิญ และงานย้อนยุค ใช้แต่น้อย
+	Joins letters into ligatures from older printing.	รวมตัวอักษรเป็นตัวควบจากงานพิมพ์ยุคเก่า
+	Period settings and reproductions of historical texts.	งานย้อนยุคและการทำซ้ำเอกสารประวัติศาสตร์
+	Swaps a shape for another depending on the letters around it: joining script letters, or building arrows from -> and =>.	เปลี่ยนรูปตัวอักษรตามตัวรอบข้าง เช่น ต่อเส้นลายมือ หรือทำลูกศรจาก -> และ =>
+	Leave on in most cases. Turn off where every character must show as typed, as in source code.	ควรเปิดไว้เกือบทุกกรณี ปิดเมื่อทุกตัวต้องแสดงตามที่พิมพ์ เช่น โค้ด
+	Swaps in alternate shapes the designer drew for some characters.	ใช้รูปอื่นที่ผู้ออกแบบวาดไว้สำหรับบางตัว
+	Changing the tone of a headline or a logo without changing the font.	เปลี่ยนอารมณ์ของพาดหัวหรือโลโก้โดยไม่ต้องเปลี่ยนฟอนต์
+	Swaps in letters with long, flourished strokes.	ใช้ตัวอักษรที่ตวัดเส้นยาว
+	The first or last letter of a display line, an initial or a monogram.	ตัวแรกหรือตัวสุดท้ายของข้อความเด่น ตัวขึ้นต้น หรืออักษรย่อชื่อ
+	Swaps in flourished letters only where the letters around them leave room.	ใช้ตัวตวัดหางเฉพาะเมื่อตัวรอบข้างมีที่ว่าง
+	Script display type, where flourishes should show at word ends without colliding.	ตัวเขียนพาดหัว ที่อยากให้ตวัดท้ายคำโดยไม่ชนกัน
+	Swaps in letter shapes from older printing, such as the long s.	ใช้รูปตัวอักษรจากงานพิมพ์ยุคเก่า เช่น s ยาว
+	Swaps characters for forms in circles, boxes or other frames.	เปลี่ยนตัวอักษรเป็นแบบอยู่ในวงกลม กรอบ หรือรูปอื่น
+	Numbered callouts, steps and labels in diagrams.	หมายเลขกำกับ ขั้นตอน และป้ายในแผนภาพ
+	Moves particular pairs of letters, such as AV or To, closer or apart so the spacing looks even.	ขยับคู่ตัวอักษรบางคู่ เช่น AV หรือ To ให้ช่องไฟดูเท่ากัน
+	Leave on for almost everything. Turn off only to check the spacing itself.	เปิดไว้เกือบทุกงาน ปิดเฉพาะเมื่อต้องการตรวจช่องไฟเอง
+	Swaps in a group of alternate shapes the designer made into one set.	ใช้รูปอื่นทั้งกลุ่มที่ผู้ออกแบบจัดไว้เป็นชุดเดียว
+	Giving text a different character, such as rounder letters or simpler figures. Tick it and compare to see what changes.	ให้ข้อความมีบุคลิกต่างไป เช่น ตัวกลมขึ้นหรือตัวเลขเรียบขึ้น ติ๊กแล้วเทียบดูว่าอะไรเปลี่ยน
+	Swaps in an alternate shape for one character or a few related ones.	ใช้รูปอื่นสำหรับตัวอักษรตัวเดียวหรือไม่กี่ตัวที่เกี่ยวกัน
+	Picking the form of a single letter, such as a single-storey a, without changing the rest.	เลือกรูปของตัวอักษรตัวเดียว เช่น a ชั้นเดียว โดยไม่เปลี่ยนตัวอื่น
+	A feature the font's designer added. Its tag doesn't say what it does here.	ลูกเล่นที่ผู้ออกแบบฟอนต์เพิ่มเอง ชื่อไม่ได้บอกว่าทำอะไร
+	Tick it and compare Without and With to see what it changes.	ติ๊กแล้วเทียบแบบไม่ใช้กับใช้ จะเห็นว่าอะไรเปลี่ยน
+@plural	{n} axis in {family}|{n} axes in {family}	มี {n} แกนใน {family}
+	Default	ค่าเริ่มต้น
+	Current	ปัจจุบัน
+	CSS for the axis values	CSS ของค่าแกน
+	These are the fonts on this computer	นี่คือฟอนต์ในเครื่องนี้
+	Add your own fonts from a folder, or find free fonts to download.	เพิ่มฟอนต์ของคุณจากโฟลเดอร์ หรือหาฟอนต์ฟรีมาดาวน์โหลด
+	Add a folder of your fonts	เพิ่มโฟลเดอร์ฟอนต์ของคุณ
+	Browse free fonts	ดูฟอนต์ฟรี
+	No fonts match these rules	ไม่มีฟอนต์ที่ตรงเงื่อนไข
+	Change the rules to find more fonts.	เปลี่ยนเงื่อนไขเพื่อหาฟอนต์เพิ่ม
+	No fonts match these filters	ไม่มีฟอนต์ที่ตรงตัวกรอง
+	Clear them to see every font here.	ล้างตัวกรองเพื่อดูฟอนต์ทั้งหมดตรงนี้
+	No fonts match “{search}”	ไม่มีฟอนต์ที่ตรงกับ “{search}”
+	Check the spelling, or try other words.	ตรวจตัวสะกด หรือลองคำอื่น
+@plural	{n} symbol, maths or emoji font is hidden here. You can show such fonts in Settings › Library.|{n} symbol, maths and emoji fonts are hidden here. You can show such fonts in Settings › Library.	ฟอนต์สัญลักษณ์ คณิตศาสตร์ และอีโมจิ {n} ตัวถูกซ่อนอยู่ เปิดแสดงได้ที่ ตั้งค่า › คลัง
+	No font can draw this text	ไม่มีฟอนต์ที่แสดงข้อความนี้ได้
+	Show the fonts anyway, dimmed, or change the sample text.	แสดงฟอนต์แบบจาง หรือเปลี่ยนข้อความตัวอย่าง
+	This folder can't be reached	เข้าถึงโฟลเดอร์นี้ไม่ได้
+	Its fonts come back when it can.	ฟอนต์จะกลับมาเมื่อเข้าถึงได้
+	Allow font downloads	อนุญาตให้ดาวน์โหลดฟอนต์
+	Every Aditech app shares this setting. Installing fonts from Google Fonts, Noto and Craft Fonts needs it.	ใช้ค่านี้ร่วมกันทุกโปรแกรม Aditech ต้องเปิดไว้ถ้าจะติดตั้งฟอนต์จาก Google Fonts, Noto และ Craft Fonts
+	Show font previews	แสดงตัวอย่างฟอนต์
+	Fonts you haven't installed show a sample from the font preview server.	ฟอนต์ที่ยังไม่ได้ติดตั้งจะแสดงตัวอย่างจากเซิร์ฟเวอร์ตัวอย่างฟอนต์
+	Advanced	ขั้นสูง
+	Font preview server	เซิร์ฟเวอร์ตัวอย่างฟอนต์
+	Leave it empty to use the suite's server. Previews come from this server, and installs try it first.	เว้นว่างเพื่อใช้เซิร์ฟเวอร์ปกติ ตัวอย่างมาจากเซิร์ฟเวอร์นี้ และการติดตั้งจะลองที่นี่ก่อน
+	Set by the {name} environment variable.	กำหนดโดยตัวแปรระบบ {name}
+	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	ตัวแปรระบบ {name} ระบุที่อยู่ที่ใช้ไม่ได้: {address} จะไม่แสดงตัวอย่างจนกว่าจะแก้หรือลบตัวแปรนี้
+	No font preview server is set, so fonts you haven't installed show no previews.	ยังไม่ได้ตั้งเซิร์ฟเวอร์ตัวอย่าง ฟอนต์ที่ยังไม่ได้ติดตั้งจึงไม่มีตัวอย่าง
+	The address wasn't saved: {error}	ไม่ได้บันทึกที่อยู่: {error}
+	The setting couldn't be changed: {error}	เปลี่ยนการตั้งค่าไม่ได้: {error}
+	All alternates	ตัวเลือกอื่นทั้งหมด
+	Stacked fractions	เศษส่วนแนวตั้ง
+	Kerning for proportional East Asian widths	ปรับช่องไฟตัวเอเชียตะวันออกแบบกว้างตามตัว
+	Punctuation spacing in context	ช่องไฟเครื่องหมายตามบริบท
+	Centred East Asian punctuation	เครื่องหมายเอเชียตะวันออกกลางช่อง
+	Capital spacing	ช่องไฟตัวพิมพ์ใหญ่
+	Dotless forms	ตัวไม่มีจุด
+	Expert forms	รูปแบบผู้เชี่ยวชาญ
+	Line-end alternates	ตัวเปลี่ยนท้ายบรรทัด
+	Flattened accents	เครื่องหมายเสียงแบน
+	Full-width forms	ตัวเต็มความกว้าง
+	Half-width punctuation	เครื่องหมายครึ่งความกว้าง
+	Kana for horizontal text	คะนะสำหรับแนวนอน
+	Hanja to Hangul	ฮันจาเป็นฮันกึล
+	Hojo kanji forms	คันจิแบบโฮโจ
+	Half-width forms	ตัวครึ่งความกว้าง
+	Italic forms	ตัวเอียง
+	Justification alternates	ตัวเลือกสำหรับจัดเต็มบรรทัด
+	JIS 1978 forms	รูปแบบ JIS 1978
+	JIS 1983 forms	รูปแบบ JIS 1983
+	JIS 1990 forms	รูปแบบ JIS 1990
+	JIS 2004 forms	รูปแบบ JIS 2004
+	Optical left edge	ขอบซ้ายตามสายตา
+	Optical right edge	ขอบขวาตามสายตา
+	Optical edges	ขอบตามสายตา
+	Mathematical Greek	กรีกคณิตศาสตร์
+	NLC kanji forms	คันจิแบบ NLC
+	Ornaments	เครื่องประดับ
+	Proportional East Asian spacing	ช่องไฟเอเชียตะวันออกตามตัว
+	Proportional kana	คะนะกว้างตามตัว
+	Proportional widths	ความกว้างตามตัว
+	Quarter-width forms	ตัวหนึ่งในสี่ความกว้าง
+	Random alternates	ตัวเลือกแบบสุ่ม
+	Ruby forms	ตัวรูบี
+	Optical size range	ช่วงขนาดที่เหมาะ
+	Simplified forms	ตัวย่อ
+	Maths script sizes	ขนาดตัวยกห้อยคณิตศาสตร์
+	Traditional name forms	ตัวเต็มสำหรับชื่อ
+	Traditional forms	ตัวเต็ม
+	Third-width forms	ตัวหนึ่งในสามความกว้าง
+	Unicase	ตัวใหญ่เล็กสูงเท่ากัน
+	Alternate vertical spacing	ช่องไฟแนวตั้งแบบอื่น
+	Vertical kerning for proportional forms	ปรับช่องไฟแนวตั้งแบบตามตัว
+	Vertical punctuation spacing in context	ช่องไฟเครื่องหมายแนวตั้งตามบริบท
+	Vertical forms	ตัวแนวตั้ง
+	Half-height vertical punctuation	เครื่องหมายแนวตั้งครึ่งความสูง
+	Kana for vertical text	คะนะสำหรับแนวตั้ง
+	Vertical kerning	ปรับช่องไฟแนวตั้ง
+	Proportional vertical spacing	ช่องไฟแนวตั้งตามตัว
+	Vertical forms and rotation	ตัวแนวตั้งและการหมุน
+	Vertical forms for rotation	ตัวแนวตั้งสำหรับการหมุน
+	Unnamed feature	ลูกเล่นไม่มีชื่อ
+	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	รวมทุกรูปที่ฟอนต์มีสำหรับตัวอักษรหนึ่งตัว ให้โปรแกรมจัดหน้าเสนอทีละแบบ
+	Picking one alternate by hand in a layout app. Ticked here, it shows the first alternate of each character.	เลือกรูปเองทีละตัวในโปรแกรมจัดหน้า ถ้าติ๊กตรงนี้จะแสดงรูปแรกของแต่ละตัว
+	Turns figures around a slash, such as 3/4, into a fraction with the figures stacked over a level bar.	เปลี่ยนเลขรอบเครื่องหมายทับ เช่น 3/4 เป็นเศษส่วนซ้อนบนเส้นตรง
+	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	สูตรอาหารและการวัดขนาดใหญ่ ที่เศษส่วนซ้อนอ่านง่ายกว่าแบบเอียง
+	Adds a little space around capital letters, so words in capitals don't look cramped.	เพิ่มที่ว่างรอบตัวพิมพ์ใหญ่เล็กน้อย คำตัวพิมพ์ใหญ่จึงไม่ดูอัดแน่น
+	Headings, labels and acronyms set all in capitals.	หัวเรื่อง ป้าย และตัวย่อที่เป็นตัวพิมพ์ใหญ่ทั้งหมด
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	เปลี่ยน i และ j เป็นแบบไม่มีจุด เพื่อวางเครื่องหมายเสียงแทน
+	Mathematical notation, and text that puts accents over i and j.	สัญลักษณ์คณิตศาสตร์ และข้อความที่ใส่เครื่องหมายเหนือ i และ j
+	Swaps in a different form for the last letter of a line.	ใช้รูปอื่นสำหรับตัวสุดท้ายของบรรทัด
+	Justified display text, and scripts with their own shapes for the end of a line.	ข้อความเด่นที่จัดเต็มบรรทัด และอักษรที่มีรูปเฉพาะท้ายบรรทัด
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	ใช้เครื่องหมายเสียงที่แบนลงกับตัวพิมพ์ใหญ่ ให้พอดีใต้บรรทัดบน
+	Tightly spaced headlines in capitals with accented letters.	พาดหัวตัวพิมพ์ใหญ่ที่บรรทัดชิดกันและมีเครื่องหมายเสียง
+	Swaps characters for italic forms kept in the same font.	เปลี่ยนเป็นตัวเอียงที่เก็บไว้ในฟอนต์เดียวกัน
+	Fonts, often for East Asian text, that carry italic Latin letters inside the upright font.	ฟอนต์ที่มักใช้กับภาษาเอเชียตะวันออก ซึ่งมีตัวละตินเอียงอยู่ในฟอนต์ตัวตรง
+	Swaps in wider or narrower forms of some letters, so a justified line fills its width more evenly.	ใช้ตัวที่กว้างหรือแคบกว่าบางตัว ให้บรรทัดเต็มพอดีสม่ำเสมอขึ้น
+	Justified text, above all in scripts such as Arabic whose letters can stretch.	ข้อความจัดเต็มบรรทัด โดยเฉพาะอักษรอาหรับที่ยืดตัวได้
+	Moves characters at the edge of a line a little past the margin, so the edge looks straight to the eye.	ขยับตัวที่อยู่ริมบรรทัดเลยขอบเล็กน้อย ให้ขอบดูตรงในสายตา
+	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	ข้อความเด่นและคำพูดที่ยกมา ซึ่งอัญประกาศและยัติภังค์ทำให้ขอบดูไม่ตรง
+	Swaps Greek letters for the forms used in mathematics.	เปลี่ยนตัวกรีกเป็นแบบที่ใช้ในคณิตศาสตร์
+	Formulas and scientific text.	สูตรและข้อความวิทยาศาสตร์
+	Swaps characters for decorative ornaments the font carries.	เปลี่ยนตัวอักษรเป็นลวดลายที่ฟอนต์มีมา
+	Borders, dividers and decoration in display and invitation work.	ขอบ เส้นคั่น และลวดลายในงานตกแต่งและการ์ดเชิญ
+	Picks one of several forms of a letter at random, so repeated letters don't look identical.	สุ่มรูปของตัวอักษรจากหลายแบบ ตัวที่ซ้ำกันจึงไม่เหมือนกันเป๊ะ
+	Script and handwriting fonts, to make text look written by hand.	ฟอนต์ลายมือ ให้ข้อความดูเหมือนเขียนด้วยมือ
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	ใช้สัญลักษณ์คณิตศาสตร์แบบที่วาดสำหรับตัวยกและตัวห้อย
+	Exponents and indices in mathematical formulas.	เลขยกกำลังและดัชนีในสูตรคณิตศาสตร์
+	Draws capitals and lowercase at one height, mixing the two into a single case.	วาดตัวใหญ่และตัวเล็กสูงเท่ากัน ผสมเป็นแบบเดียว
+	Logos, headlines and display lines with a playful, even look.	โลโก้ พาดหัว และข้อความเด่นที่อยากให้ดูสนุกและเสมอกัน
+	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	ใช้รูปที่เหมาะกับการเรียงพิมพ์จีน ญี่ปุ่น หรือเกาหลี เช่น ความกว้าง ช่องไฟ หรือแบบแนวตั้ง
+	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	ข้อความเอเชียตะวันออกที่ต้องใช้รูปเหล่านี้ ติ๊กแล้วเทียบแบบไม่ใช้กับใช้
+	Custom	กำหนดเอง
+	The rest are installed on this computer.	ที่เหลือติดตั้งอยู่ในเครื่องนี้
+	Remove Folder	เอาโฟลเดอร์ออก
+	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	เว้นว่างเพื่อใช้เซิร์ฟเวอร์ปกติ {address} ตัวอย่างมาจากเซิร์ฟเวอร์นี้ และการติดตั้งจะลองที่นี่ก่อน
+	More actions for {family}	คำสั่งอื่นของ {family}
+@plural	{n} style couldn't be activated or deactivated|{n} styles couldn't be activated or deactivated	เปิดหรือปิดใช้ {n} สไตล์ไม่ได้
+	Activate {style}	เปิดใช้ {style}
+	Deactivate {style}	ปิดใช้ {style}
+	Couldn't be activated or deactivated. {reason}	เปิดหรือปิดใช้ไม่ได้ {reason}
+	Not active yet: its file can't be reached.	ยังไม่ได้เปิดใช้ เพราะเข้าถึงไฟล์ไม่ได้
+	Another font with the same name is already in use.	มีฟอนต์ชื่อเดียวกันใช้งานอยู่แล้ว
+	The system has its own font with this name.	ระบบมีฟอนต์ชื่อนี้ของตัวเอง
+	The system says the font file is damaged.	ระบบแจ้งว่าไฟล์ฟอนต์เสียหาย
+	The system couldn't use the font file: {reason}	ระบบใช้ไฟล์ฟอนต์ไม่ได้: {reason}
+	Can't show {file} in its folder: the file is gone.	แสดง {file} ในโฟลเดอร์ไม่ได้ เพราะไฟล์หายไปแล้ว
+	Show in Folder	เปิดโฟลเดอร์ที่เก็บ
+	Removing a folder leaves its files where they are.	การเอาโฟลเดอร์ออกจะไม่แตะไฟล์ในนั้น
+	No folders yet.	ยังไม่มีโฟลเดอร์
+	Remove {folder}	เอา {folder} ออก
+	Show hidden fonts	แสดงฟอนต์ที่ซ่อนไว้
+	Fonts in files and folders whose names start with a dot.	ฟอนต์ในไฟล์และโฟลเดอร์ที่ชื่อขึ้นต้นด้วยจุด
+	Show fonts installed on this computer	แสดงฟอนต์ที่ติดตั้งในเครื่องนี้
+	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	ถ้าปิด จะไม่นับและไม่แสดงใน ฟอนต์ทั้งหมด แต่ฟอนต์ในโฟลเดอร์ของคุณยังแสดงอยู่
+	Show symbol, maths and emoji fonts	แสดงฟอนต์สัญลักษณ์ คณิตศาสตร์ และอีโมจิ
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters or search for it, as in category:emoji.	ถ้าปิด จะไม่แสดงใน ฟอนต์ทั้งหมด และ เพิ่มล่าสุด เว้นแต่คุณเลือกหมวดนั้นในตัวกรองหรือค้นหาเอง เช่น category:emoji
+	Import folder	โฟลเดอร์นำเข้า
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, Aditech Font uses its own folder, shown here.	ฟอนต์ที่นำเข้าหรือลากมาวางในหน้าต่างจะถูกคัดลอกมาที่นี่ ถ้าเป็นโฟลเดอร์นอกคลังจะเพิ่มเข้าคลังให้ ถ้าไม่ได้เลือก Aditech Font จะใช้โฟลเดอร์ของตัวเองที่แสดงอยู่นี้
+	(Aditech Font’s own folder)	(โฟลเดอร์ของ Aditech Font เอง)
+	None	ไม่มี
+	Choose…	เลือก…
+	Choose the Standard Font Folder	เลือกโฟลเดอร์ฟอนต์หลัก
+	Use as Standard Folder	ใช้เป็นโฟลเดอร์หลัก
+	Stop Using as Standard Folder	เลิกใช้เป็นโฟลเดอร์หลัก
+	Standard folder	โฟลเดอร์หลัก
+	Upper-Case Alphabet	ตัวพิมพ์ใหญ่
+	Lower-Case Alphabet	ตัวพิมพ์เล็ก
+	Numerals and Punctuation	ตัวเลขและเครื่องหมาย
+	Right to Left	ขวาไปซ้าย
+	Persian	เปอร์เซีย
+	Urdu	อูรดู
+	Arabic and Latin	อาหรับและละติน
+	Justify, Last Line at Start	จัดเต็มบรรทัด บรรทัดสุดท้ายชิดต้น
+	Justify, Last Line Centred	จัดเต็มบรรทัด บรรทัดสุดท้ายกึ่งกลาง
+	Justify, Last Line at End	จัดเต็มบรรทัด บรรทัดสุดท้ายชิดท้าย
+	Start-up	ตอนเริ่มเครื่อง
+	Start at sign-in	เริ่มพร้อมเครื่อง
+	Aditech Font opens when you log in and turns your active fonts back on.	Aditech Font จะเปิดเมื่อคุณเข้าสู่ระบบ และเปิดใช้ฟอนต์ให้เหมือนเดิม
+	Aditech Font opens when you sign in to this computer.	Aditech Font จะเปิดเมื่อคุณเข้าสู่ระบบเครื่องนี้
+	This installation of Aditech Font can't start at sign-in.	Aditech Font ชุดนี้เริ่มพร้อมเครื่องไม่ได้
+	Start at sign-in couldn't be changed: {error}	เปลี่ยนการเริ่มพร้อมเครื่องไม่ได้: {error}
+	Look	ลุค
+	Weight	ความหนา
+	Width	ความกว้าง
+	x-height	ความสูงตัว x
+	Contrast	ความต่างสี
+	Thin	บางมาก
+	Extra Light	บางพิเศษ
+	Regular	ปกติ
+	Medium	กลาง
+	Semibold	กึ่งหนา
+	Bold	หนา
+	Extra Bold	หนาพิเศษ
+	Black	ดำ
+	Ultra Condensed	แคบที่สุด
+	Extra Condensed	แคบมาก
+	Semi Condensed	ค่อนข้างแคบ
+	Normal	ปกติ
+	Semi Expanded	ค่อนข้างกว้าง
+	Expanded	กว้าง
+	Extra Expanded	กว้างมาก
+	Ultra Expanded	กว้างที่สุด
+	Very small	เล็กมาก
+	Small	เล็ก
+	Large	ใหญ่
+	Very large	ใหญ่มาก
+	Low	ต่ำ
+	High	สูง
+	Very high	สูงมาก
+	{from} to {to}	{from} ถึง {to}
+	{measure}: {range}	{measure}: {range}
+@plural	{n} font can't be measured|{n} fonts can't be measured	วัด {n} ฟอนต์ไม่ได้
+	is below	ต่ำกว่า
+	is above	สูงกว่า
+	Copy CSS @font-face	คัดลอก CSS @font-face
+	Copied the CSS @font-face rules	คัดลอกกฎ CSS @font-face แล้ว
+	Export to Folder…	ส่งออกไปโฟลเดอร์…
+	Export Web Font Kit…	ส่งออกชุดฟอนต์สำหรับเว็บ…
+	Export the Collection to a Folder	ส่งออกคอลเลกชันไปโฟลเดอร์
+	Make a Web Font Kit in a Folder	ทำชุดฟอนต์สำหรับเว็บในโฟลเดอร์
+	Exporting fonts: {done} of {total}…	กำลังส่งออกฟอนต์ {done} จาก {total}…
+@plural	{n} font file|{n} font files	ไฟล์ฟอนต์ {n} ไฟล์
+@plural	{n} licence file|{n} licence files	ไฟล์สัญญาอนุญาต {n} ไฟล์
+	Copied {fonts} of {collection} to {folder}.	คัดลอก {fonts} ของ {collection} ไปที่ {folder} แล้ว
+	Copied {fonts} and {licences} of {collection} to {folder}.	คัดลอก {fonts} และ {licences} ของ {collection} ไปที่ {folder} แล้ว
+	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	ทำชุดฟอนต์สำหรับเว็บของ {collection} ใน {folder} แล้ว: {fonts} เป็น WOFF2 และกฎ @font-face ใน fonts.css
+	Nothing of {collection} could be exported to {folder}.	ส่งออก {collection} ไปที่ {folder} ไม่ได้เลย
+@plural	{n} font of the collection is missing from the library.|{n} fonts of the collection are missing from the library.	ฟอนต์ {n} ตัวของคอลเลกชันหายไปจากคลัง
+	Not exported: {file} ({why})	ไม่ได้ส่งออก: {file} ({why})
+	a font collection file, which WOFF2 can't hold	เป็นไฟล์รวมหลายฟอนต์ ซึ่ง WOFF2 เก็บไม่ได้
+	a WOFF file, which can't be turned into WOFF2 here	เป็นไฟล์ WOFF ซึ่งแปลงเป็น WOFF2 ตรงนี้ไม่ได้
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	ย้ายฟอนต์ของระบบและฟอนต์ในที่เก็บฟอนต์ไม่ได้ ย้ายได้เฉพาะฟอนต์ในโฟลเดอร์ของคลัง
+	Move to Trash	ย้ายไปถังขยะ
+	Move to Recycle Bin	ย้ายไปถังรีไซเคิล
+	Move {what} ({files}) to the Trash?	ย้าย {what} ({files}) ไปถังขยะไหม
+	Move {what} ({files}) to the Recycle Bin?	ย้าย {what} ({files}) ไปถังรีไซเคิลไหม
+@plural	{n} file|{n} files	{n} ไฟล์
+	Some of these files also hold other families' fonts, which go with them.	บางไฟล์มีฟอนต์ของตระกูลอื่นอยู่ด้วย ซึ่งจะไปพร้อมกัน
+@plural	{n} active font will be deactivated first.|{n} active fonts will be deactivated first.	ฟอนต์ที่เปิดใช้ {n} ตัวจะถูกปิดใช้ก่อน
+	Their system fonts and the font store's fonts stay where they are.	ฟอนต์ของระบบและฟอนต์ในที่เก็บฟอนต์จะอยู่ที่เดิม
+	Their files in other folders stay where they are.	ไฟล์ในโฟลเดอร์อื่นจะอยู่ที่เดิม
+	None of these fonts has a file in this folder, so there is nothing to move.	ฟอนต์เหล่านี้ไม่มีไฟล์ในโฟลเดอร์นี้ จึงไม่มีอะไรให้ย้าย
+@plural	{n} file stays where it is: it is installed in the system.|{n} files stay where they are: they are installed in the system.	{n} ไฟล์จะอยู่ที่เดิม เพราะติดตั้งในระบบ
+@plural	{n} file stays where it is: a font in it is also active from a file that stays.|{n} files stay where they are: fonts in them are also active from files that stay.	{n} ไฟล์จะอยู่ที่เดิม เพราะฟอนต์ในนั้นเปิดใช้จากไฟล์อื่นที่ไม่ได้ย้าย
+@plural	{n} file stays where it is: its folder can't be reached now.|{n} files stay where they are: their folders can't be reached now.	{n} ไฟล์จะอยู่ที่เดิม เพราะเข้าถึงโฟลเดอร์ไม่ได้ตอนนี้
+	Files that can't be reached	ไฟล์ที่เข้าถึงไม่ได้
+@plural	{n} file is already being moved.|{n} files are already being moved.	กำลังย้าย {n} ไฟล์อยู่แล้ว
+	Files that move, by folder:	ไฟล์ที่จะย้าย แยกตามโฟลเดอร์:
+	{folder}: {files}	{folder}: {files}
+	Nothing was moved, because the system may still be using these files. {reason}	ไม่ได้ย้ายอะไร เพราะระบบอาจยังใช้ไฟล์เหล่านี้อยู่ {reason}
+	Some of these fonts are active and can't be deactivated now, so nothing was moved: {reason}	บางฟอนต์เปิดใช้อยู่และปิดใช้ไม่ได้ตอนนี้ จึงไม่ได้ย้ายอะไร: {reason}
+@plural	Moved {n} file to the Trash.|Moved {n} files to the Trash.	ย้าย {n} ไฟล์ไปถังขยะแล้ว
+@plural	Moved {n} file to the Recycle Bin.|Moved {n} files to the Recycle Bin.	ย้าย {n} ไฟล์ไปถังรีไซเคิลแล้ว
+	Some Files Were Not Moved	บางไฟล์ไม่ได้ถูกย้าย
+@plural	{n} file stayed where it was:|{n} files stayed where they were:	{n} ไฟล์ยังอยู่ที่เดิม:
+	{file}: {reason}	{file}: {reason}
+	it is still active	ยังเปิดใช้อยู่
+	it is installed in the system	ติดตั้งในระบบ
+	it has changed since you were asked	ไฟล์เปลี่ยนไปหลังจากที่ถามคุณ
+	the move ended early	การย้ายจบก่อนกำหนด
+	Aditech Font can't tell yet which fonts are active.	Aditech Font ยังบอกไม่ได้ว่าฟอนต์ไหนเปิดใช้อยู่
+	Font activation has stopped working. Start Aditech Font again.	ระบบเปิดใช้ฟอนต์หยุดทำงาน เปิด Aditech Font ใหม่
+@plural	{n} font in these files was deactivated for the move and is still off.|{n} fonts in these files were deactivated for the move and are still off.	ฟอนต์ {n} ตัวในไฟล์เหล่านี้ถูกปิดใช้เพื่อย้าย และยังปิดอยู่
+	Copies	สำเนา
+	Hidden copies	สำเนาที่ซ่อนไว้
+	In use	กำลังใช้
+	Not in use	ไม่ได้ใช้
+	Use This Copy	ใช้สำเนานี้
+	Hide This Copy	ซ่อนสำเนานี้
+	Show	แสดง
+@plural	{n} font wasn't activated: its file is gone.|{n} fonts weren't activated: their files are gone.	ไม่ได้เปิดใช้ {n} ฟอนต์ เพราะไฟล์หายไปแล้ว
+@plural	{n} font is active from another of its files: the one asked for couldn't be used.|{n} fonts are active from another of their files: the ones asked for couldn't be used.	{n} ฟอนต์เปิดใช้จากไฟล์อื่นแทน เพราะไฟล์ที่ขอใช้ไม่ได้
+	Copy in {folder}	สำเนาใน {folder}
+	Hidden copy in {folder}	สำเนาที่ซ่อนไว้ใน {folder}
+@plural	{n} wanted style is held back: its font file is damaged.|{n} wanted styles are held back: their font files are damaged.	พัก {n} สไตล์ที่ต้องการไว้ เพราะไฟล์ฟอนต์เสียหาย
+	Activation error	การเปิดใช้มีปัญหา
+@plural	{n} style couldn't be activated or deactivated.|{n} styles couldn't be activated or deactivated.	เปิดหรือปิดใช้ {n} สไตล์ไม่ได้
+@plural	{n} wanted style is held back: it would replace a font that comes with the system.|{n} wanted styles are held back: they would replace fonts that come with the system.	พัก {n} สไตล์ที่ต้องการไว้ เพราะจะไปแทนฟอนต์ที่มากับระบบ
+	File missing	ไฟล์หาย
+@plural	{n} wanted style can't be activated: its file can't be reached. Reconnect its drive or folder, or deactivate it.|{n} wanted styles can't be activated: their files can't be reached. Reconnect their drive or folder, or deactivate them.	เปิดใช้ {n} สไตล์ที่ต้องการไม่ได้ เพราะเข้าถึงไฟล์ไม่ได้ ต่อไดรฟ์หรือโฟลเดอร์ใหม่ หรือปิดใช้
+	Duplicates	ฟอนต์ซ้ำ
+@plural	The same font is in {n} file of the library. Keep one copy and remove the others.|The same font is in {n} files of the library. Keep one copy and remove the others.	ฟอนต์เดียวกันอยู่ใน {n} ไฟล์ของคลัง เก็บไว้ไฟล์เดียวแล้วเอาไฟล์อื่นออก
+	Import Fonts	นำเข้าฟอนต์
+	Choose a Standard Font Folder	เลือกโฟลเดอร์ฟอนต์หลัก
+	Where should imported fonts go?	จะเก็บฟอนต์ที่นำเข้าไว้ที่ไหน
+	Imported fonts are copied into the standard font folder. Choose one now and it becomes the standard folder; you can change it in Settings › Library.	ฟอนต์ที่นำเข้าจะถูกคัดลอกไปโฟลเดอร์ฟอนต์หลัก เลือกตอนนี้เพื่อใช้เป็นโฟลเดอร์หลัก เปลี่ยนได้ที่ ตั้งค่า › คลัง
+	Choose Folder…	เลือกโฟลเดอร์…
+	Fonts Already in the Library	ฟอนต์ที่มีในคลังแล้ว
+@plural	{n} font you are importing is already in the library.|{n} fonts you are importing are already in the library.	ฟอนต์ที่นำเข้า {n} ตัวมีในคลังแล้ว
+	{file}: in the library at {existing}	{file}: อยู่ในคลังที่ {existing}
+	What to do with them	จะทำอย่างไรกับฟอนต์เหล่านี้
+	Keep both: copy the new one with a number after its name	เก็บทั้งคู่: คัดลอกตัวใหม่โดยใส่เลขต่อท้ายชื่อ
+	Copy it into this folder too	คัดลอกมาโฟลเดอร์นี้ด้วย
+	Use the font already in the library	ใช้ฟอนต์ที่มีในคลังแล้ว
+	Replace the file in the import folder	แทนที่ไฟล์ในโฟลเดอร์นำเข้า
+	Skip them	ข้ามไป
+	Import	นำเข้า
+@plural	Imported {n} font into {folder}.|Imported {n} fonts into {folder}.	นำเข้า {n} ฟอนต์ไปที่ {folder} แล้ว
+	No fonts were imported.	ไม่ได้นำเข้าฟอนต์ใดเลย
+@plural	{n} font skipped.|{n} fonts skipped.	ข้ามไป {n} ฟอนต์
+@plural	{n} font was already in the library.|{n} fonts were already in the library.	{n} ฟอนต์มีในคลังแล้ว
+@plural	{n} file couldn't be read as a font.|{n} files couldn't be read as fonts.	อ่าน {n} ไฟล์เป็นฟอนต์ไม่ได้
+@plural	{n} file isn't a font and was left out.|{n} files aren't fonts and were left out.	{n} ไฟล์ไม่ใช่ฟอนต์ จึงไม่ได้นำเข้า
+	{file} couldn't be copied: {error}	คัดลอก {file} ไม่ได้: {error}
+	The folder {folder} is missing, so nothing was imported.	ไม่พบโฟลเดอร์ {folder} จึงไม่ได้นำเข้าอะไร
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	ฟอนต์ที่นำเข้าหรือลากมาวางในหน้าต่างจะถูกคัดลอกไปโฟลเดอร์นำเข้า ({folder}) ถ้าลากไปวางบนโฟลเดอร์ในแถบข้างจะคัดลอกไปโฟลเดอร์นั้น ส่วนโฟลเดอร์ที่เพิ่มด้วย “เพิ่มโฟลเดอร์” จะอยู่ที่เดิม เปลี่ยนโฟลเดอร์นำเข้าได้ที่ ตั้งค่า › คลัง
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	ฟอนต์ที่นำเข้าหรือลากมาวางในหน้าต่างจะถูกคัดลอกไปโฟลเดอร์นำเข้า ซึ่งเลือกได้ที่ ตั้งค่า › คลัง ถ้าลากไปวางบนโฟลเดอร์ในแถบข้างจะคัดลอกไปโฟลเดอร์นั้น
+	After importing	หลังนำเข้า
+	Activate imported fonts	เปิดใช้ฟอนต์ที่นำเข้า
+	Show a report after importing	แสดงรายงานหลังนำเข้า
+	Off, the report shows only when something went wrong.	ถ้าปิด จะแสดงรายงานเฉพาะเมื่อมีปัญหา
+	Put imported fonts into a new collection (“Imported” with the date)	ใส่ฟอนต์ที่นำเข้าในคอลเลกชันใหม่ (“นำเข้า” พร้อมวันที่)
+	When importing folders	เมื่อนำเข้าโฟลเดอร์
+	Add the folder to the library where it is (nothing is copied)	เพิ่มโฟลเดอร์เข้าคลังจากที่เดิม (ไม่คัดลอก)
+	Copy all its fonts into the import folder, together	คัดลอกฟอนต์ทั้งหมดไปรวมในโฟลเดอร์นำเข้า
+	Copy its fonts into the import folder and keep its folder structure	คัดลอกฟอนต์ไปโฟลเดอร์นำเข้าโดยคงโครงสร้างโฟลเดอร์
+	Fonts already in the library	ฟอนต์ที่มีในคลังแล้ว
+	Don't ask if a font is already in the library from the same place	ไม่ต้องถามถ้าฟอนต์มีในคลังจากที่เดียวกันแล้ว
+	Don't ask if a font is already in the library	ไม่ต้องถามถ้าฟอนต์มีในคลังแล้ว
+	Read the font again (it may have changed)	อ่านฟอนต์ใหม่ (ไฟล์อาจเปลี่ยนไป)
+	Import the font as a duplicate	นำเข้าฟอนต์เป็นสำเนาซ้ำ
+	Replace the font in the import folder with the new one	แทนที่ฟอนต์ในโฟลเดอร์นำเข้าด้วยตัวใหม่
+	Skip the font	ข้ามฟอนต์นี้
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen Aditech Font asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	“จากที่เดียวกัน” หมายถึงไฟล์ที่นำเข้าเป็นไฟล์เดียวกับที่คลังอ่านอยู่แล้ว เช่น ฟอนต์ในโฟลเดอร์ของคลังหรือโฟลเดอร์นำเข้า “มีในคลังแล้ว” หมายถึงคลังมีฟอนต์เดียวกันในไฟล์อื่น คือเนื้อหาเหมือนกัน หรือชื่อ PostScript กับเลขรุ่นเหมือนกัน\nเมื่อ Aditech Font ถาม ตัวเลือกข้างบนจะเลือกไว้ให้ก่อน การแทนที่จะเขียนทับเฉพาะไฟล์ในโฟลเดอร์นำเข้า ไฟล์ฟอนต์ของคุณที่อื่นไม่ถูกแก้
+	Imported {date}	นำเข้าเมื่อ {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	ฟอนต์ที่นำเข้า {n} ตัวมีในคลังจากที่เดียวกันแล้ว
+	What to do with the fonts from the same place	จะทำอย่างไรกับฟอนต์จากที่เดียวกัน
+	Group styles into families	รวมสไตล์เป็นตระกูล
+	Off lists each style on its own, named by family and style.	ถ้าปิด จะแสดงแต่ละสไตล์แยกกันด้วยชื่อตระกูลและสไตล์
+	Font list	รายการฟอนต์
+	Text alignment	การจัดแนวข้อความ
+	Preview size	ขนาดตัวอย่าง
+	Scrolling	การเลื่อน
+	Font list scroll speed	ความเร็วการเลื่อนรายการฟอนต์
+	Slow	ช้า
+	Fast	เร็ว
+	The buttons over the font list change these too.	ปุ่มเหนือรายการฟอนต์เปลี่ยนค่าเหล่านี้ได้เหมือนกัน
+	Families	ตระกูล
+	Missing letters	ตัวอักษรที่ขาด
+	Mark letters a font doesn't have	ทำเครื่องหมายตัวที่ฟอนต์ไม่มี
+	When your sample text has letters a font lacks, they show as boxes in the theme's highlight colour, and the font's row says how many are missing. Off draws them in the interface font in the highlight colour, with no count.	เมื่อข้อความตัวอย่างมีตัวที่ฟอนต์ไม่มี จะแสดงเป็นกล่องสีเน้น และบอกจำนวนที่ขาดในแถวของฟอนต์ ถ้าปิด จะแสดงด้วยฟอนต์ของหน้าจอเป็นสีเน้นโดยไม่บอกจำนวน
+	System fonts	ฟอนต์ของระบบ
+	Folder order	ลำดับโฟลเดอร์
+	A to Z	ก ถึง ฮ
+	Z to A	ฮ ถึง ก
+	The order of the folders in the sidebar, by name. They follow the folders on your drive, so they can't be moved by hand.	ลำดับโฟลเดอร์ในแถบข้างตามชื่อ เรียงตามโฟลเดอร์ในไดรฟ์ จึงลากย้ายเองไม่ได้
+	Sidebar	แถบข้าง
+	Show Collections	แสดงคอลเลกชัน
+	Show Smart Filters	แสดงตัวกรองอัจฉริยะ
+	Show Tags	แสดงแท็ก
+	A hidden section keeps what is in it, and fonts can still be added to collections and tags from their menus. Making a new one yourself shows its section again.	ส่วนที่ซ่อนยังเก็บของข้างในไว้ และยังเพิ่มฟอนต์เข้าคอลเลกชันหรือแท็กจากเมนูได้ ถ้าคุณสร้างใหม่ ส่วนนั้นจะกลับมาแสดง
+	Details panel	แผงรายละเอียด
+	Open the details panel when a font is selected	เปิดแผงรายละเอียดเมื่อเลือกฟอนต์
+	Off, Show Details or a font's menu opens it.	ถ้าปิด ให้เปิดเองด้วย แสดงรายละเอียด หรือจากเมนูของฟอนต์
+	About	เกี่ยวกับ
+	Version {version}	เวอร์ชัน {version}
+	How the search box works: leaving words out with -, picking among words with +, and filters such as in:, is:, style: and has:.	วิธีใช้ช่องค้นหา: ตัดคำออกด้วย - เลือกจากหลายคำด้วย + และตัวกรองอย่าง in: is: style: และ has:
+	Fonts that are in your library's folders more than once: the same font in several files, for example in two project folders. Tick the copies you want to delete. Fonts installed on this computer are not listed.	ฟอนต์ที่อยู่ในโฟลเดอร์ของคลังมากกว่าหนึ่งที่ เช่น ฟอนต์เดียวกันในสองโฟลเดอร์งาน ติ๊กสำเนาที่อยากลบ ฟอนต์ที่ติดตั้งในเครื่องไม่อยู่ในรายการนี้
+@plural	{n} font|{n} fonts	{n} ฟอนต์
+@plural	{n} extra copy|{n} extra copies	สำเนาเกิน {n} ไฟล์
+	{fonts} with {copies}	{fonts} มี{copies}
+	Tick All but the Oldest Copy	ติ๊กทั้งหมดยกเว้นไฟล์เก่าสุด
+	Untick All	เอาติ๊กออกทั้งหมด
+@plural	Delete {n} Ticked File…|Delete {n} Ticked Files…	ลบ {n} ไฟล์ที่ติ๊ก…
+	No font is in your library's folders more than once.	ไม่มีฟอนต์ซ้ำในโฟลเดอร์ของคลัง
+	Show {file} in its folder	เปิดโฟลเดอร์ที่เก็บ {file}
+	changed {date}	แก้ไขเมื่อ {date}
+	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.	ไฟล์ที่ติ๊กมีสำเนาสุดท้ายของ {fonts} อยู่ เอาติ๊กออกอย่างน้อยฟอนต์ละหนึ่งไฟล์เพื่อเก็บไว้
+	Nothing was deleted: the ticked files hold the last copy of {fonts}.	ไม่ได้ลบอะไร เพราะไฟล์ที่ติ๊กมีสำเนาสุดท้ายของ {fonts}
+	Nothing was deleted: these files are not fonts in your library's folders: {files}	ไม่ได้ลบอะไร เพราะไฟล์เหล่านี้ไม่ใช่ฟอนต์ในโฟลเดอร์ของคลัง: {files}
+	Nothing was deleted: the last deletion is still under way.	ไม่ได้ลบอะไร เพราะการลบครั้งก่อนยังไม่เสร็จ
+	Nothing was deleted: active fonts in these files can't be deactivated now. {reason}	ไม่ได้ลบอะไร เพราะปิดใช้ฟอนต์ในไฟล์เหล่านี้ไม่ได้ตอนนี้ {reason}
+@plural	Deleted {n} file.|Deleted {n} files.	ลบแล้ว {n} ไฟล์
+@plural	{n} file wasn't deleted.|{n} files weren't deleted.	ไม่ได้ลบ {n} ไฟล์
+	Files that weren't deleted	ไฟล์ที่ไม่ได้ลบ
+	{file} wasn't deleted: {error}	ไม่ได้ลบ {file}: {error}
+	it is no longer there	ไม่อยู่ตรงนั้นแล้ว
+	it has changed since the library read it	ไฟล์เปลี่ยนไปหลังจากที่คลังอ่าน
+	it is installed on this computer	ติดตั้งอยู่ในเครื่องนี้
+	it holds the last copy of {fonts}	เป็นสำเนาสุดท้ายของ {fonts}
+	no other whole copy of {fonts} stays: the others are damaged, can't be read, hold too many fonts to check, or are this same file under another path	จะไม่เหลือสำเนาที่สมบูรณ์ของ {fonts} เพราะไฟล์อื่นเสียหาย อ่านไม่ได้ มีฟอนต์มากเกินจะตรวจ หรือเป็นไฟล์เดียวกันที่ชี้มาคนละทาง
+	it may hold fonts that the library doesn't list, and no copy that stays is exactly the same file	อาจมีฟอนต์ที่คลังไม่ได้แสดง และไม่มีสำเนาที่เหลือซึ่งเป็นไฟล์เดียวกันทุกประการ
+	the copies that stay couldn't be checked: {error}	ตรวจสำเนาที่เหลือไม่ได้: {error}
+	it is no longer ticked	ไม่ได้ติ๊กไว้แล้ว
+	Delete Fonts	ลบฟอนต์
+@plural	Delete {n} duplicate font file?|Delete {n} duplicate font files?	ลบไฟล์ฟอนต์ซ้ำ {n} ไฟล์ไหม
+@plural	From your folders: {n} file|From your folders: {n} files	จากโฟลเดอร์ของคุณ: {n} ไฟล์
+	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.	ไฟล์เหล่านี้จะถูกลบจากดิสก์ถาวร ไม่ไปถังขยะ และเลิกทำไม่ได้
+	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.	ไฟล์เหล่านี้จะถูกลบจากดิสก์ถาวร ไม่ไปถังรีไซเคิล และเลิกทำไม่ได้
+@plural	{n} file will be deleted permanently. Are you sure?|{n} files will be deleted permanently. Are you sure?	จะลบ {n} ไฟล์ถาวร แน่ใจไหม
+@plural	Yes, Delete {n} File|Yes, Delete {n} Files	ใช่ ลบ {n} ไฟล์
+	Clean Font Caches	ล้างแคชฟอนต์
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	แต่ละโปรแกรมเก็บรายชื่อฟอนต์ของตัวเอง ถ้าฟอนต์หายไปจากเมนู ขึ้นซ้ำ หรือดูผิดปกติ การล้างแคชของโปรแกรมนั้นมักช่วยได้ ไฟล์แคชจะไปถังขยะ ส่วนฟอนต์ของคุณอยู่เหมือนเดิม
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	แต่ละโปรแกรมเก็บรายชื่อฟอนต์ของตัวเอง ถ้าฟอนต์หายไปจากเมนู ขึ้นซ้ำ หรือดูผิดปกติ การล้างแคชของโปรแกรมนั้นมักช่วยได้ ไฟล์แคชจะไปถังรีไซเคิล ส่วนฟอนต์ของคุณอยู่เหมือนเดิม
+	Looking for font caches…	กำลังหาแคชฟอนต์…
+	No app font caches were found on this computer.	ไม่พบแคชฟอนต์ของโปรแกรมใดในเครื่องนี้
+	Adobe apps	โปรแกรม Adobe
+	The font lists of Photoshop, Illustrator, InDesign, Acrobat and other Adobe apps. Adobe Fonts stay as they are.	รายชื่อฟอนต์ของ Photoshop, Illustrator, InDesign, Acrobat และโปรแกรม Adobe อื่น Adobe Fonts อยู่เหมือนเดิม
+	Microsoft Office	Microsoft Office
+	The font cache of Word, Excel, PowerPoint and Outlook, with the cloud fonts Office downloaded. Office downloads them again when they are used.	แคชฟอนต์ของ Word, Excel, PowerPoint และ Outlook รวมฟอนต์คลาวด์ที่ Office ดาวน์โหลดไว้ Office จะดาวน์โหลดใหม่เมื่อใช้
+	QuarkXPress	QuarkXPress
+	QuarkXPress's font cache.	แคชฟอนต์ของ QuarkXPress
+	Affinity	Affinity
+	Affinity's font caches. The fonts Affinity added and your font substitutions stay as they are.	แคชฟอนต์ของ Affinity ฟอนต์ที่ Affinity เพิ่มและการแทนฟอนต์ของคุณอยู่เหมือนเดิม
+	Fontconfig cache	แคช Fontconfig
+	The font cache most apps on this computer share for your user.	แคชฟอนต์ที่โปรแกรมส่วนใหญ่ในเครื่องนี้ใช้ร่วมกันสำหรับผู้ใช้ของคุณ
+	Quit {apps} first: an app that is open writes its cache again.	ปิด {apps} ก่อน เพราะโปรแกรมที่เปิดอยู่จะเขียนแคชกลับมาอีก
+	macOS font database	ฐานข้อมูลฟอนต์ของ macOS
+	Windows Font Cache service	บริการ Windows Font Cache
+	System fontconfig cache	แคช fontconfig ของระบบ
+	Needs administrator rights: not cleaned here.	ต้องใช้สิทธิ์ผู้ดูแล จึงไม่ล้างจากตรงนี้
+	Clean	ล้าง
+	Tick the caches to clean.	ติ๊กแคชที่จะล้าง
+	Moved the font caches of {apps} to the Trash.	ย้ายแคชฟอนต์ของ {apps} ไปถังขยะแล้ว
+	Moved the font caches of {apps} to the Recycle Bin.	ย้ายแคชฟอนต์ของ {apps} ไปถังรีไซเคิลแล้ว
+	No font caches were moved.	ไม่ได้ย้ายแคชฟอนต์ใดเลย
+	Each app builds its font list again the next time it starts.	แต่ละโปรแกรมจะสร้างรายชื่อฟอนต์ใหม่เมื่อเปิดครั้งหน้า
+	Undo	เลิกทำ
+@plural	Undo can put back {n} of them.|Undo can put back {n} of them.	เลิกทำจะคืนได้ {n} ไฟล์
+	Undo for this move works only until the app closes: its record can't be saved ({reason}).	เลิกทำการย้ายนี้ได้จนกว่าจะปิดโปรแกรมเท่านั้น เพราะบันทึกประวัติไม่ได้ ({reason})
+@plural	Put back {n} file.|Put back {n} files.	คืน {n} ไฟล์แล้ว
+	Undo Move to Trash	เลิกทำการย้ายไปถังขยะ
+@plural	{n} file was not put back:|{n} files were not put back:	ไม่ได้คืน {n} ไฟล์:
+	Another window of Aditech Font is working on these files. Try again in a moment.	Aditech Font อีกหน้าต่างกำลังทำงานกับไฟล์เหล่านี้ ลองใหม่อีกสักครู่
+	There is nothing left to put back. Another window of Aditech Font may have done it.	ไม่มีอะไรให้คืนแล้ว Aditech Font อีกหน้าต่างอาจทำไปแล้ว
+	Aditech Font has no data folder	Aditech Font ไม่มีโฟลเดอร์เก็บข้อมูล
+	its folder can't be reached now	เข้าถึงโฟลเดอร์ไม่ได้ตอนนี้
+	it is no longer in the Trash	ไม่อยู่ในถังขยะแล้ว
+	it is no longer in the Recycle Bin	ไม่อยู่ในถังรีไซเคิลแล้ว
+	Bottom bar	แถบล่าง
+	Resize sample bar	ปรับความสูงแถบตัวอย่าง
+	Print Specimen	พิมพ์แผ่นตัวอย่างฟอนต์
+	Print Glyphs	พิมพ์ตารางตัวอักษร
+	Sheet	แผ่น
+	This style	สไตล์นี้
+	Every style	ทุกสไตล์
+	Paper	กระดาษ
+	A4	A4
+	Letter	Letter
+@plural	{n} page|{n} pages	{n} หน้า
+	{paper}, {pages}	{paper}, {pages}
+	Laying out the pages…	กำลังจัดหน้า…
+	No printers were found. Save as PDF still works.	ไม่พบเครื่องพิมพ์ แต่ยังบันทึกเป็น PDF ได้
+	Save as PDF	บันทึกเป็น PDF
+	PDF	PDF
+	Print…	พิมพ์…
+	Sent {pages} to {printer}.	ส่ง {pages} ไป {printer} แล้ว
+	Saved {pages} as {file}.	บันทึก {pages} เป็น {file} แล้ว
+	Left out, as the font couldn't be read: {families}.	ไม่รวมเพราะอ่านฟอนต์ไม่ได้: {families}
+	Couldn't print: {error}	พิมพ์ไม่ได้: {error}
+	Couldn't save the PDF: {error}	บันทึก PDF ไม่ได้: {error}
+	The font of {style} couldn't be read.	อ่านฟอนต์ของ {style} ไม่ได้
+	The PDF couldn't be made.	ทำ PDF ไม่ได้
+	Page {n} of {count}	หน้า {n} จาก {count}
+	{size} pt	{size} pt
+	Designer: {name}	ผู้ออกแบบ: {name}
+	Foundry: {name}	ค่ายฟอนต์: {name}
+	Paragraph	ย่อหน้า
+	Characters	อักขระ
+	Print all glyphs at	พิมพ์ทุกตัวที่ขนาด
+	Save as PDF…	บันทึกเป็น PDF…
+	All blocks	ทุกหมวด
+	Block	บล็อก
+@plural	Displaying {shown} of {n} glyph|Displaying {shown} of {n} glyphs	แสดง {shown} จาก {n} กลิฟ
+	Glyph name in the font: {name}	ชื่อกลิฟในฟอนต์: {name}
+	{at} of {total} characters	{at} จาก {total} ตัวอักษร
+	{at} of {total} glyphs	{at} จาก {total} กลิฟ
+	Glyph overview	ภาพรวมตัวอักษร
+	{name} · glyphs	{name} · ตัวอักษร
+	{n} / {count}	{n} / {count}
+	Print	พิมพ์
+	One page of this style, black on white. Every size is printed at exactly that size.	หนึ่งหน้าของสไตล์นี้ ดำบนขาว ทุกขนาดพิมพ์ออกมาตรงตามขนาดจริง
+	Font specimen	แผ่นตัวอย่างฟอนต์
+	Print Sheet	พิมพ์แผ่นนี้
+	Font comparison	เปรียบเทียบฟอนต์
+	Print Comparison	พิมพ์การเปรียบเทียบ
+	Comparison of {families}	เปรียบเทียบ {families}
+	Waterfall of sizes	ไล่ขนาด
+	Waterfall lines	บรรทัดไล่ขนาด
+	Font name and size	ชื่อและขนาดฟอนต์
+	Sizes (pt)	ขนาด (pt)
+	The sample text at	ข้อความตัวอย่างที่ขนาด
+	Characters: A–Z, a–z, 0–9 and punctuation	ตัวอักษร: A–Z, a–z, 0–9 และเครื่องหมาย
+	Running text	เนื้อความ
+	Lorem ipsum	Lorem ipsum
+	Paragraphs	ย่อหน้า
+@plural	{n} paragraph|{n} paragraphs	{n} ย่อหน้า
+	at	ที่
+	Running text size	ขนาดเนื้อความ
+	Next to the small sizes, as much as the page holds.	ข้างขนาดเล็ก เท่าที่หน้าจุได้
+	Defaults	ค่าเริ่มต้น
+	Activate All	เปิดใช้ทั้งหมด
+	Deactivate All	ปิดใช้ทั้งหมด
+	Handwriting	ลายมือ
+	Monospace	โมโนสเปซ
+	Font store	คลังฟอนต์
+	The download setting couldn't be saved: {error}	บันทึกการตั้งค่าดาวน์โหลดไม่ได้: {error}
+	The Aditech apps only setting couldn't be applied: {error}	ใช้การตั้งค่าเฉพาะโปรแกรม Aditech ไม่ได้: {error}
+	Your system's fonts folder couldn't be updated: {error}	อัปเดตโฟลเดอร์ฟอนต์ของระบบไม่ได้: {error}
+	Download from {source}?	ดาวน์โหลดจาก {source} ไหม
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	จะดาวน์โหลด {family} ({size}) จาก {source} และตรวจทุกไฟล์ก่อนใช้
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	จะดาวน์โหลด {family} ({size}) จาก {host} ซึ่งเป็นเซิร์ฟเวอร์ของ {source} ที่คุณเพิ่มไว้ และตรวจทุกไฟล์ก่อนใช้
+	Downloads stay allowed until you turn them off.	อนุญาตให้ดาวน์โหลดไปจนกว่าจะปิด
+	Download	ดาวน์โหลด
+	Designed by {designer}	ออกแบบโดย {designer}
+	Installing	กำลังติดตั้ง
+	Replacing	กำลังแทนที่
+	Removing	กำลังเอาออก
+	Downloading	กำลังดาวน์โหลด
+	Updating system fonts	กำลังอัปเดตฟอนต์ของระบบ
+	Installed on this system	ติดตั้งในระบบนี้แล้ว
+	Install all	ติดตั้งทั้งหมด
+	More install all options	ตัวเลือกติดตั้งทั้งหมดเพิ่มเติม
+	Install for all apps	ติดตั้งให้ทุกโปรแกรม
+	Install for Aditech apps only	ติดตั้งเฉพาะโปรแกรม Aditech
+	Only in Aditech apps: {reason}	เฉพาะในโปรแกรม Aditech: {reason}
+	Available to all apps	ใช้ได้ทุกโปรแกรม
+	Kept in Aditech apps only	เก็บไว้เฉพาะโปรแกรม Aditech
+	Make available to all apps	ให้ใช้ได้ทุกโปรแกรม
+	Keep in Aditech apps only	เก็บเฉพาะในโปรแกรม Aditech
+	Couldn't copy to your system's fonts folder: {error}	คัดลอกไปโฟลเดอร์ฟอนต์ของระบบไม่ได้: {error}
+	Also installed from {source}	ติดตั้งจาก {source} อยู่ด้วย
+	{family} from {source} uses the same PostScript names as {files} of this family. With both installed, apps may use either one.	{family} จาก {source} ใช้ชื่อ PostScript เดียวกับ {files} ของตระกูลนี้ ถ้าติดตั้งทั้งคู่ โปรแกรมอาจใช้ตัวใดก็ได้
+	{family} from {source} uses the same PostScript names as {files} of this family. Installing this family replaces it.	{family} จาก {source} ใช้ชื่อ PostScript เดียวกับ {files} ของตระกูลนี้ การติดตั้งตระกูลนี้จะแทนที่ตัวนั้น
+	Show {family} from {source}	แสดง {family} จาก {source}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	ไม่ได้คัดลอกไปโฟลเดอร์ฟอนต์ของระบบ เพราะ {file} ใช้ชื่อฟอนต์ {name} อยู่แล้ว
+	Not copied to your system's fonts folder: {file} is in the way	ไม่ได้คัดลอกไปโฟลเดอร์ฟอนต์ของระบบ เพราะมี {file} ขวางอยู่
+	Remove all	เอาออกทั้งหมด
+	Preview	ตัวอย่าง
+	Install	ติดตั้ง
+	Copyright	ลิขสิทธิ์
+	Upstream: {url}	ต้นทาง: {url}
+	Show licence text	แสดงข้อความสัญญาอนุญาต
+	Show notice	แสดงประกาศ
+	Licence text	ข้อความสัญญาอนุญาต
+	Notice	ประกาศ
+	Loading…	กำลังโหลด…
+	Install {style}	ติดตั้ง {style}
+	Remove {style}	เอา {style} ออก
+	{size} download	ดาวน์โหลด {size}
+	Preview downloads this font ({size}) for this session without installing it.	ดูตัวอย่างจะดาวน์โหลดฟอนต์นี้ ({size}) มาใช้ชั่วคราวโดยไม่ติดตั้ง
+	Not curated	ไม่ได้ผ่านการคัดเลือก
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	ตระกูลนี้มาจากแหล่งที่คุณเพิ่มเอง ({url}) ไม่มีใครตรวจฟอนต์หรือสัญญาอนุญาตให้
+	Couldn't install	ติดตั้งไม่ได้
+	Couldn't replace	แทนที่ไม่ได้
+	Couldn't remove	เอาออกไม่ได้
+	Couldn't download	ดาวน์โหลดไม่ได้
+	Couldn't update system fonts	ปรับฟอนต์ของระบบไม่ได้
+	Retry	ลองอีกครั้ง
+	System fonts are removed with your system's own font tools.	ลบฟอนต์ของระบบได้ด้วยเครื่องมือฟอนต์ของระบบเอง
+	Remove it with your system's font tools	ลบด้วยเครื่องมือฟอนต์ของระบบ
+	Licence	สัญญาอนุญาต
+	Files	ไฟล์
+	Download size	ขนาดดาวน์โหลด
+@plural	{n} style installed|{n} styles installed	ติดตั้งแล้ว {n} สไตล์
+	No styles	ไม่มีสไตล์
+	Languages · {n}	ภาษา · {n}
+	{list} and {n} more	{list} และอีก {n}
+	{what} {percent}	{what} {percent}
+	{what}…	{what}…
+	Replace {family}?	แทนที่ {family} ไหม
+	{family} is already installed from {source}. Replace it with the {this} version?	ติดตั้ง {family} จาก {source} ไว้แล้ว แทนที่ด้วยรุ่นจาก {this} ไหม
+	Replace	แทนที่
+	Can't install {family}	ติดตั้ง {family} ไม่ได้
+	{font} is installed on this system outside the font store, so it can't be replaced from here. Remove it with your system's font tools, then install again.	{font} ติดตั้งในระบบนี้นอกที่เก็บฟอนต์ จึงแทนที่จากตรงนี้ไม่ได้ ลบด้วยเครื่องมือฟอนต์ของระบบก่อน แล้วติดตั้งใหม่
+	{family} from {source} is being installed. Wait for it to finish, then install again.	กำลังติดตั้ง {family} จาก {source} อยู่ รอให้เสร็จแล้วติดตั้งใหม่
+	Browse	เรียกดู
+	Search fonts by name	ค้นหาฟอนต์ตามชื่อ
+	Search installed fonts	ค้นหาฟอนต์ที่ติดตั้ง
+	Downloads	ดาวน์โหลด
+	Allow downloads	อนุญาตให้ดาวน์โหลด
+	From each font's source, only when you install or preview a font.	จากแหล่งของแต่ละฟอนต์ เฉพาะตอนติดตั้งหรือดูตัวอย่าง
+	Keep fonts in Aditech apps only	เก็บฟอนต์ไว้เฉพาะโปรแกรม Aditech
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	ถ้าปิด: ปุ่มติดตั้งจะคัดลอกฟอนต์ไปโฟลเดอร์ฟอนต์ของระบบให้ทุกโปรแกรมใช้ด้วย ฟอนต์ที่ติดตั้งไว้แล้วใช้ค่าเดิมของตัวเอง
+	All categories	ทุกหมวด
+	Any script	ทุกระบบอักษร
+	All sources	ทุกแหล่ง
+	All fonts	ทุกฟอนต์
+	Installed from {source}	ติดตั้งจาก {source}
+	Not installed	ไม่ได้ติดตั้ง
+	Clear filters	ล้างตัวกรอง
+	Every Aditech app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	ทุกโปรแกรม Aditech ใช้ฟอนต์ในที่เก็บฟอนต์ ส่วนฟอนต์ของระบบเพิ่มและลบด้วยเครื่องมือของระบบเอง
+	Sentence	ประโยค
+	Alphabet	ตัวอักษร
+	Downloads are off	ปิดการดาวน์โหลดอยู่
+	Nothing is installed until you allow downloads.	จะไม่ติดตั้งอะไรจนกว่าจะอนุญาตให้ดาวน์โหลด
+	Font previews are unavailable	ดูตัวอย่างฟอนต์ไม่ได้
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	ติดต่อเซิร์ฟเวอร์ตัวอย่าง {server} ไม่ได้: {error} ตรวจที่อยู่ที่ ตั้งค่า → ขั้นสูง
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ฟอนต์ที่ยังไม่ติดตั้งจะแสดงตัวอย่างเมื่อกดดู ไม่ดาวน์โหลดอะไรจนกว่าจะอนุญาต
+	No fonts match	ไม่มีฟอนต์ที่ตรง
+	Try another name, or fewer filters.	ลองชื่ออื่น หรือลดตัวกรอง
+	Clear search and filters	ล้างคำค้นและตัวกรอง
+	The font indexes can't be read: {error}	อ่านดัชนีฟอนต์ไม่ได้: {error}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	โหลดแหล่งฟอนต์ {n} แห่งไม่ได้
+	{source}: {error}	{source}: {error}
+	Try again	Try again
+	Looking for installed fonts…	กำลังหาฟอนต์ที่ติดตั้ง…
+	No installed fonts match	ไม่มีฟอนต์ที่ติดตั้งที่ตรง
+	Fonts you install from Browse go here, for every Craft app.	ฟอนต์ที่ติดตั้งจากหน้าฟอนต์ออนไลน์จะเก็บไว้ที่นี่ ให้ทุกโปรแกรม Aditech ใช้
+	Try another name.	ลองชื่ออื่น
+	{what} {percent} %	{what} {percent} %
+	Install {family}	ติดตั้ง {family}
+	More install options	ตัวเลือกการติดตั้งเพิ่มเติม
+	Preview {family}	ดูตัวอย่าง {family}
+	Remove {family}	เอา {family} ออก
+	This family comes from a source you added. Craft doesn't review it.	ตระกูลนี้มาจากแหล่งที่คุณเพิ่มเอง ไม่มีใครตรวจให้
+	Find	ค้นหา
+	Toggle Favourite	ใส่หรือเอาออกจากรายการโปรด
+	Copy Family Name	คัดลอกชื่อฟอนต์
+	Toggle Active	เปิดหรือปิดใช้งานฟอนต์
+	Forget Missing Fonts	ลืมฟอนต์ที่หาไม่เจอ
+	Retry Failed Fonts	ลองฟอนต์ที่พลาดอีกครั้ง
+	Settings…	การตั้งค่า…
+	Show Sidebar	แสดงแถบข้าง
+	Show Filters	แสดงตัวกรอง
+	Show Details	แสดงรายละเอียด
+	Widen Details	ขยายช่องรายละเอียด
+	Previous Family	ฟอนต์ก่อนหน้า
+	Next Family	ฟอนต์ถัดไป
+	Close Details	ปิดรายละเอียด
+	Next Tab	แท็บถัดไป
+	Previous Tab	แท็บก่อนหน้า
+	Reset Preview	คืนค่าตัวอย่าง
+	Grid	ตาราง
+	Bigger	ใหญ่ขึ้น
+	Smaller	เล็กลง
+	About Aditech Font	เกี่ยวกับ Aditech Font
+	Compare	เปรียบเทียบ
+	Show Comparison	แสดงการเปรียบเทียบ
+	Remove from Comparison	เอาออกจากการเปรียบเทียบ
+	Move Earlier in Comparison	เลื่อนขึ้นในการเปรียบเทียบ
+	Move Later in Comparison	เลื่อนลงในการเปรียบเทียบ
+	Clear Comparison	ล้างการเปรียบเทียบ
+	Close Comparison	ปิดการเปรียบเทียบ
+	Close Panel	ปิดแผง
+	Browse Free Fonts	ดูฟอนต์ฟรี
+	Clear Search	ล้างคำค้นหา
+	Edit Rules…	แก้เงื่อนไข…
+	Show Them	แสดงให้ดู
+	Rescan Folders	อ่านโฟลเดอร์ใหม่
+	Keyboard Shortcuts	ปุ่มลัด
+	Export Collection…	ส่งออกคอลเลกชัน…
+	Move to Trash…	ย้ายลงถังขยะ…
+	Resolve Duplicates…	จัดการฟอนต์ซ้ำ…
+	Duplicate Files…	ไฟล์ซ้ำ…
+	Untick All Copies	เอาติ๊กออกทุกไฟล์
+	Delete Ticked Copies…	ลบไฟล์ที่ติ๊กไว้…
+	Import Fonts…	นำเข้าฟอนต์…
+	Quick Jobs…	งานด่วน…
+	Clean Font Caches…	ล้างแคชฟอนต์…
+	Print Specimen…	พิมพ์แผ่นตัวอย่างฟอนต์…
+	Print Glyphs…	พิมพ์รูปอักขระ…
+	Save Glyphs as PDF…	บันทึกรูปอักขระเป็น PDF…
+	Print Sheet…	พิมพ์แผ่น…
+	Save Sheet as PDF…	บันทึกแผ่นเป็น PDF…
+	Print Comparison…	พิมพ์การเปรียบเทียบ…
+	Quit	ออกจากโปรแกรม

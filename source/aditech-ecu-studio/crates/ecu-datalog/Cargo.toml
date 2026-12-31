@@ -1,0 +1,10 @@
+[package]
+name = "ecu-datalog"
+description = "CSV datalog import, channel statistics, correlation and dyno power/torque curves"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true

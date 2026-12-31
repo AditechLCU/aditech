@@ -1,0 +1,9 @@
+This folder is the download engine (crates/engine) of Mister Download Manager 0.6.1 by Ahmed Nefzaoui and
+contributors, commit d891c22 of 26 December 2026, https://github.com/anefzaoui/misterdownloadmanager
+Licence: GNU General Public License, version 3 or later (LICENSE).
+
+Changed for Aditech Download on 31 December 2026:
+- Cargo.toml: the versions of the libraries are written here instead of in the workspace; the
+  development-only libraries and the test data are left out.
+The source files in src/ are unchanged. Aditech Download is not made or endorsed by the authors of
+Mister Download Manager.

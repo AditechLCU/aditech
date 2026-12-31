@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Übergibt Downloads aus dem Browser an Aditech Download"
+ },
+ "link": {
+  "message": "Mit Aditech herunterladen"
+ },
+ "on": {
+  "message": "Downloads an Aditech senden"
+ },
+ "open": {
+  "message": "Das Programm ist offen und bereit"
+ },
+ "closed": {
+  "message": "Das Programm ist geschlossen. Vorerst lädt der Browser selbst"
+ },
+ "small": {
+  "message": "Dateien unter 1 MB dem Browser überlassen"
+ }
+}

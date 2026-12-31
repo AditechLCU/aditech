@@ -1,0 +1,903 @@
+# Thai catalog by Aditech.
+	A negative diameter bends the text downwards.	เส้นผ่านศูนย์กลางติดลบจะโค้งข้อความลง
+	About Aditech Cut	เกี่ยวกับ Aditech Cut
+	Action	แอ็กชัน
+	Actions	การดำเนินการ
+	Actual Size	ขนาดจริง
+	Add	เพิ่ม
+	Add Anchor Points	เพิ่มจุดยึด
+	Add a profile for each operation whose settings it lacks	เพิ่มโปรไฟล์ให้งานตัดที่ยังไม่มี
+	Add selected to current operation	เพิ่มที่เลือกเข้างานตัดนี้
+	Add shape to operation	เพิ่มรูปเข้างานตัด
+	Add the selected shapes to the current operation	เพิ่มรูปที่เลือกเข้างานตัดปัจจุบัน
+	Add to Queue	เพิ่มเข้าคิว
+	Add to operation	เพิ่มเข้างานตัด
+	Aditech Cut Nightly uses a separate settings profile and cannot run in portable mode.	Aditech Cut Nightly ใช้การตั้งค่าแยก และใช้แบบพกพาไม่ได้
+	Aditech Cut cannot start	เปิด Aditech Cut ไม่ได้
+	Aditech Cut could not prepare its launch profile and has not started.	Aditech Cut เตรียมการตั้งค่าไม่ได้ จึงยังไม่เปิด
+	Aditech Cut interchange	ไฟล์ที่ Aditech Cut ใช้ร่วมได้
+	Aditech Cut website	หน้าเว็บ Aditech Cut
+	Advanced	ขั้นสูง
+	Advanced Replicate	ทำซ้ำขั้นสูง
+	Algorithm	อัลกอริทึม
+	Align	จัดตำแหน่ง
+	Align the sheet with the left guide, adjust and lock the right roller so both grip the material, then load it. The page edge is shown on the canvas; roller margins are not yet shown.	วางแผ่นชิดแนวซ้าย ปรับและล็อกลูกกลิ้งขวาให้จับวัสดุทั้งสองข้าง แล้วจึงใส่ ขอบหน้าแสดงบนพื้นที่งาน แต่ยังไม่แสดงขอบลูกกลิ้ง
+	All	ทั้งหมด
+	All Artwork Above	ชิ้นงานด้านบนทั้งหมด
+	All Text Objects	ข้อความทั้งหมด
+	All on Same Layers	ทั้งหมดในเลเยอร์เดียวกัน
+	Angle	มุม
+	Appearance	ลักษณะ
+	Apply	ใช้
+	Apply Last Effect	ใช้เอฟเฟกต์ล่าสุด
+	Apply profile?	ใช้โปรไฟล์นี้ไหม
+	Arc	โค้ง
+	Arch	ซุ้มโค้ง
+	Arrange	จัดเรียง
+	Arrows	ลูกศร
+	As-is	ขนาดเดิม
+	Assign the paths you want to export to a visible cutting or engraving operation.	กำหนดเส้นที่จะส่งออกให้อยู่ในงานตัดหรือแกะสลักที่มองเห็น
+	Auto (1000)	อัตโนมัติ (1000)
+	Auto (Match System)	อัตโนมัติ (ตามเครื่อง)
+	Auto Spell Check	ตรวจตัวสะกดอัตโนมัติ
+	AutoBlade depth	ความลึก AutoBlade
+	Average	เฉลี่ย
+	Average & Join	เฉลี่ยแล้วต่อ
+	Average…	เฉลี่ยตำแหน่ง…
+	Based on StencilCraft by the ArtCraft team, changed by Aditech. The ArtCraft team does not make or endorse this version. MIT OR Apache-2.0.	พัฒนาต่อจาก StencilCraft ของทีม ArtCraft โดย Aditech ทีม ArtCraft ไม่ได้ทำหรือรับรองเวอร์ชันนี้ สัญญาอนุญาต MIT หรือ Apache-2.0
+	Bend	โค้งงอ
+	Bevel	ขอบลาด
+	Blank	ว่าง
+	Blank Document Presets ({count})	เอกสารเปล่าสำเร็จรูป ({count})
+	Bleed	ระยะตัดตก
+	Bluetooth address	ที่อยู่บลูทูธ
+	Bold	หนา
+	Bold Italic	หนาเอียง
+	Border	ขอบ
+	Both	ทั้งสองอย่าง
+	Bottom	ล่าง
+	Bounding box preview	ตัวอย่างกรอบงาน
+	Break at Point	ตัดเส้นที่จุด
+	Bridges	สะพานเชื่อม
+	Brightness	ความสว่าง
+	Bring Forward	เลื่อนมาข้างหน้า
+	Bring to Front	ย้ายมาหน้าสุด
+	Brush	แปรง
+	Brush size	ขนาดแปรง
+	Bullet	บุลเล็ต
+	By Layer	ตามเลเยอร์
+	Bytes sent to the cutter per write; lower it if a machine stops mid-job.	จำนวนไบต์ที่ส่งให้เครื่องตัดต่อครั้ง ลดลงถ้าเครื่องหยุดกลางงาน
+	Calibration…	ปรับเทียบ…
+	Cancel	ยกเลิก
+	Cancel requested. Use the cutter controls to stop motion.	ขอยกเลิกแล้ว กดหยุดที่ตัวเครื่องเพื่อหยุดหัวตัด
+	Cancelled before sending any jobs.	ยกเลิกก่อนส่งงาน
+	Cannot apply the clipboard image clipping path.	ใช้หน้ากากของรูปในคลิปบอร์ดไม่ได้
+	Cannot copy a shape without visible contours.	คัดลอกรูปที่ไม่มีเส้นมองเห็นไม่ได้
+	Canvas	แคนวาส
+	Canvas dim	ความมืดของพื้นที่งาน
+	Card blank, A2	การ์ด A2
+	Card blank, A7	การ์ด A7
+	Center	กึ่งกลาง
+	Center Page	เลื่อนหน้าไว้กลาง
+	Center the mat and board (C)	จัดแผ่นรองและแผ่นงานไว้กลาง (C)
+	Center to Page	จัดกลางหน้า
+	Centre	กึ่งกลาง
+	Change Case	เปลี่ยนตัวพิมพ์
+	Character	ตัวอักษร
+	Character Spacing	ระยะห่างอักขระ
+	Character spacing	ระยะห่างอักขระ
+	Check Spelling…	ตรวจสอบการสะกด…
+	Check status	ตรวจสถานะ
+	Choose Select	กลับไปเครื่องมือเลือก
+	Choose an operation	เลือกงานตัด
+	Choose…	เลือก…
+	Clean Up	ล้าง
+	Clean Up…	เก็บกวาด…
+	Clear	ล้าง
+	Clear Area	ล้างพื้นที่
+	Clear Guides	ล้างเส้นไกด์
+	Clear Queue	ล้างคิว
+	Clear colour	ล้างสี
+	Click a step to go back (or forward) to it.	คลิกขั้นตอนเพื่อย้อนกลับหรือไปข้างหน้า
+	Clipboard image dimensions do not match.	ขนาดรูปในคลิปบอร์ดไม่ตรง
+	Clipping Mask	หน้ากากตัด
+	Clipping Masks	หน้ากากตัด
+	Close	ปิด
+	Close All	ปิดทั้งหมด
+	Close Path	ปิดเส้นทาง
+	Color	สี
+	Colour	สี
+	Colours	สี
+	Column	คอลัมน์
+	Column of Four	คอลัมน์ละสี่ชิ้น
+	Column of Three	คอลัมน์ละสามชิ้น
+	Columns	คอลัมน์
+	Combine (live)	รวมแบบแก้ได้
+	Communicating with cutter… Use the machine's controls to stop motion.	กำลังติดต่อเครื่องตัด… กดหยุดที่ตัวเครื่องถ้าต้องการหยุด
+	Compound Path	เส้นผสม
+	Connect / Rescan Devices	เชื่อมต่อ / ค้นหาเครื่องใหม่
+	Constrain Media to Cutting Mat	จำกัดวัสดุไว้ในแผ่นรอง
+	Contents	เนื้อหา
+	Contiguous	เฉพาะที่ติดกัน
+	Continue	ทำต่อ
+	Contour	คอนทัวร์
+	Contour…	เส้นรอบรูป…
+	Contrast	ความต่างสี
+	Contributor credits unavailable	ไม่มีรายชื่อผู้ร่วมพัฒนา
+	Contributors	ผู้ร่วมพัฒนา
+	Control	ตัวควบคุม
+	Convert Anchor Point	เปลี่ยนชนิดจุดยึด
+	Convert to Path	แปลงเป็นเส้น
+	Convert to Shape	แปลงเป็นรูป
+	Copies	สำเนา
+	Copy	คัดลอก
+	Copyright Symbol	สัญลักษณ์ลิขสิทธิ์
+	Corner	มุม
+	Corner limit	ขีดจำกัดมุม
+	Count	จำนวน
+	Create	สร้าง
+	Create Outlines	สร้างเส้นโครงร่าง
+	Create Trim Marks	สร้างเครื่องหมายตัดขอบ
+	Create a profile from a tool and strategy	สร้างโปรไฟล์จากเครื่องมือและวิธีตัด
+	Crop	ครอป
+	Crop Image	ครอบตัดรูปภาพ
+	Cross hatch	ลายตาราง
+	Currency	สกุลเงิน
+	Curve	เส้นโค้ง
+	Curve Text…	ข้อความโค้ง…
+	Custom	กำหนดเอง
+	Custom Dictionary	พจนานุกรมของฉัน
+	Custom print resolution	ความละเอียดกำหนดเอง
+	Custom…	กำหนดเอง…
+	Cut	ตัด
+	Cut Mats	แผ่นรองตัด
+	Cut inner contours first	ตัดเส้นด้านในก่อน
+	Cut order	ลำดับการตัด
+	Cut the card outline	ตัดขอบการ์ด
+	Cut to edge of page	ตัดถึงขอบหน้า
+	Cutter result	ผลจากเครื่องตัด
+	Cutting Mat	แผ่นรองตัด
+	Cutting mat	แผ่นรองตัด
+	Cyrillic	ซีริลลิก
+	DXF files open:	เปิดไฟล์ DXF:
+	DXF: Open	เปิด DXF
+	Dark	มืด
+	Deboss	ลายจม
+	Default	ค่าเริ่มต้น
+	Default fill style	การเติมสีเริ่มต้น
+	Defaults: new shapes	ค่าเริ่มต้นของรูปใหม่
+	Delete	ลบ
+	Delete Point	ลบจุด
+	Delete Points	ลบจุด
+	Delete Preset	ลบพรีเซ็ต
+	Deselect	เลิกเลือก
+	Deselect All	ยกเลิกการเลือกทั้งหมด
+	Design File Compatibility	ไฟล์ที่ใช้ร่วมกันได้
+	Design Page Settings…	ตั้งค่าหน้างาน…
+	Design only	ออกแบบอย่างเดียว
+	Despeckle	ลบจุดด่าง
+	Detach Lines	แยกเส้น
+	Details:	รายละเอียด:
+	Diameter	เส้นผ่านศูนย์กลาง
+	Direct device integration	การต่อเครื่องโดยตรง
+	Direction	ทิศทาง
+	Discard	ละทิ้ง
+	Discard all	ทิ้งทั้งหมด
+	Discard and Quit	ทิ้งแล้วออก
+	Discard changes	ทิ้งการแก้ไข
+	Discard unsaved changes?	ทิ้งสิ่งที่ยังไม่บันทึกไหม
+	Distance	ระยะทาง
+	Distort	บิดเบี้ยว
+	Distort & Transform	บิดและแปลง
+	Distribute	กระจายระยะ
+	Distribute Horizontally	กระจายแนวนอน
+	Distribute Spacing by Value…	เว้นช่องตามค่าที่กำหนด…
+	Distribute Vertically	กระจายแนวตั้ง
+	Distribute spacing	กระจายช่องว่าง
+	Divide	หาร
+	Divisions	ช่องย่อย
+	Document	เอกสาร
+	Document Setup…	ตั้งค่าเอกสาร…
+	Documentation	คู่มือ
+	Documents	เอกสาร
+	Don't ask again	ไม่ต้องถามอีก
+	Done	เสร็จสิ้น
+	Double-click a shape to edit its points.	ดับเบิลคลิกรูปเพื่อแก้จุด
+	Drag a box over the image to trace.	ลากกรอบบนรูปที่จะลอกเส้น
+	Drag an object on the mat to reposition it.	ลากชิ้นงานบนแผ่นรองเพื่อย้าย
+	Drag the handles on the canvas; Enter applies, Esc cancels.	ลากจุดจับบนพื้นที่งาน กด Enter เพื่อใช้ กด Esc เพื่อยกเลิก
+	Draw	วาด
+	Dry Run (G-code)	ลองเดินเครื่องเปล่า (G-code)
+	Duplicate	ทำสำเนา
+	Duplicate Above	ทำซ้ำด้านบน
+	Duplicate Below	ทำซ้ำด้านล่าง
+	Duplicate Left	ทำซ้ำไปทางซ้าย
+	Duplicate Right	ทำซ้ำไปทางขวา
+	Edit	แต่งรูป
+	Edit Clipping Path	แก้เส้นหน้ากาก
+	Edit Contents	แก้เนื้อหา
+	Edit Custom Dictionary…	แก้พจนานุกรมของฉัน…
+	Edit Selected Text…	แก้ข้อความที่เลือก…
+	Edit Selection…	แก้ชุดที่เลือก…
+	Edit this profile's parameters	แก้ค่าของโปรไฟล์นี้
+	Effect	เอฟเฟกต์
+	Effects	เอฟเฟกต์
+	Ellipse	วงรี
+	Em Space	ช่องว่าง Em
+	Emboss / Deboss Patterns	ลายนูนและลายจม
+	Empty Recycle Bin	ล้างถังขยะ
+	En Space	ช่องว่าง En
+	Encode dry run	ลองสร้างคำสั่งโดยไม่ตัดจริง
+	Engrave / Score	แกะสลัก / กดรอย
+	Enter a name, sides up to 10 m and a kerf of 0–2 mm.	ใส่ชื่อ ขนาดไม่เกิน 10 ม. และรอยตัด 0–2 มม.
+	Enter address manually	ใส่ที่อยู่เอง
+	Entire Font	แบบอักษรทั้งหมด
+	Envelope Distort	บิดด้วยซอง
+	Envelope Options…	ตัวเลือกซอง…
+	Erase	ลบ
+	Erase Color	ลบสี
+	Erase…	ลบ…
+	Every tool and strategy is in use	เครื่องมือและวิธีตัดถูกใช้ครบแล้ว
+	Exclude	ตัดส่วนที่ซ้อน
+	Expand	กาง
+	Expand Appearance	ขยายลักษณะเป็นรูป
+	Expand Shape	ขยายรูป
+	Expand…	ขยายเป็นรูป…
+	Export	ส่งออก
+	Export Artwork SVG…	ส่งออกชิ้นงานเป็น SVG…
+	Export As JPEG…	ส่งออกเป็น JPEG…
+	Export As PDF…	ส่งออกเป็น PDF…
+	Export As PNG…	ส่งออกเป็น PNG…
+	Export As SVG…	ส่งออกเป็น SVG…
+	Export G-code for Laser…	ส่งออก G-code สำหรับเลเซอร์…
+	Export G-code…	ส่งออก G-code…
+	Export Selection…	ส่งออกที่เลือก…
+	Export profiles	ส่งออกโปรไฟล์
+	Extract profiles	ดึงโปรไฟล์จากงาน
+	Favourites	รายการโปรด
+	File	ไฟล์
+	File Info…	ข้อมูลไฟล์…
+	Fill	เติม
+	Fill & Stroke	สีเติมและเส้นขอบ
+	Fill Color	สีเติม
+	Fill Page	เรียงเต็มหน้า
+	Filters	ฟิลเตอร์
+	Find Colours	หาสี
+	Find Font…	ค้นหาฟอนต์…
+	Find Next	ค้นหาถัดไป
+	Find and Replace	ค้นหาและแทนที่
+	Find and Replace…	ค้นหาและแทนที่…
+	First	แรก
+	Fisheye	ฟิชอาย
+	Fit	พอดี
+	Fit Image to Board	ปรับรูปให้พอดีแผ่น
+	Fit Page in Window	พอดีหน้าต่าง
+	Fit the mat and board (F)	พอดีแผ่นรองและแผ่นงาน (F)
+	Fit to Page	พอดีหน้า
+	Flag	ธง
+	Flatten	ยุบเป็นคลิปเดียว
+	Flexible	ยืดหยุ่น
+	Flip Horizontal	พลิกแนวนอน
+	Flip Horizontally	กลับซ้ายขวา
+	Flip Vertical	พลิกแนวตั้ง
+	Flip Vertically	กลับบนล่าง
+	Flip to the other side	พลิกไปอีกด้าน
+	Flow	ปริมาณ
+	Folders	โฟลเดอร์
+	Font	ฟอนต์
+	Font Family	ชื่อฟอนต์
+	Font Family & Style	ชื่อฟอนต์และสไตล์
+	Font Family, Style & Size	ชื่อฟอนต์ สไตล์ และขนาด
+	Font Size	ขนาดฟอนต์
+	Fonts	ฟอนต์
+	For G-code, 0% power and 1 pass use the export defaults.	สำหรับ G-code ค่า 0% และ 1 รอบหมายถึงใช้ค่าเริ่มต้นตอนส่งออก
+	Format support is not a guarantee of compatibility with every design or model.	การรองรับชนิดไฟล์ไม่ได้รับประกันว่าใช้ได้กับทุกแบบหรือทุกรุ่น
+	Free Distort	บิดอิสระ
+	Freehand	วาดอิสระ
+	Full Screen Mode	เต็มหน้าจอ
+	G-code Preview	ตัวอย่าง G-code
+	G-code lines	จำนวนบรรทัด G-code
+	G-code preview error	แสดงตัวอย่าง G-code ไม่ได้
+	Gap	ช่องว่าง
+	Generating G-code…	กำลังสร้าง G-code…
+	Geometry	รูปทรง
+	Glyphs	รูปอักขระ
+	Graphic Style	สไตล์กราฟิก
+	Graphic Styles	สไตล์กราฟิก
+	Greek	ภาษากรีก
+	Greyscale	ระดับสีเทา
+	Grid	ตาราง
+	Grid Options…	ตั้งค่าตาราง…
+	Grid spacing	ระยะตาราง
+	Group	กลุ่ม
+	Group name	ชื่อกลุ่ม
+	Group selection	จัดกลุ่มที่เลือก
+	Guides	เส้นช่วย
+	Hand	มือเลื่อนภาพ
+	Heavy	หนัก
+	Height	ความสูง
+	Help	ช่วยเหลือ
+	Hidden contours stay in the shape but are not cut.	เส้นที่ซ่อนยังอยู่ในรูปแต่จะไม่ถูกตัด
+	Hide	ซ่อน
+	Hide All Contours	ซ่อนเส้นด้านในทั้งหมด
+	High Pass	ไฮพาส (High Pass)
+	History	ประวัติ
+	History…	ประวัติ…
+	Home	หน้าแรก
+	Horizontal	แนวนอน
+	Horizontal & Vertical Align Center	จัดกึ่งกลางทั้งสองแนว
+	Horizontal Distribute Center	กระจายตามกึ่งกลางแนวนอน
+	Horizontal Distribute Left	กระจายตามขอบซ้าย
+	Horizontal Distribute Right	กระจายตามขอบขวา
+	Horizontal Distribute Space	เว้นช่องแนวนอนเท่ากัน
+	Horizontal distortion	บิดแนวนอน
+	How many times the operation runs.	จำนวนครั้งที่ทำงานตัดนี้
+	Image	รูปภาพ
+	Image Effects	เอฟเฟกต์รูป
+	Image Trace	ลอกเส้นจากรูป
+	Image Trace…	ลอกเส้นจากรูป…
+	Images	รูปภาพ
+	Image…	รูปภาพ…
+	Import	นำเข้า
+	Import profiles	นำเข้าโปรไฟล์
+	Imported	นำเข้าแล้ว
+	In use	ใช้อยู่
+	Inches	นิ้ว
+	Inflate	พองออก
+	Inner	ด้านใน
+	Insert Special Character	แทรกอักขระพิเศษ
+	Insert Whitespace Character	แทรกช่องว่าง
+	Inset	ขอบจม
+	Internal Offset…	เส้นขนานด้านใน…
+	Intersect	ตัดกัน
+	Invalid clipboard transform.	ข้อมูลตำแหน่งในคลิปบอร์ดไม่ถูกต้อง
+	Inverse	กลับส่วนที่เลือก
+	Invert	กลับด้าน
+	Italic	เอียง
+	Job queue	คิวงาน
+	Join	รวม
+	Join lines into polylines	ต่อเส้นให้เป็นเส้นเดียว
+	Justification	การจัดเต็มบรรทัด
+	Justify	จัดเต็มบรรทัด
+	Kerf	ความกว้างรอยตัด
+	Kerf Compensation…	ชดเชยรอยตัด…
+	Kerf:	รอยตัด:
+	Kerning	ช่องไฟระหว่างคู่อักษร
+	Keyboard Shortcuts	ปุ่มลัด
+	Keyboard Shortcuts…	คีย์ลัด…
+	Kind	ชนิด
+	Landscape	วิวทิวทัศน์
+	Language	ภาษา
+	Laser	เลเซอร์
+	Lasso Select	เลือกด้วยบ่วง
+	Latin	ละติน
+	Lattice	ตาข่าย
+	Lattice Distort	บิดตามตาข่าย
+	Lattice Distort…	บิดตามตาข่าย…
+	Layer	เลเยอร์
+	Layer 0	เลเยอร์ 0
+	Layers	เลเยอร์
+	Layout	การจัดวาง
+	Leather Punch	เจาะรูหนัง
+	Left	ซ้าย
+	Legacy	แบบเดิม
+	Length	ความยาว
+	Letterlike Symbols	สัญลักษณ์คล้ายตัวอักษร
+	Libraries	คลัง
+	Library	คลัง
+	Library…	คลัง…
+	Light	แสง
+	Line	เส้น
+	Line Spacing	ระยะบรรทัด
+	Line Style	ลักษณะเส้น
+	Line spacing	ระยะห่างบรรทัด
+	Lines	เส้น
+	Link	ลิงค์
+	Link anyway	เชื่อมต่อไป
+	Load / Unload Media	ใส่ / เอาวัสดุออก
+	Load Font File…	โหลดไฟล์ฟอนต์…
+	Load Type	การใส่วัสดุ
+	Load profiles from a JSON file	โหลดโปรไฟล์จากไฟล์ JSON
+	Load the material and selected tool. The action applies to all visible paths.	ใส่วัสดุและเครื่องมือที่เลือก คำสั่งนี้ใช้กับทุกเส้นที่มองเห็น
+	Lock	ล็อก
+	Lock Guides	ล็อกเส้นไกด์
+	Low	ต่ำ
+	Low Pass	โลว์พาส
+	Machine	เครื่องตัด
+	Maintenance	บำรุงรักษา
+	Make	สร้าง
+	Make Compound Path	สร้างพาธรวม
+	Make Guides	สร้างเส้นช่วย
+	Make and Expand	สร้างแล้วขยายเป็นรูป
+	Make with Mesh…	สร้างด้วยตาข่าย…
+	Make with Top Object	สร้างจากรูปบนสุด
+	Make…	ทำงาน…
+	Mat Preview	ตัวอย่างแผ่นรอง
+	Match Style	ทำสไตล์ให้เหมือน
+	Match Style gives the other selected shapes the first one's style.	ทำให้รูปอื่นที่เลือกมีสไตล์เหมือนรูปแรก
+	Material	วัสดุ
+	Material Settings…	ตั้งค่าวัสดุ…
+	Math Symbols	สัญลักษณ์ทางคณิตศาสตร์
+	Matless compatible material	วัสดุที่ไม่ต้องใช้แผ่นรอง
+	Matless: backed materials only. Pop-out cardstock is not supported yet.	ไม่ใช้แผ่นรอง: ได้เฉพาะวัสดุที่มีแผ่นหลัง
+	Max	สูงสุด
+	Measure	วัดระยะ
+	Media Size	ขนาดวัสดุ
+	Merge	รวม
+	Merge Points	รวมจุด
+	Merge…	รวมไฟล์…
+	Middle	กลาง
+	Millimetres	มิลลิเมตร
+	Minus Back	ลบด้วยด้านหลัง
+	Minus Front	เอารูปหน้าออก
+	Mirror	กระจกเงา
+	Mirror Above	สะท้อนขึ้นด้านบน
+	Mirror Below	สะท้อนลงด้านล่าง
+	Mirror Left	สะท้อนไปทางซ้าย
+	Mirror Right	สะท้อนไปทางขวา
+	Mirror on Mat	กลับด้านบนแผ่นรอง
+	Mirror on material	กลับด้านบนวัสดุ
+	Missing clipboard image.	ไม่มีรูปในคลิปบอร์ด
+	Model	รุ่น
+	Modify	ปรับส่วนที่เลือก
+	Modify Panel…	แผงแก้รูป…
+	More new operation actions	คำสั่งงานตัดใหม่อื่น ๆ
+	Move	ย้าย
+	Move…	ย้าย…
+	Mug wrap, 11 oz	แก้ว 11 ออนซ์
+	Mug wrap, 15 oz	แก้ว 15 ออนซ์
+	Multi-Cutter Jobs…	งานหลายเครื่อง…
+	Multiple	หลายรายการ
+	My materials	วัสดุของฉัน
+	Name	ชื่อ
+	Nesting	จัดเรียงประหยัดวัสดุ
+	New Document	เอกสารใหม่
+	New Folder	โฟลเดอร์ใหม่
+	New from Template…	ใหม่จากแม่แบบ…
+	New operation from all selected	งานตัดใหม่จากที่เลือกทั้งหมด
+	New profile	โปรไฟล์ใหม่
+	New…	ใหม่…
+	Next Object Above	วัตถุถัดไปด้านบน
+	Next Object Below	วัตถุถัดไปด้านล่าง
+	No Craft artwork on the clipboard.	ไม่มีชิ้นงานในคลิปบอร์ด
+	No Fill	ไม่เติมสี
+	No Recent Documents	ไม่มีเอกสารล่าสุด
+	No Recent Fonts	ไม่มีฟอนต์ล่าสุด
+	No custom words yet. Add words above to ignore them during spell check.	ยังไม่มีคำ เพิ่มคำด้านบนเพื่อไม่ให้ถูกตรวจ
+	No designs here yet: save one below.	ยังไม่มีแบบ บันทึกได้ด้านล่าง
+	No library folder on this system.	ไม่มีโฟลเดอร์คลังในเครื่องนี้
+	No selection	ไม่มีการเลือก
+	No shape has a line or fill colour yet.	ยังไม่มีรูปที่มีสีเส้นหรือสีเติม
+	Nonbreaking Space	ช่องว่างไม่ตัดบรรทัด
+	Normal Screen Mode	หน้าจอปกติ
+	Nothing visible to copy.	ไม่มีอะไรให้คัดลอก
+	Numbers	ตัวเลข
+	Object	วัตถุ
+	Object on Path	วางรูปตามเส้น
+	Objects	วัตถุ
+	Objects on Path	วางรูปตามเส้น
+	Offset	เลื่อนภาพ
+	Offset Path…	เส้นขนาน…
+	Offset…	เลื่อนภาพ…
+	On Mat	บนแผ่นรอง
+	Opacity	ความทึบ
+	Open	เปิด
+	Open Paths	เส้นที่ไม่ปิด
+	Open Recent Files	เปิดไฟล์ล่าสุด
+	Open Recovered…	เปิดงานที่กู้คืน…
+	Open folder	เปิดโฟลเดอร์
+	Open…	เปิด…
+	Operation (Cut / Engrave)	งาน (ตัด / แกะสลัก)
+	Operations	งานตัด
+	Options…	ตัวเลือก…
+	Orientation	แนวกระดาษ
+	Ornaments	เครื่องประดับ
+	Other	อื่นๆ
+	Other Layers	เลเยอร์อื่น
+	Outline	เส้นขอบ
+	Outline Stroke	แปลงเส้นเป็นรูป
+	Outline only	เฉพาะเส้นขอบ
+	Outline view	มุมมองเส้นขอบ
+	Overcut	ตัดเลยจุดเริ่ม
+	PNG: Autotrace (cut round transparency)	PNG: ลอกเส้นรอบส่วนโปร่งใสให้เอง
+	Packet size	ขนาดข้อมูลต่อครั้ง
+	Page	หน้า
+	Page Setup	ตั้งค่าหน้ากระดาษ
+	Page Setup…	ตั้งค่าหน้ากระดาษ…
+	Page colour	สีหน้า
+	Page width	ความกว้างหน้า
+	Pair the cutter in system settings, then find it by name.	จับคู่เครื่องตัดในการตั้งค่าของ Windows แล้วค้นหาตามชื่อ
+	Palette	จานสี
+	Panel mode	แบบของแผง
+	Panels	แผง
+	Paper & Card	กระดาษและการ์ด
+	Paragraph	ย่อหน้า
+	Passes	จำนวนรอบ
+	Paste	วาง
+	Paste in Back	วางไว้ด้านหลัง
+	Paste in Front	วางไว้ด้านหน้า
+	Paste in Place	วางในตำแหน่งเดิม
+	Paste without Formatting	วางโดยไม่เอารูปแบบ
+	Pasted compatible artwork. Some objects or styling were simplified or omitted.	วางแล้ว บางส่วนถูกลดรูปหรือตัดออก
+	Path	พาธ
+	Pathfinder	รวมและตัดรูป
+	Paths	พาธ
+	Pattern	ลวดลาย
+	Pause	หยุดชั่วคราว
+	Perforate Lines	เส้นรอยปรุ
+	Perforate: cut	รอยปรุ: ตัด
+	Perpendicular	ตั้งฉาก
+	Photo	รูป
+	Pixel Preview	ตัวอย่างแบบพิกเซล
+	Place Lettering…	วางตัวอักษร…
+	Place…	วาง…
+	Play	เล่น
+	Point Editing	แก้จุด
+	Point Editing Panel…	แผงแก้จุด…
+	Points	จุด
+	Polygon	รูปหลายเหลี่ยม
+	Polyline	เส้นหลายช่วง
+	Pop-up Card	การ์ดป๊อปอัป
+	Portrait	พอร์ตเทรต
+	Poster	โปสเตอร์
+	Preferences	การตั้งค่า
+	Preferences…	การตั้งค่า…
+	Preparation surface	พื้นที่เตรียมงาน
+	Presentation Mode	โหมดนำเสนอ
+	Preset Details	รายละเอียดพรีเซ็ต
+	Pressure	ความกดดัน
+	Preview	ตัวอย่าง
+	Preview Kerf Compensation	ดูตัวอย่างชดเชยรอยตัด
+	Preview cancelled	ยกเลิกตัวอย่างแล้ว
+	Preview kerf compensation	ดูตัวอย่างชดเชยรอยตัด
+	Preview updating…	กำลังอัปเดตตัวอย่าง…
+	Primary lines	เส้นหลัก
+	Print	พิมพ์
+	Print & Cut	พิมพ์แล้วตัด
+	Print & Cut SVG…	SVG สำหรับพิมพ์แล้วตัด…
+	Print Cut Lines	พิมพ์เส้นตัด
+	Print Page Setup…	ตั้งค่าหน้าพิมพ์…
+	Print Preview	ตัวอย่างก่อนพิมพ์
+	Print resolution	ความละเอียดการพิมพ์
+	Print…	พิมพ์…
+	Profile	โปรไฟล์
+	Profiles	โปรไฟล์
+	Properties	คุณสมบัติ
+	Punctuation	เครื่องหมายวรรคตอน
+	Puzzle	จิ๊กซอว์
+	Quality	คุณภาพ
+	Quick Jobs…	งานด่วน…
+	Quit	ออกจากโปรแกรม
+	RFCOMM channel	ช่อง RFCOMM
+	Radial	แนวรัศมี
+	Raster Effects	เอฟเฟกต์ภาพ
+	Rasterize…	แปลงเป็นภาพ…
+	Reading the preview…	กำลังอ่านตัวอย่าง…
+	Recent	ล่าสุด
+	Recent ({count})	ล่าสุด ({count})
+	Recent Fonts	ฟอนต์ล่าสุด
+	Recently used	ใช้ล่าสุด
+	Recolor	เปลี่ยนสี
+	Recolor Artwork	เปลี่ยนสีชิ้นงาน
+	Recovered files	ไฟล์ที่กู้คืน
+	Rectangle	สี่เหลี่ยม
+	Redo	ทำซ้ำ
+	Reduce Colours	ลดจำนวนสี
+	Reference only. This does not select or configure a device.	เป็นข้อมูลอ้างอิงเท่านั้น ไม่ได้เลือกหรือตั้งค่าเครื่อง
+	Reference point	จุดอ้างอิง
+	Reference vendor	ยี่ห้ออ้างอิง
+	Reflect…	กลับด้าน…
+	Refresh preview	อัปเดตตัวอย่าง
+	Register Print & Cut Marks	อ่านเครื่องหมายพิมพ์แล้วตัด
+	Registered Trademark Symbol	สัญลักษณ์เครื่องหมายการค้าจดทะเบียน
+	Registration Marks	เครื่องหมายวางแนวแผ่นพิมพ์
+	Regular	ปกติ
+	Release	รีลีส
+	Release Compound Path	คลายพาธรวม
+	Release Effects	เอาเอฟเฟกต์ออก
+	Release Guides	ปลดเส้นช่วย
+	Remaining cutter jobs cancelled.	ยกเลิกงานที่เหลือแล้ว
+	Remove	เอาออก
+	Remove Background	ลบพื้นหลัง
+	Remove this portable marker and restart Aditech Cut Nightly:	ลบไฟล์นี้แล้วเปิดโปรแกรมใหม่:
+	Rename	เปลี่ยนชื่อ
+	Repeat	ทำซ้ำ
+	Replicate	ทำซ้ำในภาพ
+	Replicate Options…	ตัวเลือกการทำซ้ำ…
+	Reselect	เลือกซ้ำอันเดิม
+	Reset	คืนค่า
+	Reset Bounding Box	คืนค่ากรอบ
+	Reset Rotate View	เลิกหมุนมุมมอง
+	Reset Workspace	รีเซ็ตพื้นที่ทำงาน
+	Reset with Warp…	คืนค่าด้วยการโค้ง…
+	Restore	กู้คืน
+	Restore Factory Defaults…	คืนค่าเริ่มต้นทั้งหมด…
+	Reverse Path Direction	กลับทิศเส้น
+	Revert	กลับไปฉบับที่บันทึกไว้
+	Revert to saved version?	กลับไปรุ่นที่บันทึกไว้ไหม
+	Review your material and machine settings before cutting.	ตรวจวัสดุและการตั้งค่าเครื่องก่อนตัด
+	Rhinestone	เพชรรีด
+	Right	ขวา
+	Rise	นูนขึ้น
+	Rotate	หมุน
+	Rotate 15° Clockwise	หมุน 15° ตามเข็มนาฬิกา
+	Rotate 15° Counterclockwise	หมุน 15° ทวนเข็มนาฬิกา
+	Rotate 180°	หมุน 180°
+	Rotate 90° Clockwise	หมุน 90° ตามเข็มนาฬิกา
+	Rotate 90° Counterclockwise	หมุน 90° ทวนเข็มนาฬิกา
+	Rotate Bounding Box…	หมุนกรอบ…
+	Rotate Five Copies	หมุนเพิ่มห้าชิ้น
+	Rotate One Copy	หมุนเพิ่มหนึ่งชิ้น
+	Rotate Presets	หมุนตามค่าที่เตรียมไว้
+	Rotate Three Copies	หมุนเพิ่มสามชิ้น
+	Rotate Two Copies	หมุนเพิ่มสองชิ้น
+	Rotate View	หมุนมุมมอง
+	Rotate view	หมุนมุมมอง
+	Rotate…	หมุน…
+	Round	มน
+	Rounded Rectangle	สี่เหลี่ยมมุมมน
+	Row	แถว
+	Row of Four	แถวละสี่ชิ้น
+	Row of Three	แถวละสามชิ้น
+	Rows	แถว
+	Rulers	ไม้บรรทัด
+	Runs as	ทำงานแบบ
+	Same	เหมือนกัน
+	Saturation	ความอิ่มสี
+	Save	บันทึก
+	Save As…	บันทึกเป็น…
+	Save Design to Library	บันทึกแบบเข้าคลัง
+	Save Selection As…	บันทึกที่เลือกเป็น…
+	Save Selection…	บันทึกส่วนที่เลือก…
+	Save Style from Selection	บันทึกสไตล์จากที่เลือก
+	Save a Copy…	บันทึกสำเนา…
+	Save a shape's colours and operation as a style to reuse them.	บันทึกสีและงานตัดของรูปเป็นสไตล์ไว้ใช้ซ้ำ
+	Save as PDF…	บันทึกเป็น PDF…
+	Save as Preset	บันทึกเป็นค่าสำเร็จ
+	Save as Template…	บันทึกเป็นแม่แบบ…
+	Save current settings	บันทึกการตั้งค่านี้
+	Save the document before showing it in a folder.	บันทึกเอกสารก่อนจึงแสดงในโฟลเดอร์ได้
+	Save the profile library to a JSON file	บันทึกคลังโปรไฟล์เป็นไฟล์ JSON
+	Scale	ปรับขนาด
+	Scale Text Attributes	ปรับขนาดค่าข้อความด้วย
+	Scale…	ปรับขนาด…
+	Scan…	สแกน…
+	Screen Mode	โหมดหน้าจอ
+	Scroll bars	แถบเลื่อน
+	Second	รอง
+	Secondary lines	เส้นรอง
+	Select	เลือก
+	Select All	เลือกทั้งหมด
+	Select Trace Area	เลือกพื้นที่ลอกเส้น
+	Select by Color	เลือกตามสี
+	Select by Color…	เลือกตามสี…
+	Select one shape to hide or show its contours.	เลือกหนึ่งรูปเพื่อซ่อนหรือแสดงเส้นด้านใน
+	Select shapes to replicate.	เลือกรูปที่จะทำซ้ำ
+	Select shapes to transform.	เลือกรูปที่จะแปลง
+	Select shapes, then choose Free Distort or Lattice Distort.	เลือกรูปแล้วเลือกบิดอิสระหรือบิดตามตาข่าย
+	Select similar	เลือกที่คล้ายกัน
+	Select two or more shapes to weld, subtract or intersect.	เลือกตั้งแต่สองรูปขึ้นไปเพื่อเชื่อม ตัดออก หรือเอาส่วนที่ซ้อน
+	Selection	ส่วนที่เลือก
+	Selections	ส่วนที่เลือก
+	Send Backward	เลื่อนไปข้างหลัง
+	Send Mode	โหมดส่งงาน
+	Send Queue	ส่งคิว
+	Send mode	โหมดส่งงาน
+	Send to Back	ย้ายไปหลังสุด
+	Send to Layer	ส่งไปเลเยอร์
+	Send to Machine…	ส่งไปเครื่องตัด…
+	Sending	การส่งงาน
+	Send…	ส่ง…
+	Sentence case	ขึ้นต้นประโยคตัวใหญ่
+	Serpentine	ไปกลับ
+	Set AutoBlade depth	ตั้งความลึก AutoBlade
+	Shape	รูปทรง
+	Shapes fully inside	เลือกเฉพาะรูปที่อยู่ในกรอบทั้งตัว
+	Shapes touching the box	เลือกรูปที่แตะกรอบ
+	Sharp	คม
+	Shear	เฉือนให้เอียง
+	Shear…	เฉือนให้เอียง…
+	Show	แสดง
+	Show All	แสดงทั้งหมด
+	Show Cut Border	แสดงขอบตัด
+	Show Design	แสดงหน้าออกแบบ
+	Show Dimensions	แสดงขนาด
+	Show Grid	แสดงกริด
+	Show Guides	แสดงเส้นไกด์
+	Show Hidden Characters	แสดงอักขระที่ซ่อนอยู่
+	Show Print Border	แสดงขอบพิมพ์
+	Show Registration Marks	แสดงเครื่องหมายจัดแนว
+	Show Rulers	แสดงไม้บรรทัด
+	Show Send	แสดงหน้าส่งงาน
+	Show guides	แสดงเส้นไกด์
+	Show in Folder	แสดงในโฟลเดอร์
+	Show print preview	แสดงตัวอย่างก่อนพิมพ์
+	Show rulers	แสดงไม้บรรทัด
+	Sides	ด้านข้าง
+	Simplify	ลดจุด
+	Simplify…	ลดจุด…
+	Single	เส้นเดียว
+	Size	ขนาด
+	Sketch	ภาพร่าง
+	Sketch Fill	เติมลายเส้น
+	Smart Guides	เส้นไกด์อัจฉริยะ
+	Smart Punctuation…	เครื่องหมายวรรคตอนอัจฉริยะ…
+	Smart Snapping	ดูดอัจฉริยะ
+	Smooth	เรียบเนียน
+	Snap to Grid	ดูดติดกริด
+	Snap to Point	ดูดเข้าจุด
+	Solid	เส้นทึบ
+	Solid fill	เติมสีทึบ
+	Space+drag or middle-drag to pan · wheel to zoom	กด Space แล้วลากหรือลากปุ่มกลางเพื่อเลื่อน หมุนล้อเพื่อซูม
+	Spacing	ระยะห่าง
+	Speed	ความเร็ว
+	Spelling	การสะกดคำ
+	Spelling…	ตรวจตัวสะกด…
+	Spiral	เกลียว
+	Split Into Grid…	แบ่งเป็นตาราง…
+	Stamps	ตราประทับ
+	Standard	มาตรฐาน
+	Star	ดาว
+	Start	เริ่ม
+	Start Recording	เริ่มบันทึกคำสั่ง
+	Starter Mode	โหมดเริ่มต้น
+	Status	สถานะ
+	Stencil	ลายฉลุ
+	StencilCraft on GitHub (the original)	StencilCraft บน GitHub (ต้นฉบับ)
+	Stipple	เติมลายจุด
+	Stop and Save	หยุดและบันทึก
+	Straight	ตรง
+	Stray Points	จุดหลง
+	Stroke	เส้นขอบ
+	Stroke Color	สีเส้นขอบ
+	Stroke Weight	ความหนาเส้นขอบ
+	Stroke width	ความหนาเส้นขอบ
+	Style	สไตล์
+	Style name	ชื่อสไตล์
+	Subtract	เอาออก
+	Superscripts and Subscripts	ตัวยกและตัวห้อย
+	Swatches	ตัวอย่างสี
+	Switch Theme	สลับธีม
+	Symbols	สัญลักษณ์
+	System Fonts…	ฟอนต์ในเครื่อง…
+	T-shirt, adult	เสื้อยืดผู้ใหญ่
+	T-shirt, youth	เสื้อยืดเด็ก
+	Target	เป้าหมาย
+	Templates	แม่แบบ
+	Test Cut	ลองตัด
+	Text	ข้อความ
+	Text Fill Color	สีข้อความ
+	Text Stroke Color	สีเส้นข้อความ
+	Text Style	รูปแบบข้อความ
+	Text size	ขนาดตัวอักษร
+	The blue lines preview the effect; Apply adds it.	เส้นสีน้ำเงินคือตัวอย่าง กดใช้เพื่อเพิ่มจริง
+	The clipboard is unavailable during synthetic input.	ใช้คลิปบอร์ดตอนนี้ไม่ได้
+	The image transform cannot be represented in Aditech Cut.	วางรูปแบบนี้ใน Aditech Cut ไม่ได้
+	The page extends beyond this mat’s usable cut area.	หน้างานใหญ่กว่าพื้นที่ตัดของแผ่นรองนี้
+	The selected groups are too deeply nested.	กลุ่มที่เลือกซ้อนกันลึกเกินไป
+	The selected machine has no direct connection for this job.	เครื่องที่เลือกยังส่งงานนี้โดยตรงไม่ได้
+	The selection is too large for the clipboard.	สิ่งที่เลือกใหญ่เกินกว่าจะคัดลอก
+	The tool and strategy this profile applies to operations.	เครื่องมือและวิธีตัดที่โปรไฟล์นี้ใช้
+	Theme	ธีม
+	These exports include vector paths only.	ไฟล์เหล่านี้มีเฉพาะเส้นเวกเตอร์
+	Thickness	ความหนา
+	This profile uses file export in Make.	โปรไฟล์นี้ใช้การส่งออกเป็นไฟล์
+	Threshold	ค่าตัดขาวดำ
+	Tiled SVG Sheets…	SVG หลายแผ่นต่อกัน…
+	Title Case	ขึ้นต้นทุกคำตัวใหญ่
+	To Key Object	ตามชิ้นหลัก
+	Toggle tool rail columns	สลับจำนวนคอลัมน์เครื่องมือ
+	Tolerance	ค่าเผื่อสี
+	Too many clipboard image pixels.	รูปในคลิปบอร์ดใหญ่เกินไป
+	Tool Holders…	หัวตัด…
+	Tool holder	หัวตัด
+	Tools	เครื่องมือ
+	Tools: action after tool use	หลังใช้เครื่องมือเสร็จ
+	Top	บน
+	Tote bag	ถุงผ้า
+	Trace	ลอกเส้น
+	Trace Image…	ลอกเส้นจากรูป…
+	Trace by Colour	ลอกเส้นตามสี
+	Track enhancing	เดินวัสดุก่อนตัด
+	Transform	แปลงรูป
+	Transform Again	แปลงซ้ำอีกครั้ง
+	Transform Each…	แปลงทีละชิ้น…
+	Transform each object about its own centre	แปลงแต่ละชิ้นรอบจุดกลางของตัวเอง
+	Transparency	ความโปร่งใส
+	Trim	ตัดขอบ
+	Trim View	มุมมองตัดขอบ
+	Tutorials	บทเรียน
+	Type	ข้อความ
+	Type on a Path	ข้อความตามเส้น
+	UPPERCASE	ตัวพิมพ์ใหญ่
+	Uncombine	เลิกรวม
+	Undo	เลิกทำ
+	Ungroup	ยกเลิกการจัดกลุ่ม
+	Ungroup selected	แยกกลุ่มที่เลือก
+	Ungroup to Letters	แยกเป็นตัวอักษร
+	Unite	รวมรูป
+	Units	หน่วย
+	Unlock All	ปลดล็อกทั้งหมด
+	Unsaved changes to this document will be lost.	สิ่งที่ยังไม่ได้บันทึกจะหายไป
+	Unselected Artwork	ชิ้นงานที่ไม่ได้เลือก
+	Untitled	ไม่มีชื่อ
+	Untitled-1	ไม่มีชื่อ-1
+	Up	ขึ้น
+	Update Selection	อัปเดตชุดที่เลือก
+	Use cut area as page size	ใช้พื้นที่ตัดเป็นขนาดหน้า
+	Use default hairline	ใช้เส้นบางเริ่มต้น
+	Vendor families and software	รุ่นและโปรแกรมของยี่ห้อ
+	Vendor project files in Aditech Cut	ไฟล์งานของยี่ห้อใน Aditech Cut
+	Vendor software file formats	ชนิดไฟล์ของโปรแกรมยี่ห้อ
+	Vertical	แนวตั้ง
+	Vertical Distribute Bottom	กระจายตามขอบล่าง
+	Vertical Distribute Center	กระจายตามกึ่งกลางแนวตั้ง
+	Vertical Distribute Space	เว้นช่องแนวตั้งเท่ากัน
+	Vertical Distribute Top	กระจายตามขอบบน
+	Vertical distortion	บิดแนวตั้ง
+	View	มุมมอง
+	Vinyl	ไวนิล
+	Visibility	การมองเห็น
+	Warning: {count} shape(s) extend past the page and their parts outside it are on no sheet. Move them onto the page or enlarge it	คำเตือน: มี {count} รูปเลยขอบหน้า ส่วนที่เลยจะไม่อยู่ในแผ่นไหน ย้ายเข้ามาหรือขยายหน้า
+	Warnings	คำเตือน
+	Warp	บิด
+	Weed Lines and Border	เส้นช่วยลอกและกรอบ
+	Weld	เชื่อมเป็นรูปเดียว
+	Weld overlapping offsets	เชื่อมส่วนที่ซ้อนกัน
+	Weld overlapping shapes when cutting	เชื่อมรูปที่ซ้อนกันตอนตัด
+	When drag selecting	เมื่อลากกรอบเลือก
+	Width	ความกว้าง
+	Window	หน้าต่าง
+	Without Mat / Roll	ไม่ใช้แผ่นรอง / ม้วน
+	Word	คำ
+	Workspace	พื้นที่ทำงาน
+	Zoom	ซูม
+	Zoom In	ซูมเข้า
+	Zoom Out	ซูมออก
+	Zoom Presets	ระดับซูม
+	Zoom in	ซูมเข้า
+	Zoom out	ซูมออก
+	Zoom to Selection	ซูมไปที่เลือก
+	above	ด้านบน
+	contrast	ความต่างสี
+	current	ปัจจุบัน
+	design	แบบ
+	emitted	เขียนแล้ว
+	empty	ว่าง
+	error	ข้อผิดพลาด
+	existing	เดิม
+	feed	ความเร็ว
+	gap	เว้น
+	group	กลุ่ม
+	horizontal	แนวนอน
+	image	ภาพ
+	in	เข้า
+	inner	ด้านใน
+	just now	เมื่อสักครู่
+	layers	เลเยอร์
+	letters	ตัวอักษร
+	line	เส้น
+	lines	เส้น
+	lowercase	ตัวพิมพ์เล็ก
+	mm	มม.
+	none	ไม่มี
+	object	วัตถุ
+	objects	วัตถุ
+	on	เปิด
+	parent	กลุ่มแม่
+	passes	รอบ
+	path	เส้น
+	power	กำลัง
+	red	แดง
+	selection	ส่วนที่เลือก
+	size	ขนาด
+	skipped	ข้าม
+	style	สไตล์
+	text	ข้อความ
+	the library is at its profile limit: the rest were not extracted	คลังโปรไฟล์เต็มแล้ว ส่วนที่เหลือไม่ได้ดึงมา
+	theme	ธีม
+	tool	เครื่องมือ
+	vertical	แนวตั้ง
+	width	ความกว้าง
+	words	คำ
+	← Back to canvas	← กลับไปพื้นที่งาน

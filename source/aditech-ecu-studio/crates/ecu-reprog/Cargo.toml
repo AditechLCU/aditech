@@ -1,0 +1,11 @@
+[package]
+name = "ecu-reprog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-core = { path = "../ecu-core" }
+ecu-uds = { path = "../ecu-uds" }
+ecu-plugin = { path = "../ecu-plugin" }
+thiserror = { workspace = true }

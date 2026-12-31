@@ -1,0 +1,32 @@
+[package]
+name = "aditech-pc-spec"
+version = "2026.12.22"
+edition = "2021"
+license = "MIT"
+description = "Aditech PC Spec - detailed hardware and system information for Windows"
+
+[dependencies]
+eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
+sysinfo = "0.40"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+rfd = "0.18"
+
+[target.'cfg(any(target_arch = "x86", target_arch = "x86_64"))'.dependencies]
+raw-cpuid = "11"
+
+[target.'cfg(windows)'.dependencies]
+wmi = "0.18"
+serde = { version = "1", features = ["derive"] }
+winreg = "0.56"
+windows-sys = { version = "0.101", features = ["Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_System_SystemInformation", "Win32_System_Power", "Win32_UI_Shell"] }
+
+[features]
+demo = []
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

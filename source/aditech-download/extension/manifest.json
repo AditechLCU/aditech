@@ -1,0 +1,35 @@
+{
+ "manifest_version": 3,
+ "name": "__MSG_name__",
+ "description": "__MSG_about__",
+ "version": "2026.12.31",
+ "default_locale": "en",
+ "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0FwoCZ6LjKGn6lhI7e0u9aXdDuLjwgclDolWOyyd8WV/tY9F4KqDPhxzbXW+rOlb1oPxAL+BfL5FRVRRVy6xbP4QAIFi3mmXXQO12w+/xUKu1lv39neiti4/FPGmMNImWiJLzqzzf4WuLfRZinqbOPFReU4CTCbB8MaFwTdThpbzkdFHQBtzZ6WaYOgxFrBPPHj6I2U5WNyCewoRWCaANyam89Yn0jjb7u17BM+36lmUjJ/CeeVWepSd+muz1XSeWpCbo0svHihM1PLVE45v5Z2EnSAonnLSuOKscMUxMLWVaTHDbTAa6l0nPT23Yjw6RsMII0cj+9q8/AA0yKUz2wIDAQAB",
+ "permissions": [
+  "downloads",
+  "cookies",
+  "contextMenus",
+  "storage"
+ ],
+ "host_permissions": [
+  "<all_urls>"
+ ],
+ "background": {
+  "service_worker": "background.js"
+ },
+ "action": {
+  "default_popup": "popup.html",
+  "default_icon": {
+   "16": "icon-16.png",
+   "32": "icon-32.png",
+   "48": "icon-48.png"
+  }
+ },
+ "icons": {
+  "16": "icon-16.png",
+  "32": "icon-32.png",
+  "48": "icon-48.png",
+  "128": "icon-128.png"
+ },
+ "minimum_chrome_version": "116"
+}

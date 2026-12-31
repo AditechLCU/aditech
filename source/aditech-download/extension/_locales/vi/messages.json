@@ -1,0 +1,23 @@
+{
+ "name": {
+  "message": "Aditech Download"
+ },
+ "about": {
+  "message": "Chuyển tệp tải trong trình duyệt sang Aditech Download"
+ },
+ "link": {
+  "message": "Tải bằng Aditech"
+ },
+ "on": {
+  "message": "Gửi lượt tải sang Aditech"
+ },
+ "open": {
+  "message": "Chương trình đang mở và sẵn sàng"
+ },
+ "closed": {
+  "message": "Chương trình chưa mở. Tạm thời trình duyệt sẽ tự tải"
+ },
+ "small": {
+  "message": "Để trình duyệt tải tệp dưới 1 MB"
+ }
+}

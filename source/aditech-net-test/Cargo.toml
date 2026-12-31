@@ -1,0 +1,26 @@
+[package]
+name = "aditech-net-test"
+version = "2026.12.22"
+edition = "2021"
+license = "MIT"
+description = "Aditech Net Test - internet speed and live ping monitor"
+
+[dependencies]
+eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+netdev = "0.48"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.101", features = ["Win32_UI_WindowsAndMessaging", "Win32_NetworkManagement_IpHelper", "Win32_Networking_WinSock", "Win32_Foundation", "Win32_System_Diagnostics_Debug", "Win32_System_Registry"] }
+
+[features]
+demo = []
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

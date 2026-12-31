@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = ["crates/*", "apps/desktop"]
+
+[workspace.package]
+version = "2026.12.30"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+ecu-core = { path = "crates/ecu-core" }
+ecu-maps = { path = "crates/ecu-maps" }
+ecu-datalog = { path = "crates/ecu-datalog" }
+ecu-dtc = { path = "crates/ecu-dtc" }
+ecu-obd = { path = "crates/ecu-obd" }
+ecu-library = { path = "crates/ecu-library" }
+ecu-transport = { path = "crates/ecu-transport" }
+ecu-uds = { path = "crates/ecu-uds" }
+ecu-plugin = { path = "crates/ecu-plugin" }
+ecu-reprog = { path = "crates/ecu-reprog" }
+ecu-db = { path = "crates/ecu-db" }
+ecu-diag = { path = "crates/ecu-diag" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+sha2 = "0.11"
+sha1 = "0.11"
+md-5 = "0.11"
+crc32fast = "1"
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 2

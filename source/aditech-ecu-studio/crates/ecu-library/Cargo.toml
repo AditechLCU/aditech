@@ -1,0 +1,17 @@
+[package]
+name = "ecu-library"
+description = "Local library: vehicles, projects, original ECU files kept read-only, versions, audit log and shareable packs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ecu-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+rusqlite = { version = "0.44", features = ["bundled"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,47 @@
+[package]
+name = "aditech-cipher"
+version = "2026.12.22"
+edition = "2021"
+license = "MIT"
+description = "Aditech Cipher - lock text and files with a password, fun codes, QR codes and hidden messages in pictures"
+
+[dependencies]
+eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+argon2 = "0.6"
+chacha20poly1305 = { version = "0.11", features = ["alloc"] }
+aead-stream = { version = "0.6", features = ["alloc"] }
+getrandom = "0.4"
+base64 = "0.23"
+zeroize = "1"
+qrcode = { version = "0.15", default-features = false }
+rqrr = "0.11"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "webp"] }
+tar = "0.4"
+arboard = "3"
+rfd = "0.18"
+
+[target.'cfg(windows)'.dependencies]
+tray-icon = "0.28"
+windows-sys = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_UI_Shell",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 2
