@@ -95,6 +95,13 @@ pub fn app_info(state: State<AppState>) -> AppInfo {
     }
 }
 
+/// The update window of Aditech programs, in the language of this one.
+#[tauri::command]
+pub fn open_update(lang: String) {
+    aditech_update::language(&lang);
+    aditech_update::open();
+}
+
 #[tauri::command]
 pub fn get_settings(state: State<AppState>) -> CmdResult<HashMap<String, String>> {
     let mut s = default_settings();

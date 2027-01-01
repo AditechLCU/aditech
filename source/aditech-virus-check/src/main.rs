@@ -586,6 +586,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("vck", "Aditech Virus Check", env!("ADITECH_VERSION"));
     i18n::init();
     let second = std::env::var(RENDERER_ENV).is_ok_and(|v| v == "wgpu");
     let args: Vec<std::ffi::OsString> = std::env::args_os().skip(1).filter(|a| a != "--dx" && a != "--scan").collect();

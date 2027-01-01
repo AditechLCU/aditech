@@ -14,6 +14,7 @@ const ja: Dict = {
   "nav.history": "変換履歴",
   "nav.settings": "設定",
   "nav.soon": "近日",
+  "nav.update": "更新",
   "sub.dashboard": "ファイルをドロップして開始。処理はすべてこの PC 内で行い、何もアップロードしません。",
   "sub.image": "画像の変換・リサイズ・圧縮",
   "sub.document": "PDF とオフィス文書",

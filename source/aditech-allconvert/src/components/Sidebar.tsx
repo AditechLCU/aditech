@@ -1,9 +1,11 @@
 import { NAV, type PageId } from "../features/nav";
+import { RefreshCw } from "lucide-react";
 import { useI18n } from "../i18n";
+import { api } from "../services/api";
 import { cx } from "./ui";
 
 export function Sidebar({ page, onPage, active, version }: { page: PageId; onPage: (p: PageId) => void; active: number; version: string }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   return (
     <aside className="flex w-60 shrink-0 flex-col border-r border-ink-800 bg-ink-900">
       <div className="flex items-center gap-3 px-5 pb-5 pt-6">
@@ -37,7 +39,12 @@ export function Sidebar({ page, onPage, active, version }: { page: PageId; onPag
           );
         })}
       </nav>
-      <div className="px-5 py-4 text-[11px] text-ink-600">v{version}</div>
+      <div className="flex items-center justify-between px-5 py-4 text-[11px] text-ink-600">
+        <span>v{version}</span>
+        <button onClick={() => void api.openUpdate(lang)} className="flex items-center gap-1.5 rounded-md border border-ink-700 px-2 py-1 text-ink-300 transition-colors hover:border-gold-500 hover:text-gold-300">
+          <RefreshCw size={12} /> {t("nav.update")}
+        </button>
+      </div>
     </aside>
   );
 }

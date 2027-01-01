@@ -130,6 +130,7 @@ dependencies = [
 name = "aditech-fps-overlay"
 version = "2026.12.22"
 dependencies = [
+ "aditech-update",
  "chrono",
  "eframe",
  "serde",
@@ -137,6 +138,15 @@ dependencies = [
  "sysinfo",
  "windows-sys 0.101.0",
  "winresource",
+]
+
+[[package]]
+name = "aditech-update"
+version = "1.0.0"
+dependencies = [
+ "miniz_oxide 0.8.9",
+ "serde_json",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]

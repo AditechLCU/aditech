@@ -291,7 +291,7 @@ impl App {
             });
 
             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
-                crate::i18n::picker(ui);
+                crate::i18n::picker_with(ui, 380.0);
                 let running = view.running();
                 let btn = egui::Button::new(
                     RichText::new(if running { crate::i18n::t("กำลังสแกน…") } else { crate::i18n::t("⟳  สแกน") }).strong().color(if running { MUTED } else { Color32::from_rgb(8, 30, 28) }),
@@ -735,6 +735,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("scanner", "Aditech IP Scanner", env!("ADITECH_VERSION"));
     i18n::init();
     let use_glow = !(std::env::var(RENDERER_ENV).map(|v| v == "wgpu").unwrap_or(false) || std::env::args().any(|a| a == "--dx"));
 

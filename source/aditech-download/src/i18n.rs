@@ -230,14 +230,19 @@ pub fn apply_fonts(ctx: &egui::Context) {
     ctx.set_fonts(fonts);
 }
 
-/// The language drop-down for the app header.
+/// The language drop-down and the update button for the app header.
 pub fn picker(ui: &mut egui::Ui) {
+    picker_with(ui, 40.0);
+}
+
+/// `room`: what the rest of the header needs. The update button shows only its sign when it gets tight.
+pub fn picker_with(ui: &mut egui::Ui, room: f32) {
     let ctx = ui.ctx().clone();
     let cur = current();
     let mut chosen = None;
     let r = egui::ComboBox::from_id_salt("aditech-language")
         .selected_text(LANGS[cur].1)
-        .width(150.0)
+        .width(126.0)
         .show_ui(ui, |ui| {
             for (i, (_, name)) in LANGS.iter().enumerate() {
                 if ui.selectable_label(i == cur, *name).clicked() {
@@ -252,5 +257,10 @@ pub fn picker(ui: &mut egui::Ui) {
     r.response.on_hover_text("Language / ภาษา");
     if let Some(i) = chosen {
         set(&ctx, i);
+    }
+    let word = aditech_update::label();
+    let wide = ui.painter().layout_no_wrap(word.into(), egui::TextStyle::Button.resolve(ui.style()), egui::Color32::WHITE).size().x + 30.0;
+    if ui.button(if ui.available_width() > wide + room { word } else { "⟳" }).on_hover_text(word).clicked() {
+        aditech_update::open();
     }
 }

@@ -1,14 +1,14 @@
 diff --git a/Cargo.lock b/Cargo.lock
-index 588c8f1..0e3a44d 100644
+index 588c8f1..103156f 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -128,6 +128,29 @@ dependencies = [
+@@ -128,6 +128,38 @@ dependencies = [
   "winit",
  ]
  
 +[[package]]
 +name = "aditech-cut-quick"
-+version = "2026.12.25"
++version = "2027.1.1"
 +dependencies = [
 + "calamine",
 + "craft-nest",
@@ -29,10 +29,19 @@ index 588c8f1..0e3a44d 100644
 + "tiny-skia 0.12.0",
 +]
 +
++[[package]]
++name = "aditech-update"
++version = "1.0.0"
++dependencies = [
++ "miniz_oxide 0.8.9",
++ "serde_json",
++ "windows-sys 0.61.2",
++]
++
  [[package]]
  name = "adler2"
  version = "2.0.1"
-@@ -442,6 +465,16 @@ dependencies = [
+@@ -442,6 +474,16 @@ dependencies = [
   "syn 3.0.9",
  ]
  
@@ -49,7 +58,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "atomic-waker"
  version = "1.1.2"
-@@ -765,6 +798,12 @@ dependencies = [
+@@ -765,6 +807,12 @@ dependencies = [
   "syn 3.0.9",
  ]
  
@@ -62,7 +71,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "byteorder-lite"
  version = "0.1.0"
-@@ -777,6 +816,24 @@ version = "1.12.1"
+@@ -777,6 +825,24 @@ version = "1.12.1"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
  
@@ -87,7 +96,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "calendrical_calculations"
  version = "0.2.4"
-@@ -876,6 +933,17 @@ dependencies = [
+@@ -876,6 +942,17 @@ dependencies = [
   "nom 7.1.3",
  ]
  
@@ -105,7 +114,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "cfg-expr"
  version = "0.20.10"
-@@ -976,6 +1044,15 @@ dependencies = [
+@@ -976,6 +1053,15 @@ dependencies = [
   "thiserror 2.0.21",
  ]
  
@@ -121,7 +130,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "codespan-reporting"
  version = "0.13.1"
-@@ -1679,7 +1756,7 @@ dependencies = [
+@@ -1679,7 +1765,7 @@ dependencies = [
   "brotli-decompressor 6.3.1",
   "chrono",
   "craft-tiff",
@@ -130,7 +139,7 @@ index 588c8f1..0e3a44d 100644
   "serde",
  ]
  
-@@ -1905,7 +1982,7 @@ dependencies = [
+@@ -1905,7 +1991,7 @@ dependencies = [
   "craft-xml",
   "flate2",
   "kurbo",
@@ -139,7 +148,7 @@ index 588c8f1..0e3a44d 100644
   "resvg",
   "roxmltree",
   "thiserror 2.0.21",
-@@ -2206,7 +2283,7 @@ name = "craft-xml"
+@@ -2206,7 +2292,7 @@ name = "craft-xml"
  version = "0.1.0"
  source = "git+https://github.com/storytold/craft-libs?rev=875531c29b68d98190d976ccb577536f03c908c8#875531c29b68d98190d976ccb577536f03c908c8"
  dependencies = [
@@ -148,7 +157,7 @@ index 588c8f1..0e3a44d 100644
   "serde",
   "thiserror 2.0.21",
  ]
-@@ -2414,6 +2491,12 @@ dependencies = [
+@@ -2414,6 +2500,12 @@ dependencies = [
   "tokio",
  ]
  
@@ -161,7 +170,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "der"
  version = "0.8.3"
-@@ -2923,6 +3006,12 @@ dependencies = [
+@@ -2923,6 +3015,12 @@ dependencies = [
   "zune-inflate",
  ]
  
@@ -174,7 +183,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "fastrand"
  version = "2.5.0"
-@@ -3692,6 +3781,48 @@ dependencies = [
+@@ -3692,6 +3790,48 @@ dependencies = [
   "typenum",
  ]
  
@@ -223,7 +232,7 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "iana-time-zone"
  version = "0.1.65"
-@@ -5958,6 +6089,16 @@ dependencies = [
+@@ -5958,6 +6098,16 @@ dependencies = [
   "memchr",
  ]
  
@@ -240,203 +249,204 @@ index 588c8f1..0e3a44d 100644
  [[package]]
  name = "quote"
  version = "1.0.47"
-@@ -6825,8 +6966,9 @@ checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
+@@ -6825,8 +6975,10 @@ checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
  
  [[package]]
  name = "stencilcraft"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
 + "aditech-cut-quick",
++ "aditech-update",
   "craft-atomic",
   "craft-automation",
   "craft-behavior",
-@@ -6882,7 +7024,7 @@ dependencies = [
+@@ -6882,7 +7034,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-cli"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-file-formats",
   "craft-jsonrpc",
-@@ -6909,11 +7051,11 @@ dependencies = [
+@@ -6909,11 +7061,11 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-dispatch"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  
  [[package]]
  name = "stencilcraft-doc"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-atomic",
   "craft-file-formats",
-@@ -6926,7 +7068,7 @@ dependencies = [
+@@ -6926,7 +7078,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-e2e"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-automation",
   "serde_json",
-@@ -6935,7 +7077,7 @@ dependencies = [
+@@ -6935,7 +7087,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-engine"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-raster-codecs",
   "craft-svg",
-@@ -6960,7 +7102,7 @@ dependencies = [
+@@ -6960,7 +7112,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-gcode"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-gcode",
   "kurbo",
-@@ -6974,7 +7116,7 @@ dependencies = [
+@@ -6974,7 +7126,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-generate"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "serde",
-@@ -6986,7 +7128,7 @@ dependencies = [
+@@ -6986,7 +7138,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-geom"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "thiserror 2.0.21",
-@@ -6994,7 +7136,7 @@ dependencies = [
+@@ -6994,7 +7146,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-import"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-dxf",
   "craft-file-import",
-@@ -7011,7 +7153,7 @@ dependencies = [
+@@ -7011,7 +7163,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-kerf"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "serde",
-@@ -7024,7 +7166,7 @@ dependencies = [
+@@ -7024,7 +7176,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-layout"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-file-import",
   "craft-nest",
-@@ -7044,7 +7186,7 @@ dependencies = [
+@@ -7044,7 +7196,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-machine"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-machine",
   "stencilcraft-geom",
-@@ -7055,7 +7197,7 @@ dependencies = [
+@@ -7055,7 +7207,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-mcp"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-file-formats",
   "craft-jsonrpc",
-@@ -7080,7 +7222,7 @@ dependencies = [
+@@ -7080,7 +7232,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-pdf"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-file-import",
   "craft-pdf 0.1.0 (git+https://github.com/storytold/craft-libs?rev=875531c29b68d98190d976ccb577536f03c908c8)",
-@@ -7092,7 +7234,7 @@ dependencies = [
+@@ -7092,7 +7244,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-raster"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-raster-codecs",
   "kurbo",
-@@ -7104,7 +7246,7 @@ dependencies = [
+@@ -7104,7 +7256,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-scan"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "serde",
-@@ -7114,7 +7256,7 @@ dependencies = [
+@@ -7114,7 +7266,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-studio"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-file-formats",
   "craft-silhouette-studio",
-@@ -7125,7 +7267,7 @@ dependencies = [
+@@ -7125,7 +7277,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-svg"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-svg",
   "kurbo",
-@@ -7137,7 +7279,7 @@ dependencies = [
+@@ -7137,7 +7289,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-testkit"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "stencilcraft-doc",
-@@ -7146,7 +7288,7 @@ dependencies = [
+@@ -7146,7 +7298,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-tiling"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "kurbo",
   "stencilcraft-doc",
-@@ -7156,7 +7298,7 @@ dependencies = [
+@@ -7156,7 +7308,7 @@ dependencies = [
  
  [[package]]
  name = "stencilcraft-ui-egui"
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  dependencies = [
   "craft-behavior",
   "craft-draw",
-@@ -8554,7 +8696,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -8554,7 +8706,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "338e30461b3a2b67d70eb30a6d89f8e0c93a833e07d2ae89085cd070c4a00ac0"
  dependencies = [
   "proc-macro2",
@@ -445,7 +455,7 @@ index 588c8f1..0e3a44d 100644
   "quote",
  ]
  
-@@ -9282,7 +9424,7 @@ checksum = "a6c2ad15e0e922856ee89afe862b8992334bbe7953adad56cd1199358cb30566"
+@@ -9282,7 +9434,7 @@ checksum = "a6c2ad15e0e922856ee89afe862b8992334bbe7953adad56cd1199358cb30566"
  dependencies = [
   "bitflags 2.13.2",
   "libc",
@@ -454,7 +464,7 @@ index 588c8f1..0e3a44d 100644
  ]
  
  [[package]]
-@@ -9593,6 +9735,7 @@ dependencies = [
+@@ -9593,6 +9745,7 @@ dependencies = [
   "typed-path",
   "windows-sys 0.61.2",
   "zeroize",
@@ -462,7 +472,7 @@ index 588c8f1..0e3a44d 100644
  ]
  
  [[package]]
-@@ -9607,6 +9750,18 @@ version = "1.0.23"
+@@ -9607,6 +9760,18 @@ version = "1.0.23"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
  
@@ -482,7 +492,7 @@ index 588c8f1..0e3a44d 100644
  name = "zune-core"
  version = "0.5.3"
 diff --git a/Cargo.toml b/Cargo.toml
-index 154294b..12da229 100644
+index 154294b..f6e682e 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
 @@ -4,7 +4,7 @@ members = ["crates/*", "apps/*", "xtask"]
@@ -490,7 +500,7 @@ index 154294b..12da229 100644
  
  [workspace.package]
 -version = "0.1.1"
-+version = "2026.12.25"
++version = "2027.1.1"
  edition = "2024"
  license = "MIT OR Apache-2.0"
  rust-version = "1.95"
@@ -503,13 +513,14 @@ index 154294b..12da229 100644
  stencilcraft-tiling = { path = "crates/tiling" }
  stencilcraft-layout = { path = "crates/layout" }
 diff --git a/apps/stencilcraft/Cargo.toml b/apps/stencilcraft/Cargo.toml
-index 34477b8..7b1fec2 100644
+index 34477b8..6f63a14 100644
 --- a/apps/stencilcraft/Cargo.toml
 +++ b/apps/stencilcraft/Cargo.toml
-@@ -11,6 +11,7 @@ name = "stencilcraft"
+@@ -11,6 +11,8 @@ name = "stencilcraft"
  path = "src/main.rs"
  
  [dependencies]
++aditech-update = { path = "../../crates/aditech-update" }
 +aditech-cut-quick = { workspace = true }
  craft-jsonrpc = { workspace = true }
  craft-atomic = { workspace = true }
@@ -1706,7 +1717,7 @@ index d9bd4b0..72f3137 100644
              if let Some(v) = crate::committed_number(&edit_h.events) {
                  height = (v / per_h).clamp(1.0, 100000.0);
 diff --git a/apps/stencilcraft/src/main.rs b/apps/stencilcraft/src/main.rs
-index 5c1e47e..4ef1f91 100644
+index 5c1e47e..c9d1f5e 100644
 --- a/apps/stencilcraft/src/main.rs
 +++ b/apps/stencilcraft/src/main.rs
 @@ -93,6 +93,8 @@ mod profile;
@@ -1718,10 +1729,12 @@ index 5c1e47e..4ef1f91 100644
  mod selection_menu;
  use bulk::{PendingBulk, SimilarBy};
  mod rows;
-@@ -1251,6 +1253,10 @@ pub enum TopMenuAction {
+@@ -1251,6 +1253,12 @@ pub enum TopMenuAction {
      HelpCheatsheet,
      HelpFileCompatibility,
      HelpAbout,
++    /// The update window of Aditech programs. (Aditech.)
++    HelpUpdate,
 +    /// Opens the Quick Jobs window. (Aditech.)
 +    QuickJobs,
 +    /// The page of the program. (Aditech.)
@@ -1729,7 +1742,7 @@ index 5c1e47e..4ef1f91 100644
      /// Object › Create Trim Marks: corner crop lines around the selection.
      CreateTrimMarks,
      /// Object › Path › Split Into Grid…: open the Split Into Grid dialog.
-@@ -1488,7 +1494,7 @@ fn parse_cli_args(args: &[std::ffi::OsString], nightly: bool) -> Result<CliActio
+@@ -1488,7 +1496,7 @@ fn parse_cli_args(args: &[std::ffi::OsString], nightly: bool) -> Result<CliActio
          }
      }
      if nightly && control_port.is_some() {
@@ -1738,9 +1751,11 @@ index 5c1e47e..4ef1f91 100644
      }
      Ok(CliAction::Run {
          control_port,
-@@ -1551,14 +1557,14 @@ fn main() -> Result<(), String> {
+@@ -1550,15 +1558,16 @@ fn main() -> Result<(), String> {
+         std::env::var_os("STENCILCRAFT_NO_STARTUP_DIALOG").as_deref()
              == Some(std::ffi::OsStr::new("1")),
      );
++    aditech_update::start("cut", "Aditech Cut", env!("CARGO_PKG_VERSION"));
      let launch = launch_profile::prepare_launch(build_flavor::COMPILED, argv).map_err(|error| {
 -        eprintln!("StencilCraft launch profile: {error}");
 +        eprintln!("Aditech Cut launch profile: {error}");
@@ -1755,7 +1770,7 @@ index 5c1e47e..4ef1f91 100644
                  .set_description(launch_profile::failure_message(&error))
                  .set_buttons(rfd::MessageButtons::Ok)
                  .show();
-@@ -1602,7 +1608,7 @@ fn main() -> Result<(), String> {
+@@ -1602,7 +1611,7 @@ fn main() -> Result<(), String> {
                      .as_ref()
                      .is_some_and(nightly_session::Session::previous_unclean);
                  if unavailable {
@@ -1764,7 +1779,7 @@ index 5c1e47e..4ef1f91 100644
                  }
                  session = nightly_session::shared_with(watch);
              }
-@@ -1619,9 +1625,9 @@ fn main() -> Result<(), String> {
+@@ -1619,9 +1628,9 @@ fn main() -> Result<(), String> {
      );
  
      let app_title = if nightly {
@@ -1776,7 +1791,7 @@ index 5c1e47e..4ef1f91 100644
      };
      let mut viewport = egui::ViewportBuilder::default()
          .with_inner_size([1120.0, 760.0])
-@@ -1647,10 +1653,7 @@ fn main() -> Result<(), String> {
+@@ -1647,10 +1656,7 @@ fn main() -> Result<(), String> {
      app.nightly_session = session.clone();
      if previous_unclean {
          app.unclean_notice_shown = true;
@@ -1788,7 +1803,7 @@ index 5c1e47e..4ef1f91 100644
      }
  
      let mut options = eframe::NativeOptions {
-@@ -1664,7 +1667,7 @@ fn main() -> Result<(), String> {
+@@ -1664,7 +1670,7 @@ fn main() -> Result<(), String> {
      let app_id = if nightly {
          "stencilcraft-nightly"
      } else {
@@ -1797,7 +1812,7 @@ index 5c1e47e..4ef1f91 100644
      };
      let result = eframe::run_native(
          app_id,
-@@ -2067,6 +2070,11 @@ pub struct StencilApp {
+@@ -2067,6 +2073,11 @@ pub struct StencilApp {
      pub print_requested: bool,
      /// Whether Help → About is showing project credits.
      pub about_open: bool,
@@ -1809,7 +1824,7 @@ index 5c1e47e..4ef1f91 100644
      /// Whether File › File Info… is open.
      pub file_info_open: bool,
      /// Whether Edit › Edit Custom Dictionary… is open.
-@@ -2486,7 +2494,7 @@ impl StencilApp {
+@@ -2486,7 +2497,7 @@ impl StencilApp {
                      recent_open = Some(path.to_string());
                      status = match opened.source_kind {
                          Some(kind) => {
@@ -1818,7 +1833,7 @@ index 5c1e47e..4ef1f91 100644
                          }
                          None => format!("opened {path}"),
                      };
-@@ -2620,6 +2628,9 @@ impl StencilApp {
+@@ -2620,6 +2631,9 @@ impl StencilApp {
              print_preview: None,
              print_requested: false,
              about_open: false,
@@ -1828,7 +1843,7 @@ index 5c1e47e..4ef1f91 100644
              file_info_open: false,
              custom_dictionary_open: false,
              custom_dictionary_draft: String::new(),
-@@ -3298,7 +3309,7 @@ impl StencilApp {
+@@ -3298,7 +3312,7 @@ impl StencilApp {
                  self.record_recent_file(path.to_string());
                  self.status = match opened.source_kind {
                      Some(kind) => {
@@ -1837,7 +1852,7 @@ index 5c1e47e..4ef1f91 100644
                      }
                      None => format!("opened {path}"),
                  };
-@@ -4559,6 +4570,10 @@ impl StencilApp {
+@@ -4559,6 +4573,10 @@ impl StencilApp {
  
      /// Whether an application modal dialog is currently open.
      pub(crate) fn modal_open(&self) -> bool {
@@ -1848,7 +1863,7 @@ index 5c1e47e..4ef1f91 100644
          self.new_doc.open
              || self.tabs.pending_close.is_some()
              || self.tabs.pending_close_all
-@@ -4779,6 +4794,7 @@ impl StencilApp {
+@@ -4779,6 +4797,7 @@ impl StencilApp {
              (CMD_ALT, Key::Num0, TopMenuAction::ZoomSelection),
              (CMD_ALT, Key::Num5, TopMenuAction::ReleaseGuides),
              (CMD_ALT, Key::Semicolon, TopMenuAction::ToggleLockGuides),
@@ -1856,7 +1871,7 @@ index 5c1e47e..4ef1f91 100644
              (CMD_ALT, Key::Quote, TopMenuAction::ToggleSnapPoint),
              (CMD_SHIFT, Key::Quote, TopMenuAction::ToggleSnapGrid),
              (Mods::CMD, Key::Num5, TopMenuAction::MakeGuides),
-@@ -5425,7 +5441,7 @@ impl StencilApp {
+@@ -5425,7 +5444,7 @@ impl StencilApp {
                              "tiff",
                          ],
                      ),
@@ -1865,7 +1880,7 @@ index 5c1e47e..4ef1f91 100644
                      ("Silhouette Studio", &["studio3", "studio"]),
                      ("SVG", &["svg", "svgz"]),
                      ("DXF / PDF / AI / EPS", &["dxf", "pdf", "ai", "eps", "ps"]),
-@@ -5448,7 +5464,7 @@ impl StencilApp {
+@@ -5448,7 +5467,7 @@ impl StencilApp {
                          let suggested =
                              format!("{}.{}", self.doc_title, stencilcraft_doc::FORMAT_EXTENSION);
                          self.picker.save(
@@ -1874,7 +1889,7 @@ index 5c1e47e..4ef1f91 100644
                              &suggested,
                          )
                      }
-@@ -5463,7 +5479,7 @@ impl StencilApp {
+@@ -5463,7 +5482,7 @@ impl StencilApp {
                      format!("{}.{}", self.doc_title, stencilcraft_doc::FORMAT_EXTENSION)
                  });
                  if let Some(path) = self.picker.save(
@@ -1883,12 +1898,13 @@ index 5c1e47e..4ef1f91 100644
                      &suggested,
                  ) {
                      self.save_to(path.to_string_lossy().into_owned());
-@@ -5994,9 +6010,14 @@ impl StencilApp {
+@@ -5994,9 +6013,15 @@ impl StencilApp {
                      Some(design_file_compatibility::ReferenceVendor::default());
              }
              TopMenuAction::HelpAbout => self.about_open = true,
 -            TopMenuAction::HelpManual | TopMenuAction::HelpCheatsheet => {
 -                self.status = "StencilCraft: clean-room Rust cut preparation".to_string();
++            TopMenuAction::HelpUpdate => aditech_update::open(),
 +            TopMenuAction::QuickJobs => {
 +                #[cfg(not(target_arch = "wasm32"))]
 +                {
@@ -1900,7 +1916,7 @@ index 5c1e47e..4ef1f91 100644
          }
      }
  
-@@ -6010,9 +6031,9 @@ impl StencilApp {
+@@ -6010,9 +6035,9 @@ impl StencilApp {
                  format!("{}.{}", self.doc_title, stencilcraft_doc::FORMAT_EXTENSION)
              });
          let app_name = if launch_profile::current().is_nightly() {
@@ -1912,7 +1928,7 @@ index 5c1e47e..4ef1f91 100644
          };
          let title_text = format!("{app_name} — {doc_name}");
  
-@@ -6134,7 +6155,7 @@ impl StencilApp {
+@@ -6134,7 +6159,7 @@ impl StencilApp {
          );
  
          // The old bar's leading, body and trailing cells, in reading order in the bar's body.
@@ -1921,7 +1937,7 @@ index 5c1e47e..4ef1f91 100644
              .id_salt("stencilcraft-options")
              // Make stays at the bar's far end, where the selection's own controls never move it.
              .trailing(|ui, _| {
-@@ -6143,7 +6164,7 @@ impl StencilApp {
+@@ -6143,7 +6168,7 @@ impl StencilApp {
                  } else {
                      "objects"
                  };
@@ -1930,7 +1946,7 @@ index 5c1e47e..4ef1f91 100644
                  #[cfg(not(target_arch = "wasm32"))]
                  let (mode_label, variant) = if send_mode {
                      ("← Design", Variant::SECONDARY)
-@@ -6151,7 +6172,7 @@ impl StencilApp {
+@@ -6151,7 +6176,7 @@ impl StencilApp {
                      ("Make →", Variant::PRIMARY)
                  };
                  #[cfg(not(target_arch = "wasm32"))]
@@ -1939,7 +1955,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("opt-send-mode")
                      .variant(variant)
                      .size(ControlSize::Sm)
-@@ -6174,14 +6195,17 @@ impl StencilApp {
+@@ -6174,14 +6199,17 @@ impl StencilApp {
                                   value: &mut f64,
                                   range: std::ops::RangeInclusive<f64>,
                                   unit: &str| {
@@ -1964,7 +1980,7 @@ index 5c1e47e..4ef1f91 100644
                          if let Some(v) = live_number(&edit.events) {
                              *value = v / per;
                          }
-@@ -6202,10 +6226,13 @@ impl StencilApp {
+@@ -6202,10 +6230,13 @@ impl StencilApp {
                              true
                          }
                          ActiveTool::Knife => {
@@ -1982,7 +1998,7 @@ index 5c1e47e..4ef1f91 100644
                              field(
                                  ui,
                                  "opt-knife-gap",
-@@ -6217,14 +6244,20 @@ impl StencilApp {
+@@ -6217,14 +6248,20 @@ impl StencilApp {
                              true
                          }
                          ActiveTool::Eraser => {
@@ -2011,7 +2027,7 @@ index 5c1e47e..4ef1f91 100644
                              field(
                                  ui,
                                  "opt-eraser-size",
-@@ -6241,18 +6274,19 @@ impl StencilApp {
+@@ -6241,18 +6278,19 @@ impl StencilApp {
                          Divider::vertical().show(ui);
                      }
                      if count == 0 {
@@ -2039,7 +2055,7 @@ index 5c1e47e..4ef1f91 100644
                          if let Some(val) = committed_number(&edit.events) {
                              new_kerf = Some(val / per);
                              live_kerf_draft = Some(None);
-@@ -6261,28 +6295,31 @@ impl StencilApp {
+@@ -6261,28 +6299,31 @@ impl StencilApp {
                          } else if let Some(val) = live_number(&edit.events) {
                              live_kerf_draft = Some(Some(val / per));
                          }
@@ -2081,7 +2097,7 @@ index 5c1e47e..4ef1f91 100644
                              .opened_by(&pill, Trigger::Press)
                              .pick(ui, &modes)
                              .picked
-@@ -6292,11 +6329,13 @@ impl StencilApp {
+@@ -6292,11 +6333,13 @@ impl StencilApp {
                          if let Some(b) = selection_bounds {
                              Divider::vertical().show(ui);
                              let mut picked = Some(pivot);
@@ -2100,7 +2116,7 @@ index 5c1e47e..4ef1f91 100644
                              if let Some(anchor) = picked {
                                  pivot = anchor;
                              }
-@@ -6312,16 +6351,19 @@ impl StencilApp {
+@@ -6312,16 +6355,19 @@ impl StencilApp {
                                      .size(ControlSize::Sm)
                                      .show(ui);
                                  }
@@ -2127,7 +2143,7 @@ index 5c1e47e..4ef1f91 100644
                                  if let Some(value) = committed_number(&edit.events) {
                                      bound_edit = Some((b, i, value / per));
                                  }
-@@ -6330,7 +6372,7 @@ impl StencilApp {
+@@ -6330,7 +6376,7 @@ impl StencilApp {
                      }
                      if count >= 2 {
                          Divider::vertical().show(ui);
@@ -2136,7 +2152,7 @@ index 5c1e47e..4ef1f91 100644
                              .id_salt("opt-unite")
                              .size(ControlSize::Sm)
                              .show(ui)
-@@ -6338,7 +6380,7 @@ impl StencilApp {
+@@ -6338,7 +6384,7 @@ impl StencilApp {
                          {
                              do_unite = true;
                          }
@@ -2145,7 +2161,7 @@ index 5c1e47e..4ef1f91 100644
                              .id_salt("opt-minus-front")
                              .size(ControlSize::Sm)
                              .show(ui)
-@@ -6350,16 +6392,20 @@ impl StencilApp {
+@@ -6350,16 +6396,20 @@ impl StencilApp {
                  }
                  {
                      Divider::vertical().show(ui);
@@ -2176,7 +2192,7 @@ index 5c1e47e..4ef1f91 100644
                  }
              });
  
-@@ -6419,24 +6465,27 @@ impl StencilApp {
+@@ -6419,24 +6469,27 @@ impl StencilApp {
          let mut lasso = self.active_tool == ActiveTool::LassoSelect;
          let was_lasso = lasso;
          let mut clicked = None;
@@ -2212,7 +2228,7 @@ index 5c1e47e..4ef1f91 100644
                                      .id_salt(("tools", label))
                                      .icon(IconId::new(icon))
                                      .enabled(enabled)
-@@ -6449,7 +6498,7 @@ impl StencilApp {
+@@ -6449,7 +6502,7 @@ impl StencilApp {
                              }
                          });
                      });
@@ -2221,7 +2237,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("tools-add")
                      .show(ui, |ui, _| {
                          Row::new().wrap(true).show(ui, |ui, _| {
-@@ -6458,7 +6507,7 @@ impl StencilApp {
+@@ -6458,7 +6511,7 @@ impl StencilApp {
                                  ("Image", "image", ToolsAction::Image),
                                  ("Text", "text", ToolsAction::Text),
                              ] {
@@ -2230,7 +2246,7 @@ index 5c1e47e..4ef1f91 100644
                                      .id_salt(("tools-add", label))
                                      .icon(IconId::new(icon))
                                      .size(ControlSize::Sm)
-@@ -6514,14 +6563,18 @@ impl StencilApp {
+@@ -6514,14 +6567,18 @@ impl StencilApp {
                      ids => (None, format!("{} objects", ids.len()), None, 1),
                  }
              };
@@ -2252,7 +2268,7 @@ index 5c1e47e..4ef1f91 100644
          }
          let _ = inspector.show(ui, |ui, _| {
              // Inspector owns the scroll region for both Properties and Send.
-@@ -6530,13 +6583,14 @@ impl StencilApp {
+@@ -6530,13 +6587,14 @@ impl StencilApp {
                  .fill_width()
                  .show(ui, |ui, _| {
                      if self.send_mode {
@@ -2273,7 +2289,7 @@ index 5c1e47e..4ef1f91 100644
                              .id_salt("send-back")
                              .show(ui)
                              .clicked()
-@@ -6552,7 +6606,7 @@ impl StencilApp {
+@@ -6552,7 +6610,7 @@ impl StencilApp {
  
      pub fn inspector(&mut self, ui: &mut egui::Ui) {
          if !self.selected_shapes.is_empty()
@@ -2282,7 +2298,7 @@ index 5c1e47e..4ef1f91 100644
                  .size(ControlSize::Sm)
                  .show(ui)
                  .clicked()
-@@ -6562,9 +6616,13 @@ impl StencilApp {
+@@ -6562,9 +6620,13 @@ impl StencilApp {
          if machine_catalog::has_mats(self.send.model) {
              let mat_entries = machine_catalog::mat_entries(self.send.model);
              panels::labelled(ui, "Cutting mat", |ui| {
@@ -2299,7 +2315,7 @@ index 5c1e47e..4ef1f91 100644
              });
          } else {
              self.preparation_surface_ui(ui);
-@@ -6583,7 +6641,7 @@ impl StencilApp {
+@@ -6583,7 +6645,7 @@ impl StencilApp {
                  let from = [bounds.x0, bounds.y0, bounds.width(), bounds.height()];
                  let mut edited_field: Option<(usize, f64)> = None;
                  let mut action = None;
@@ -2308,7 +2324,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("inspector-transform")
                      .show(ui, |ui, _| {
                          // X and Y, then W and H, two to a row, each named by its glyph as before.
-@@ -6591,17 +6649,21 @@ impl StencilApp {
+@@ -6591,17 +6653,21 @@ impl StencilApp {
                          for (a, b) in [(0, 1), (2, 3)] {
                              Row::new().show(ui, |ui, _| {
                                  for index in [a, b] {
@@ -2338,7 +2354,7 @@ index 5c1e47e..4ef1f91 100644
                                      if let Some(v) = committed_number(&edit.events) {
                                          edited_field = Some((index, v / per));
                                      }
-@@ -6615,7 +6677,7 @@ impl StencilApp {
+@@ -6615,7 +6681,7 @@ impl StencilApp {
                                  ("−10%", ShapeAction::Scale(0.9)),
                                  ("+10%", ShapeAction::Scale(1.1)),
                              ] {
@@ -2347,7 +2363,7 @@ index 5c1e47e..4ef1f91 100644
                                      .id_salt(("inspector-shape", label))
                                      .size(ControlSize::Sm)
                                      .show(ui)
-@@ -6625,10 +6687,12 @@ impl StencilApp {
+@@ -6625,10 +6691,12 @@ impl StencilApp {
                                  }
                              }
                          });
@@ -2364,7 +2380,7 @@ index 5c1e47e..4ef1f91 100644
                      });
                  if let Some((index, value)) = edited_field {
                      let to = panels::edit_bounds(
-@@ -6662,7 +6726,7 @@ impl StencilApp {
+@@ -6662,7 +6730,7 @@ impl StencilApp {
  
          if self.selected_shapes.len() >= 2 {
              let mut operation = None;
@@ -2373,7 +2389,7 @@ index 5c1e47e..4ef1f91 100644
                  .id_salt("inspector-pathfinder")
                  .show(ui, |ui, _| {
                      Row::new().wrap(true).show(ui, |ui, _| {
-@@ -6678,7 +6742,7 @@ impl StencilApp {
+@@ -6678,7 +6746,7 @@ impl StencilApp {
                              ("Outline", BooleanOperation::Outline),
                              ("Minus Back", BooleanOperation::MinusBack),
                          ] {
@@ -2382,7 +2398,7 @@ index 5c1e47e..4ef1f91 100644
                                  .id_salt(("inspector-pathfinder", label))
                                  .size(ControlSize::Sm)
                                  .show(ui)
-@@ -6693,7 +6757,7 @@ impl StencilApp {
+@@ -6693,7 +6761,7 @@ impl StencilApp {
                  self.run_pathfinder(op);
              }
              let mut picked = None;
@@ -2391,7 +2407,7 @@ index 5c1e47e..4ef1f91 100644
                  .id_salt("inspector-align")
                  .show(ui, |ui, _| {
                      if let Some(action) = panels::align_bar(ui, "inspector-align-bar", |action| {
-@@ -6719,7 +6783,7 @@ impl StencilApp {
+@@ -6719,7 +6787,7 @@ impl StencilApp {
                  None => {}
              }
              Row::new().show(ui, |ui, _| {
@@ -2400,7 +2416,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("inspector-rotate-ccw")
                      .show(ui)
                      .clicked()
-@@ -6733,7 +6797,7 @@ impl StencilApp {
+@@ -6733,7 +6801,7 @@ impl StencilApp {
                          degrees: -15.0,
                      });
                  }
@@ -2409,7 +2425,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("inspector-rotate-cw")
                      .show(ui)
                      .clicked()
-@@ -6765,12 +6829,15 @@ impl StencilApp {
+@@ -6765,12 +6833,15 @@ impl StencilApp {
                  _ => current.clone(),
              };
              let mut rename = false;
@@ -2429,7 +2445,7 @@ index 5c1e47e..4ef1f91 100644
                      rename = panels::button(ui, "Rename", draft.trim() != current);
                  });
              if draft.chars().count() > MAX_GROUP_NAME {
-@@ -6788,17 +6855,29 @@ impl StencilApp {
+@@ -6788,17 +6859,29 @@ impl StencilApp {
          if let Some((id, op)) = self.selected_combine() {
              let mut picked = op;
              let entries = [
@@ -2465,7 +2481,7 @@ index 5c1e47e..4ef1f91 100644
                          Bind::bound(&mut picked),
                          &entries,
                      )
-@@ -6823,23 +6902,23 @@ impl StencilApp {
+@@ -6823,23 +6906,23 @@ impl StencilApp {
          let kerf_width = self.kerf_draft.unwrap_or(self.engine.doc.kerf.width_mm);
          let mut kerf_events = craft_behavior::EditEvents::new();
          let mut kerf_preview = self.kerf_preview;
@@ -2494,7 +2510,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("inspector-kerf-preview")
                      .show(ui);
              });
-@@ -7059,9 +7138,10 @@ impl StencilApp {
+@@ -7059,9 +7142,10 @@ impl StencilApp {
              }
          }
          if self.send.busy {
@@ -2508,7 +2524,7 @@ index 5c1e47e..4ef1f91 100644
              return;
          }
          if let Some(summary) = &self.send.summary {
-@@ -7073,7 +7153,7 @@ impl StencilApp {
+@@ -7073,7 +7157,7 @@ impl StencilApp {
                          .pad(craft_ui::contract::Pad::Control)
                          .fill_width()
                          .show(ui, |ui, _| {
@@ -2517,7 +2533,7 @@ index 5c1e47e..4ef1f91 100644
                                  .role(TypeRole::BodyStrong)
                                  .show(ui);
                              Stack::new()
-@@ -7083,8 +7163,9 @@ impl StencilApp {
+@@ -7083,8 +7167,9 @@ impl StencilApp {
                                  .scroll(craft_ui::contract::Scroll::vertical())
                                  .show(ui, |ui, _| {
                                      for line in summary {
@@ -2529,7 +2545,7 @@ index 5c1e47e..4ef1f91 100644
                                      }
                                  });
                          });
-@@ -7092,7 +7173,7 @@ impl StencilApp {
+@@ -7092,7 +7177,7 @@ impl StencilApp {
          }
          let mut model = self.send.model;
          let models = machine_catalog::entries();
@@ -2538,7 +2554,7 @@ index 5c1e47e..4ef1f91 100644
              .id_salt("send-model")
              .show(ui);
          if self.send.model != model {
-@@ -7118,11 +7199,11 @@ impl StencilApp {
+@@ -7118,11 +7203,11 @@ impl StencilApp {
                  .map(|mode| {
                      Entry::new(
                          mode,
@@ -2552,7 +2568,7 @@ index 5c1e47e..4ef1f91 100644
                      )
                  })
                  .collect();
-@@ -7132,7 +7213,7 @@ impl StencilApp {
+@@ -7132,7 +7217,7 @@ impl StencilApp {
                  self.send.connection_mode = *mode;
              }
              let _ = Select::new(
@@ -2561,7 +2577,7 @@ index 5c1e47e..4ef1f91 100644
                  Bind::bound(&mut self.send.connection_mode),
                  &connections,
              )
-@@ -7158,11 +7239,11 @@ impl StencilApp {
+@@ -7158,11 +7243,11 @@ impl StencilApp {
          }
          if classic && self.send.manual_classic {
              Row::new().show(ui, |ui, _| {
@@ -2575,7 +2591,7 @@ index 5c1e47e..4ef1f91 100644
                      Bind::bound(&mut self.send.bluetooth_address),
                  )
                  .id_salt("send-bt-address")
-@@ -7190,15 +7271,18 @@ impl StencilApp {
+@@ -7190,15 +7275,18 @@ impl StencilApp {
                  .devices
                  .iter()
                  .map(|(location, _, name)| {
@@ -2597,7 +2613,7 @@ index 5c1e47e..4ef1f91 100644
                  Bind::bound(&mut self.send.device),
                  &devices,
              )
-@@ -7207,12 +7291,12 @@ impl StencilApp {
+@@ -7207,12 +7295,12 @@ impl StencilApp {
              if self.send.connection_mode == MakeConnection::Usb && self.send.devices.len() > 1 {
                  let count = self.send.devices.len();
                  let _ = Checkbox::new(Bind::bound(&mut self.send.all_cutters))
@@ -2612,7 +2628,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt("send-status")
                      .show(ui)
                      .clicked()
-@@ -7236,7 +7320,9 @@ impl StencilApp {
+@@ -7236,7 +7324,9 @@ impl StencilApp {
  
          if classic {
              Row::new().show(ui, |ui, _| {
@@ -2623,7 +2639,7 @@ index 5c1e47e..4ef1f91 100644
                  panels::number_u8(
                      ui,
                      "send-bt-channel",
-@@ -7249,7 +7335,7 @@ impl StencilApp {
+@@ -7249,7 +7339,7 @@ impl StencilApp {
          self.send_assign_ui(ui);
          Divider::horizontal().show(ui);
          if let Some(firmware) = &self.send.firmware {
@@ -2632,7 +2648,7 @@ index 5c1e47e..4ef1f91 100644
          }
          let caps = machine_catalog::caps(self.send.model);
          if !mat_supported(caps, self.mat) {
-@@ -7260,29 +7346,37 @@ impl StencilApp {
+@@ -7260,29 +7350,37 @@ impl StencilApp {
          }
          if machine_catalog::has_mats(self.send.model) {
              let mats = machine_catalog::mat_entries(self.send.model);
@@ -2681,7 +2697,7 @@ index 5c1e47e..4ef1f91 100644
          if let Some(&index) = media_edit.events.committed()
              && let Some(media) = stencilcraft_machine::MEDIA_PRESETS.get(index)
          {
-@@ -7322,11 +7416,18 @@ impl StencilApp {
+@@ -7322,11 +7420,18 @@ impl StencilApp {
                  *value = editing as u8;
              }
          }
@@ -2705,7 +2721,7 @@ index 5c1e47e..4ef1f91 100644
          if self.send.draw
              && self
                  .send
-@@ -7345,7 +7446,10 @@ impl StencilApp {
+@@ -7345,7 +7450,10 @@ impl StencilApp {
          {
              self.send.tool = None;
          }
@@ -2717,7 +2733,7 @@ index 5c1e47e..4ef1f91 100644
          if let Some(caps) = caps {
              for (tool, label) in [
                  (stencilcraft_machine::ToolKind::AutoBlade, "AutoBlade"),
-@@ -7362,15 +7466,21 @@ impl StencilApp {
+@@ -7362,15 +7470,21 @@ impl StencilApp {
                  if caps.tools.contains(&tool)
                      && ((tool == stencilcraft_machine::ToolKind::Pen) == self.send.draw)
                  {
@@ -2744,7 +2760,7 @@ index 5c1e47e..4ef1f91 100644
              let max = caps.and_then(|c| c.tool_holders).unwrap_or(1).max(1);
              self.send.holder = self.send.holder.clamp(1, max);
              panels::number_u8(
-@@ -7380,7 +7490,9 @@ impl StencilApp {
+@@ -7380,7 +7494,9 @@ impl StencilApp {
                  &mut self.send.holder,
                  1..=max,
              );
@@ -2755,7 +2771,7 @@ index 5c1e47e..4ef1f91 100644
              let max_passes = if caps.is_some_and(|c| c.multi_pass) {
                  10
              } else {
-@@ -7396,7 +7508,7 @@ impl StencilApp {
+@@ -7396,7 +7512,7 @@ impl StencilApp {
              );
          });
          let _ = Checkbox::new(Bind::bound(&mut self.send.mirror))
@@ -2764,7 +2780,7 @@ index 5c1e47e..4ef1f91 100644
              .id_salt("send-mirror")
              .show(ui);
          let supports_depth =
-@@ -7420,13 +7532,15 @@ impl StencilApp {
+@@ -7420,13 +7536,15 @@ impl StencilApp {
                  .is_none_or(|t| t == stencilcraft_machine::ToolKind::AutoBlade)
          {
              let _ = Checkbox::new(Bind::bound(&mut self.send.set_blade_depth))
@@ -2782,7 +2798,7 @@ index 5c1e47e..4ef1f91 100644
                  panels::number_u8(
                      ui,
                      "send-blade-depth-value",
-@@ -7437,16 +7551,16 @@ impl StencilApp {
+@@ -7437,16 +7555,16 @@ impl StencilApp {
              });
          }
          let _ = Checkbox::new(Bind::bound(&mut self.send.bbox_only))
@@ -2802,7 +2818,7 @@ index 5c1e47e..4ef1f91 100644
              .show(ui);
              let (validate_label, send_label) = if self.send.connection_mode != MakeConnection::Usb {
                  ("Validate Bluetooth cut", "Send cut via Bluetooth")
-@@ -7454,7 +7568,7 @@ impl StencilApp {
+@@ -7454,7 +7572,7 @@ impl StencilApp {
                  ("Validate USB cut", "Send cut to selected USB cutter")
              };
              for (label, send) in [(validate_label, false), (send_label, true)] {
@@ -2811,7 +2827,7 @@ index 5c1e47e..4ef1f91 100644
                      .id_salt(("send-cut", send))
                      .show(ui)
                      .clicked()
-@@ -7465,7 +7579,7 @@ impl StencilApp {
+@@ -7465,7 +7583,7 @@ impl StencilApp {
              }
          }
  
@@ -2820,7 +2836,7 @@ index 5c1e47e..4ef1f91 100644
              .id_salt("send-dry-run")
              .show(ui)
              .clicked()
-@@ -8139,7 +8253,7 @@ impl StencilApp {
+@@ -8139,7 +8257,7 @@ impl StencilApp {
                          _ => self.path_selection.clone(),
                      };
                  }
@@ -2829,7 +2845,7 @@ index 5c1e47e..4ef1f91 100644
                      .opened_by(&b_resp.edit.response, Trigger::Context)
                      .show(ui, |ui, _| self.point_context_menu(ui));
                  if let Some(delete) = b_resp.delete {
-@@ -9093,7 +9207,7 @@ impl StencilApp {
+@@ -9093,7 +9211,7 @@ impl StencilApp {
                  {
                      self.set_selection([id]);
                  }
@@ -2838,7 +2854,7 @@ index 5c1e47e..4ef1f91 100644
                      .show(ui, |ui, _| self.shape_context_menu(ui));
              }
              if gesture.stopped {
-@@ -9190,7 +9304,7 @@ impl StencilApp {
+@@ -9190,7 +9308,7 @@ impl StencilApp {
                  if apply_edit(&mut zoom_value, &mut self.zoom_before, &edit.events) {
                      self.pending_zoom = Some((zoom_value as f32 / 100.0).clamp(0.05, 400.0));
                  }
@@ -2847,7 +2863,7 @@ index 5c1e47e..4ef1f91 100644
                  if IconButton::new(IconId::new("plus"))
                      .label(i18n::t("Zoom in"))
                      .id_salt("status-zoom-in")
-@@ -9200,8 +9314,10 @@ impl StencilApp {
+@@ -9200,8 +9318,10 @@ impl StencilApp {
                      self.pending_zoom = Some((self.view.zoom * 1.2).clamp(0.05, 400.0));
                  }
                  Divider::vertical().show(ui);
@@ -2860,7 +2876,7 @@ index 5c1e47e..4ef1f91 100644
                  Divider::vertical().show(ui);
                  let _ = Text::new(i18n::fill(
                      "Tool: {tool}",
-@@ -9516,7 +9632,7 @@ impl StencilApp {
+@@ -9516,7 +9636,7 @@ impl StencilApp {
          let specs = std::mem::take(&mut self.panel_specs);
          let mut content = WorkspaceContent { app: self };
          let output = DockArea::new(
@@ -2869,7 +2885,7 @@ index 5c1e47e..4ef1f91 100644
              Bind::bound(&mut workspace),
              &specs,
              &mut content,
-@@ -9643,6 +9759,13 @@ impl eframe::App for StencilApp {
+@@ -9643,6 +9763,13 @@ impl eframe::App for StencilApp {
              ui.ctx().set_theme(egui_theme);
          }
          self.drain_control_requests(ui.ctx());
@@ -2883,7 +2899,7 @@ index 5c1e47e..4ef1f91 100644
          if let Some(mut menu) = self.native_menu.take() {
              menu.run(self, ui.ctx());
              self.native_menu = Some(menu);
-@@ -9660,8 +9783,12 @@ impl eframe::App for StencilApp {
+@@ -9660,8 +9787,12 @@ impl eframe::App for StencilApp {
                      .filter(|path| !path.as_os_str().is_empty())
                      .collect()
              });
@@ -2898,7 +2914,7 @@ index 5c1e47e..4ef1f91 100644
              }
          }
          #[cfg(not(target_arch = "wasm32"))]
-@@ -9717,6 +9844,10 @@ impl eframe::App for StencilApp {
+@@ -9717,6 +9848,10 @@ impl eframe::App for StencilApp {
          self.custom_dictionary_dialog(ui);
          self.find_replace_dialog(ui);
          contributors::about(ui, &mut self.about_open);
@@ -2909,7 +2925,7 @@ index 5c1e47e..4ef1f91 100644
          self.file_info_dialog(ui);
          self.keyboard_shortcuts_dialog(ui);
          self.split_grid_dialog(ui);
-@@ -10571,12 +10702,12 @@ mod tests {
+@@ -10571,12 +10706,12 @@ mod tests {
      fn shortcut_control(ui: &mut egui::Ui, text: Option<&mut String>) -> egui::Id {
          use craft_ui::contract::{Bind, Show as _};
          if let Some(text) = text {
@@ -2925,7 +2941,7 @@ index 5c1e47e..4ef1f91 100644
                  .response
                  .id
 diff --git a/apps/stencilcraft/src/menus.rs b/apps/stencilcraft/src/menus.rs
-index fce90ff..98b4edc 100644
+index fce90ff..2b79d52 100644
 --- a/apps/stencilcraft/src/menus.rs
 +++ b/apps/stencilcraft/src/menus.rs
 @@ -223,7 +223,7 @@ pub fn show_bar<T: Copy>(ui: &mut egui::Ui, menus: &[MenuItem<T>]) -> Option<T>
@@ -2994,7 +3010,7 @@ index fce90ff..98b4edc 100644
          item("New…", A::NewDoc)
              .shortcut(Chord::new(Mods::CMD, Key::N))
              .into(),
-@@ -1684,14 +1720,13 @@ fn machine(app: &StencilApp) -> Vec<MenuEntry<A>> {
+@@ -1684,14 +1720,14 @@ fn machine(app: &StencilApp) -> Vec<MenuEntry<A>> {
  
  fn help() -> Vec<MenuEntry<A>> {
      vec![
@@ -3007,6 +3023,7 @@ index fce90ff..98b4edc 100644
          item("Design File Compatibility", A::HelpFileCompatibility).into(),
          SEP,
 -        item("About StencilCraft", A::HelpAbout).into(),
++        item("Check for Updates…", A::HelpUpdate).into(),
 +        item("About Aditech Cut", A::HelpAbout).into(),
      ]
  }
@@ -17864,6 +17881,773 @@ index 832c907..a8c1bcf 100644
 +<path d="M214 20V66" stroke="#ff5a30" stroke-width="7" stroke-linecap="round"/><circle cx="214" cy="70" r="26" fill="url(#b)"/>
 +</svg>
 \ No newline at end of file
+diff --git a/crates/aditech-update/Cargo.toml b/crates/aditech-update/Cargo.toml
+new file mode 100644
+index 0000000..a588fd7
+--- /dev/null
++++ b/crates/aditech-update/Cargo.toml
+@@ -0,0 +1,15 @@
++[package]
++name = "aditech-update"
++version = "1.0.0"
++edition = "2021"
++license = "MIT"
++description = "The update button of Aditech programs"
++publish = false
++
++[dependencies]
++serde_json = "1"
++miniz_oxide = "0.8"
++
++[target.'cfg(windows)'.dependencies.windows-sys]
++version = "0.61"
++features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Networking_WinHttp", "Win32_Security_Cryptography", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_Globalization", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"]
+diff --git a/crates/aditech-update/src/core.rs b/crates/aditech-update/src/core.rs
+new file mode 100644
+index 0000000..e4d2168
+--- /dev/null
++++ b/crates/aditech-update/src/core.rs
+@@ -0,0 +1,210 @@
++//! The parts that need no Windows: reading versions.json and the zip, and changing files.
++use std::fs;
++use std::io::{Read, Seek, SeekFrom};
++use std::path::{Component, Path, PathBuf};
++
++/// Another address can be built in to try updates without the real website.
++pub const LIST: &str = match option_env!("ADITECH_UPDATE_URL") { Some(u) => u, None => "https://aditech-free.pages.dev/versions.json" };
++const HOSTS: [&str; 2] = ["https://aditech-free.pages.dev/", "https://github.com/AditechLCU/aditech/"];
++
++#[derive(Clone, Debug, PartialEq, Default)]
++pub struct New { pub version: String, pub zip: String, pub sha256: String, pub exe: String, pub page: String }
++
++/// The entry of one program; only addresses of the Aditech website and repository count.
++pub fn find(json: &str, id: &str) -> Option<New> {
++    let v: serde_json::Value = serde_json::from_str(json.trim_start_matches('\u{feff}')).ok()?;
++    let a = v.get("apps")?.as_array()?.iter().find(|a| a["id"] == id)?;
++    let g = |k: &str| a[k].as_str().unwrap_or("").to_string();
++    let n = New { version: g("version"), zip: g("zip"), sha256: g("sha256").to_lowercase(), exe: g("exe"), page: g("page") };
++    let test = option_env!("ADITECH_UPDATE_URL").and_then(|u| u.rsplit_once('/')).is_some_and(|b| n.zip.starts_with(b.0));
++    let ok = (test || HOSTS.iter().any(|h| n.zip.starts_with(h))) && n.sha256.len() == 64 && n.exe.to_lowercase().ends_with(".exe") && !n.exe.contains(['/', '\\']);
++    (ok && !n.version.is_empty()).then_some(n)
++}
++
++/// "2026.12.31.2" > "2026.12.31"; parts are numbers, a missing one is 0.
++pub fn newer(a: &str, b: &str) -> bool {
++    let p = |s: &str| { let mut v: Vec<u64> = s.trim().split('.').map(|x| x.parse().unwrap_or(0)).collect(); v.resize(6, 0); v };
++    p(a) > p(b)
++}
++
++struct Entry { name: String, packed: bool, len: u64, size: u64, at: u64, crc: u32 }
++fn bad(s: &str) -> std::io::Error { std::io::Error::new(std::io::ErrorKind::InvalidData, s) }
++fn le(b: &[u8], i: usize, n: usize) -> u64 { b[i..i + n].iter().rev().fold(0, |a, x| a << 8 | *x as u64) }
++
++fn entries(f: &mut fs::File) -> std::io::Result<Vec<Entry>> {
++    let end = f.seek(SeekFrom::End(0))?;
++    let tail = end.min(66_000);
++    f.seek(SeekFrom::Start(end - tail))?;
++    let mut b = vec![0; tail as usize];
++    f.read_exact(&mut b)?;
++    let e = (0..b.len().saturating_sub(21)).rev().find(|i| b[*i..].starts_with(b"PK\x05\x06")).ok_or_else(|| bad("zip"))?;
++    let (n, len, at) = (le(&b, e + 10, 2), le(&b, e + 12, 4), le(&b, e + 16, 4));
++    if at + len > end { return Err(bad("zip")); }
++    f.seek(SeekFrom::Start(at))?;
++    let mut c = vec![0; len as usize];
++    f.read_exact(&mut c)?;
++    let (mut i, mut out) = (0, vec![]);
++    for _ in 0..n {
++        if c.len() < i + 46 || !c[i..].starts_with(b"PK\x01\x02") { return Err(bad("zip")); }
++        let (nl, xl, cl) = (le(&c, i + 28, 2) as usize, le(&c, i + 30, 2) as usize, le(&c, i + 32, 2) as usize);
++        let name = String::from_utf8(c.get(i + 46..i + 46 + nl).ok_or_else(|| bad("zip"))?.to_vec()).map_err(|_| bad("zip name"))?.replace('\\', "/");
++        out.push(Entry { name, packed: le(&c, i + 10, 2) == 8, crc: le(&c, i + 16, 4) as u32, len: le(&c, i + 20, 4), size: le(&c, i + 24, 4), at: le(&c, i + 42, 4) });
++        i += 46 + nl + xl + cl;
++    }
++    Ok(out)
++}
++fn unpack(f: &mut fs::File, e: &Entry) -> std::io::Result<Vec<u8>> {
++    let mut h = [0; 30];
++    f.seek(SeekFrom::Start(e.at))?;
++    f.read_exact(&mut h)?;
++    f.seek(SeekFrom::Current((le(&h, 26, 2) + le(&h, 28, 2)) as i64))?;
++    let mut b = vec![0; e.len as usize];
++    f.read_exact(&mut b)?;
++    if e.packed { b = miniz_oxide::inflate::decompress_to_vec_with_limit(&b, e.size as usize).map_err(|_| bad("zip data"))?; }
++    if b.len() as u64 != e.size || crc(&b) != e.crc { return Err(bad("zip data")); }
++    Ok(b)
++}
++fn crc(b: &[u8]) -> u32 {
++    static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
++    let t = T.get_or_init(|| std::array::from_fn(|i| (0..8).fold(i as u32, |c, _| if c & 1 == 1 { 0xEDB8_8320 ^ (c >> 1) } else { c >> 1 })));
++    !b.iter().fold(!0, |c, x| t[(c as u8 ^ x) as usize] ^ (c >> 8))
++}
++
++pub const OLD: &str = "aditech-old";
++const FRESH: &str = "aditech-new";
++fn with(p: &Path, end: &str) -> PathBuf { let mut s = p.as_os_str().to_owned(); s.push("."); s.push(end); s.into() }
++
++/// Puts the files of the package next to the running program. The program's own file keeps the name the user
++/// gave it. If the exe was taken out of its folder, only the exe and its libraries are written, so nothing
++/// is strewn over the desktop. Returns the old files, which can go once the program has ended.
++pub fn put(zip: &Path, exe_in_zip: &str, exe: &Path) -> std::io::Result<Vec<PathBuf>> {
++    let dir = exe.parent().ok_or_else(|| bad("folder"))?;
++    let mut f = fs::File::open(zip)?;
++    let all = entries(&mut f)?;
++    let whole = fs::read(dir.join("README.md")).is_ok_and(|b| String::from_utf8_lossy(&b).contains("Aditech"));
++    let mut todo = vec![];
++    for e in &all {
++        if e.name.ends_with('/') { continue; }
++        let rel = Path::new(&e.name);
++        if e.name.contains(':') || !rel.components().all(|c| matches!(c, Component::Normal(_))) { return Err(bad("zip name")); }
++        if e.name.eq_ignore_ascii_case(exe_in_zip) { todo.push((e, exe.to_path_buf())); }
++        else if whole || e.name.to_lowercase().ends_with(".dll") { todo.push((e, dir.join(rel))); }
++    }
++    if !todo.iter().any(|t| t.1 == exe) { return Err(bad("no program in the package")); }
++    // write everything first, then change names, so a full disk or a broken package changes nothing
++    let mut fresh = vec![];
++    let wrote = (|| {
++        for (e, to) in &todo {
++            let b = unpack(&mut f, e)?;
++            if to != exe && fs::read(to).is_ok_and(|x| x == b) { continue; }
++            if let Some(p) = to.parent() { fs::create_dir_all(p)?; }
++            let n = with(to, FRESH);
++            fresh.push((n.clone(), to.clone()));
++            fs::write(&n, b)?;
++        }
++        Ok::<_, std::io::Error>(())
++    })();
++    let mut moved: Vec<(PathBuf, Option<PathBuf>)> = vec![];
++    let done = wrote.and_then(|_| {
++        for (n, to) in &fresh {
++            let old = if to.exists() { let o = free(to); fs::rename(to, &o)?; Some(o) } else { None };
++            moved.push((to.clone(), old));
++            fs::rename(n, to)?;
++        }
++        Ok(())
++    });
++    if let Err(e) = done {
++        for (n, _) in &fresh { let _ = fs::remove_file(n); }
++        for (to, old) in moved.iter().rev() {
++            let _ = fs::remove_file(to);
++            if let Some(o) = old { let _ = fs::rename(o, to); }
++        }
++        return Err(e);
++    }
++    Ok(moved.into_iter().filter_map(|m| m.1).collect())
++}
++/// A name for the old file; one from an earlier update may still be in use.
++fn free(p: &Path) -> PathBuf {
++    let first = with(p, OLD);
++    if !first.exists() || fs::remove_file(&first).is_ok() { return first; }
++    (2..).map(|i| with(p, &format!("{i}.{OLD}"))).find(|x| !x.exists()).unwrap()
++}
++
++/// `key=value` lines shared by all Aditech programs.
++pub struct Notes(pub PathBuf);
++impl Notes {
++    pub fn get(&self, k: &str) -> Option<String> { fs::read_to_string(&self.0).ok()?.lines().find_map(|l| Some(l.strip_prefix(k)?.strip_prefix('=')?.to_string())) }
++    pub fn set(&self, k: &str, v: &str) {
++        let mut s: String = fs::read_to_string(&self.0).unwrap_or_default().lines().filter(|l| !l.strip_prefix(k).is_some_and(|r| r.starts_with('='))).map(|l| format!("{l}\n")).collect();
++        s += &format!("{k}={v}\n");
++        if let Some(p) = self.0.parent() { let _ = fs::create_dir_all(p); }
++        let _ = fs::write(&self.0, s);
++    }
++}
++/// Deletes what is left of earlier updates and returns what could not go yet.
++pub fn sweep(list: &str) -> String { list.split('|').filter(|p| p.ends_with(OLD) && Path::new(p).exists() && fs::remove_file(p).is_err()).collect::<Vec<_>>().join("|") }
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use std::process::Command;
++    fn pack(d: &Path, files: &[(&str, &str)]) -> PathBuf {
++        let s = d.join("src"); let _ = fs::remove_dir_all(&s); fs::create_dir_all(&s).unwrap();
++        for (n, b) in files { let p = s.join(n); fs::create_dir_all(p.parent().unwrap()).unwrap(); fs::write(p, b.repeat(50)).unwrap(); }
++        let z = d.join("p.zip"); let _ = fs::remove_file(&z);
++        assert!(Command::new("zip").args(["-qr", z.to_str().unwrap(), "."]).current_dir(&s).status().unwrap().success());
++        z
++    }
++    fn room(n: &str) -> PathBuf { let d = std::env::temp_dir().join(format!("aditech-update-{n}-{}", std::process::id())); let _ = fs::remove_dir_all(&d); fs::create_dir_all(d.join("app")).unwrap(); d }
++    #[test]
++    fn versions() {
++        assert!(newer("2026.12.31.2", "2026.12.31") && newer("2027.1.1", "2026.12.31") && !newer("2026.12.31", "2026.12.31") && !newer("2026.9.9", "2026.10.1"));
++        let j = |zip: &str| format!(r#"{{"apps":[{{"id":"x","version":"1.2","zip":"{zip}","sha256":"{}","exe":"A.exe","page":"p"}}]}}"#, "A".repeat(64));
++        assert_eq!(find(&j("https://aditech-free.pages.dev/downloads/a.zip"), "x").unwrap().version, "1.2");
++        assert!(find(&j("https://aditech-free.pages.dev.evil.com/a.zip"), "x").is_none() && find(&j("http://aditech-free.pages.dev/a.zip"), "x").is_none());
++        assert!(find(&j("https://aditech-free.pages.dev/a.zip"), "y").is_none() && find("<html>", "x").is_none());
++    }
++    #[test]
++    fn whole_folder() {
++        let d = room("whole"); let a = d.join("app");
++        for (n, b) in [("ชื่อใหม่.exe", "old"), ("README.md", "Aditech old"), ("mine.txt", "mine"), ("x.dll", "old")] { fs::write(a.join(n), b).unwrap(); }
++        let z = pack(&d, &[("A.exe", "new"), ("README.md", "Aditech new"), ("x.dll", "new"), ("fonts/ก.ttf", "f")]);
++        let old = put(&z, "A.exe", &a.join("ชื่อใหม่.exe")).unwrap();
++        assert_eq!(fs::read_to_string(a.join("ชื่อใหม่.exe")).unwrap(), "new".repeat(50));
++        assert!(!a.join("A.exe").exists() && a.join("fonts/ก.ttf").exists() && fs::read_to_string(a.join("mine.txt")).unwrap() == "mine");
++        assert_eq!(old.len(), 3);
++        assert_eq!(sweep(&old.iter().map(|p| p.to_string_lossy().into_owned()).collect::<Vec<_>>().join("|")), "");
++        assert_eq!(fs::read_dir(&a).unwrap().count(), 5);
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn exe_alone_on_the_desktop() {
++        let d = room("alone"); let a = d.join("app");
++        fs::write(a.join("A.exe"), "old").unwrap(); fs::write(a.join("README.md"), "someone else's").unwrap();
++        put(&pack(&d, &[("A.exe", "new"), ("README.md", "Aditech"), ("fonts/f.ttf", "f")]), "A.exe", &a.join("A.exe")).unwrap();
++        assert!(!a.join("fonts").exists() && fs::read_to_string(a.join("README.md")).unwrap() == "someone else's");
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn nothing_changes_when_it_fails() {
++        let d = room("fail"); let a = d.join("app");
++        for (n, b) in [("A.exe", "old"), ("README.md", "Aditech old")] { fs::write(a.join(n), b).unwrap(); }
++        // a folder where a file has to go: the last step cannot be done
++        let z = pack(&d, &[("A.exe", "new"), ("README.md", "Aditech new"), ("z.dll", "new")]);
++        fs::create_dir(a.join(format!("z.dll.{FRESH}"))).unwrap();
++        assert!(put(&z, "A.exe", &a.join("A.exe")).is_err());
++        assert_eq!((fs::read_to_string(a.join("A.exe")).unwrap(), fs::read_to_string(a.join("README.md")).unwrap()), ("old".into(), "Aditech old".into()));
++        fs::remove_dir(a.join(format!("z.dll.{FRESH}"))).unwrap();
++        assert_eq!(fs::read_dir(&a).unwrap().count(), 2);
++        let mut b = fs::read(&z).unwrap(); let n = b.windows(5).position(|x| x == b"A.exe").unwrap() + 5 + le(&b, b.windows(5).position(|x| x == b"A.exe").unwrap() - 2, 2) as usize; b[n + 3] ^= 255; fs::write(&z, b).unwrap();
++        assert!(put(&z, "A.exe", &a.join("A.exe")).is_err() && fs::read_to_string(a.join("A.exe")).unwrap() == "old");
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn notes() {
++        let d = room("notes"); let n = Notes(d.join("a/update.txt"));
++        n.set("auto", "off"); n.set("last.x", "1"); n.set("auto", "on"); n.set("last.xy", "2");
++        assert_eq!((n.get("auto").as_deref(), n.get("last.x").as_deref(), n.get("last")), (Some("on"), Some("1"), None));
++        fs::remove_dir_all(d).unwrap();
++    }
++}
+diff --git a/crates/aditech-update/src/lib.rs b/crates/aditech-update/src/lib.rs
+new file mode 100644
+index 0000000..03975e3
+--- /dev/null
++++ b/crates/aditech-update/src/lib.rs
+@@ -0,0 +1,48 @@
++//! The update button of Aditech programs.
++//!
++//! `start` goes first in `main`: it finishes an update that was just made and, once a day, looks for a
++//! newer version without a word unless there is one. `open` is the button. Everything else happens in a
++//! small window of its own, so it works the same in every program: download, check the SHA-256 against
++//! versions.json, put the new files in place (the old ones come back if anything fails) and start again.
++//! The only thing sent is the request for versions.json and for the zip itself.
++
++pub mod core;
++mod text;
++#[cfg(windows)]
++mod net;
++#[cfg(windows)]
++mod win;
++
++#[derive(Clone, Copy, Debug)]
++pub struct App {
++    /// as in versions.json
++    pub id: &'static str,
++    pub name: &'static str,
++    pub version: &'static str,
++}
++static APP: std::sync::OnceLock<App> = std::sync::OnceLock::new();
++
++/// For programs that promise never to go online by themselves: call before `start`, and only the button looks for new versions.
++pub fn only_when_asked() { ASKED.store(true, std::sync::atomic::Ordering::Relaxed); }
++pub(crate) static ASKED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
++
++/// Call first thing in `main`.
++pub fn start(id: &'static str, name: &'static str, version: &'static str) {
++    if APP.set(App { id, name, version }).is_err() { return; }
++    #[cfg(windows)]
++    win::begin();
++}
++
++/// The update button was pressed.
++pub fn open() {
++    #[cfg(windows)]
++    win::open(true);
++}
++
++/// For programs with a language choice of their own: "th", "en", "zh-CN", ...
++pub fn language(code: &str) { text::fix(code); }
++
++/// Text for the button, in the language chosen in Aditech programs.
++pub fn label() -> &'static str { text::t(text::BUTTON) }
++#[cfg(windows)]
++pub(crate) fn app() -> App { *APP.get().unwrap_or(&App { id: "", name: "Aditech", version: "0" }) }
+diff --git a/crates/aditech-update/src/net.rs b/crates/aditech-update/src/net.rs
+new file mode 100644
+index 0000000..15e18c3
+--- /dev/null
++++ b/crates/aditech-update/src/net.rs
+@@ -0,0 +1,51 @@
++//! GET over HTTPS with WinHTTP (the proxy and certificates of Windows), and SHA-256.
++use std::ffi::c_void;
++use std::ptr::{null, null_mut};
++use windows_sys::Win32::Networking::WinHttp::*;
++use windows_sys::Win32::Security::Cryptography::*;
++
++struct H(*mut c_void);
++impl Drop for H { fn drop(&mut self) { if !self.0.is_null() { unsafe { WinHttpCloseHandle(self.0); } } } }
++pub fn wide(s: &str) -> Vec<u16> { s.encode_utf16().chain([0]).collect() }
++
++/// Hands the body over in pieces: `each(piece, total or 0)`; false stops.
++pub fn get(url: &str, each: &mut dyn FnMut(&[u8], u64) -> bool) -> Result<(), String> {
++    let (tls, rest) = if let Some(r) = url.strip_prefix("https://") { (true, r) } else { (false, url.strip_prefix("http://").ok_or("url")?) };
++    let (host, path) = rest.split_once('/').ok_or("url")?;
++    let (host, port) = match host.split_once(':') { Some((h, p)) => (h, p.parse().map_err(|_| "url")?), None => (host, if tls { 443 } else { 80 }) };
++    let e = |w: &str| format!("{w} {}", std::io::Error::last_os_error().raw_os_error().unwrap_or(0));
++    // SAFETY: every text ends with 0 and lives through its call; handles are closed by H in the right order
++    unsafe {
++        let mut s = H(WinHttpOpen(wide("Aditech-Update/1").as_ptr(), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, null(), null(), 0));
++        if s.0.is_null() { s = H(WinHttpOpen(wide("Aditech-Update/1").as_ptr(), WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, null(), null(), 0)); }
++        if s.0.is_null() { return Err(e("open")); }
++        WinHttpSetTimeouts(s.0, 15_000, 15_000, 30_000, 30_000);
++        let c = H(WinHttpConnect(s.0, wide(host).as_ptr(), port, 0));
++        if c.0.is_null() { return Err(e("connect")); }
++        let r = H(WinHttpOpenRequest(c.0, wide("GET").as_ptr(), wide(&format!("/{path}")).as_ptr(), null(), null(), null(), WINHTTP_FLAG_REFRESH | if tls { WINHTTP_FLAG_SECURE } else { 0 }));
++        if r.0.is_null() || WinHttpSendRequest(r.0, null(), 0, null(), 0, 0, 0) == 0 || WinHttpReceiveResponse(r.0, null_mut()) == 0 { return Err(e("send")); }
++        let num = |q: u32| { let (mut v, mut n) = (0u32, 4u32); if WinHttpQueryHeaders(r.0, q | WINHTTP_QUERY_FLAG_NUMBER, null(), &mut v as *mut u32 as _, &mut n, null_mut()) == 0 { 0 } else { v as u64 } };
++        let code = num(WINHTTP_QUERY_STATUS_CODE);
++        if code != 200 { return Err(format!("HTTP {code}")); }
++        let total = num(WINHTTP_QUERY_CONTENT_LENGTH);
++        let (mut b, mut have) = (vec![0u8; 1 << 16], 0u64);
++        loop {
++            let mut n = 0;
++            if WinHttpReadData(r.0, b.as_mut_ptr() as _, b.len() as u32, &mut n) == 0 { return Err(e("read")); }
++            if n == 0 { break; }
++            have += n as u64;
++            if !each(&b[..n as usize], total) { return Err("stopped".into()); }
++        }
++        if total > 0 && have != total { return Err("connection closed".into()); }
++    }
++    Ok(())
++}
++
++/// SHA-256 of what is fed, by Windows itself.
++pub struct Sha(BCRYPT_HASH_HANDLE, bool);
++impl Sha {
++    pub fn new() -> Sha { let mut h: BCRYPT_HASH_HANDLE = null_mut(); let ok = unsafe { BCryptCreateHash(BCRYPT_SHA256_ALG_HANDLE, &mut h, null_mut(), 0, null(), 0, 0) } == 0; Sha(h, ok) }
++    pub fn add(&mut self, b: &[u8]) { self.1 &= unsafe { BCryptHashData(self.0, b.as_ptr(), b.len() as u32, 0) } == 0; }
++    pub fn end(mut self) -> Option<String> { let mut o = [0u8; 32]; self.1 &= unsafe { BCryptFinishHash(self.0, o.as_mut_ptr(), 32, 0) } == 0; self.1.then(|| o.iter().map(|x| format!("{x:02x}")).collect()) }
++}
++impl Drop for Sha { fn drop(&mut self) { if !self.0.is_null() { unsafe { BCryptDestroyHash(self.0); } } } }
+diff --git a/crates/aditech-update/src/text.rs b/crates/aditech-update/src/text.rs
+new file mode 100644
+index 0000000..fdf82d1
+--- /dev/null
++++ b/crates/aditech-update/src/text.rs
+@@ -0,0 +1,49 @@
++//! Texts in 12 languages: th en zh ja ko vi id es pt fr de ru.
++use std::sync::atomic::{AtomicUsize, Ordering::Relaxed};
++pub type T = [&'static str; 12];
++const CODES: [&str; 12] = ["th", "en", "zh", "ja", "ko", "vi", "id", "es", "pt", "fr", "de", "ru"];
++static FIXED: AtomicUsize = AtomicUsize::new(99);
++
++/// For programs with a language menu of their own ("th", "en-US", ...).
++pub fn fix(code: &str) { if let Some(i) = CODES.iter().position(|c| code.to_lowercase().starts_with(c)) { FIXED.store(i, Relaxed); } }
++pub fn t(x: T) -> &'static str { x[now()] }
++pub fn f(x: T, a: &str) -> String { t(x).replace("{0}", a) }
++pub fn thai() -> bool { now() == 0 }
++fn now() -> usize {
++    let i = FIXED.load(Relaxed);
++    if i < 12 { return i; }
++    let of = |c: String| CODES.iter().position(|x| *x == c.trim());
++    std::env::var("ADITECH_LANG").ok().and_then(of).or_else(|| chosen().and_then(of)).unwrap_or_else(system)
++}
++fn chosen() -> Option<String> { std::fs::read_to_string(crate::text::home()?.join("language.txt")).ok() }
++pub fn home() -> Option<std::path::PathBuf> { Some(std::path::PathBuf::from(std::env::var_os("APPDATA").or_else(|| std::env::var_os("XDG_CONFIG_HOME"))?).join("Aditech")) }
++#[cfg(windows)]
++fn system() -> usize {
++    match unsafe { windows_sys::Win32::Globalization::GetUserDefaultUILanguage() } & 0x3ff { 0x1e => 0, 0x04 => 2, 0x11 => 3, 0x12 => 4, 0x2a => 5, 0x21 | 0x3e => 6, 0x0a => 7, 0x16 => 8, 0x0c => 9, 0x07 => 10, 0x19 | 0x22 | 0x23 => 11, _ => 1 }
++}
++#[cfg(not(windows))]
++fn system() -> usize { 1 }
++
++pub const BUTTON: T = ["อัปเดต", "Update", "更新", "更新", "업데이트", "Cập nhật", "Perbarui", "Actualizar", "Atualizar", "Mettre à jour", "Aktualisieren", "Обновить"];
++pub const ASKING: T = ["กำลังดูว่ามีรุ่นใหม่ไหม", "Looking for a new version", "正在检查新版本", "新しいバージョンを確認中", "새 버전을 확인하는 중", "Đang xem có bản mới không", "Memeriksa versi baru", "Buscando una versión nueva", "Procurando uma versão nova", "Recherche d’une nouvelle version", "Suche nach einer neuen Version", "Проверяем, есть ли новая версия"];
++pub const LATEST: T = ["เป็นรุ่นล่าสุดแล้ว", "You have the latest version", "已是最新版本", "最新バージョンです", "최신 버전입니다", "Đang dùng bản mới nhất", "Sudah versi terbaru", "Tienes la última versión", "Você tem a versão mais recente", "Vous avez la dernière version", "Sie haben die neueste Version", "У вас последняя версия"];
++pub const FOUND: T = ["มีรุ่นใหม่ {0}", "Version {0} is available", "有新版本 {0}", "新しいバージョン {0} があります", "새 버전 {0}이(가) 있습니다", "Có bản mới {0}", "Ada versi baru {0}", "Hay una versión nueva: {0}", "Há uma versão nova: {0}", "La version {0} est disponible", "Version {0} ist verfügbar", "Доступна версия {0}"];
++pub const YOURS: T = ["ที่ใช้อยู่คือรุ่น {0} งานและการตั้งค่ายังอยู่ครบ", "You are using {0}. Your work and settings stay", "当前版本 {0}，您的文件和设置都会保留", "現在は {0} です。ファイルと設定はそのまま残ります", "현재 버전은 {0}입니다. 작업과 설정은 그대로 남습니다", "Bạn đang dùng {0}. Tệp và cài đặt vẫn giữ nguyên", "Anda memakai {0}. Pekerjaan dan pengaturan tetap ada", "Usas la {0}. Tu trabajo y tus ajustes se conservan", "Você usa a {0}. Seu trabalho e as configurações ficam", "Vous utilisez la {0}. Vos fichiers et réglages sont conservés", "Sie nutzen {0}. Ihre Arbeit und Einstellungen bleiben", "У вас {0}. Файлы и настройки сохранятся"];
++pub const NOW: T = ["รุ่น {0}", "Version {0}", "版本 {0}", "バージョン {0}", "버전 {0}", "Phiên bản {0}", "Versi {0}", "Versión {0}", "Versão {0}", "Version {0}", "Version {0}", "Версия {0}"];
++pub const DO: T = ["อัปเดตเลย", "Update now", "立即更新", "今すぐ更新", "지금 업데이트", "Cập nhật ngay", "Perbarui sekarang", "Actualizar ahora", "Atualizar agora", "Mettre à jour", "Jetzt aktualisieren", "Обновить"];
++pub const LATER: T = ["ไว้ทีหลัง", "Later", "以后再说", "あとで", "나중에", "Để sau", "Nanti", "Más tarde", "Depois", "Plus tard", "Später", "Позже"];
++pub const CLOSE: T = ["ปิด", "Close", "关闭", "閉じる", "닫기", "Đóng", "Tutup", "Cerrar", "Fechar", "Fermer", "Schließen", "Закрыть"];
++pub const STOP: T = ["ยกเลิก", "Cancel", "取消", "キャンセル", "취소", "Hủy", "Batal", "Cancelar", "Cancelar", "Annuler", "Abbrechen", "Отмена"];
++pub const LOADING: T = ["กำลังดาวน์โหลดรุ่น {0}", "Downloading version {0}", "正在下载版本 {0}", "バージョン {0} をダウンロード中", "버전 {0} 내려받는 중", "Đang tải bản {0}", "Mengunduh versi {0}", "Descargando la versión {0}", "Baixando a versão {0}", "Téléchargement de la version {0}", "Version {0} wird geladen", "Загружается версия {0}"];
++pub const PUTTING: T = ["กำลังตรวจไฟล์และเปลี่ยนเป็นรุ่นใหม่", "Checking the files and putting them in place", "正在核对并替换文件", "ファイルを確認して入れ替えています", "파일을 확인하고 바꾸는 중", "Đang kiểm tra và thay tệp", "Memeriksa dan mengganti file", "Comprobando y cambiando los archivos", "Conferindo e trocando os arquivos", "Vérification et remplacement des fichiers", "Dateien werden geprüft und ersetzt", "Проверяем и заменяем файлы"];
++pub const DONE: T = ["อัปเดตเสร็จแล้ว", "Updated", "更新完成", "更新しました", "업데이트했습니다", "Đã cập nhật", "Selesai diperbarui", "Actualizado", "Atualizado", "Mise à jour terminée", "Aktualisiert", "Обновлено"];
++pub const REOPEN: T = ["เปิดโปรแกรมใหม่เพื่อใช้รุ่น {0} ถ้ามีงานค้างอยู่ ให้บันทึกก่อน", "Restart the program to use version {0}. Save your work first if you have any open", "重新启动程序即可使用版本 {0}。如有未完成的工作，请先保存", "再起動するとバージョン {0} になります。作業中のものは先に保存してください", "프로그램을 다시 열면 버전 {0}을(를) 씁니다. 작업 중이면 먼저 저장하세요", "Mở lại chương trình để dùng bản {0}. Hãy lưu việc đang làm trước", "Buka ulang program untuk memakai versi {0}. Simpan dulu pekerjaan Anda", "Reinicia el programa para usar la versión {0}. Guarda antes tu trabajo", "Reabra o programa para usar a versão {0}. Salve seu trabalho antes", "Redémarrez le programme pour utiliser la version {0}. Enregistrez d’abord votre travail", "Starten Sie das Programm neu, um Version {0} zu nutzen. Offene Arbeit bitte vorher speichern", "Перезапустите программу, чтобы работать в версии {0}. Сначала сохраните работу"];
++pub const RESTART: T = ["เปิดใหม่ตอนนี้", "Restart now", "立即重启", "今すぐ再起動", "지금 다시 열기", "Mở lại ngay", "Buka ulang", "Reiniciar ahora", "Reabrir agora", "Redémarrer", "Jetzt neu starten", "Перезапустить"];
++pub const NONET: T = ["ต่อเว็บ Aditech ไม่ได้", "Could not reach the Aditech website", "无法连接 Aditech 网站", "Aditech のサイトに接続できません", "Aditech 웹사이트에 연결할 수 없습니다", "Không kết nối được trang Aditech", "Situs Aditech tidak bisa dihubungi", "No se pudo conectar con el sitio de Aditech", "Não foi possível acessar o site da Aditech", "Site Aditech injoignable", "Aditech-Website nicht erreichbar", "Не удалось связаться с сайтом Aditech"];
++pub const NETWHY: T = ["ตรวจอินเทอร์เน็ตแล้วลองใหม่", "Check the internet connection and try again", "请检查网络后重试", "インターネット接続を確認して、もう一度お試しください", "인터넷 연결을 확인하고 다시 시도하세요", "Kiểm tra mạng rồi thử lại", "Periksa internet lalu coba lagi", "Revisa la conexión e inténtalo de nuevo", "Verifique a internet e tente de novo", "Vérifiez la connexion et réessayez", "Internetverbindung prüfen und erneut versuchen", "Проверьте интернет и попробуйте снова"];
++pub const FAILED: T = ["อัปเดตไม่สำเร็จ", "The update did not work", "更新失败", "更新できませんでした", "업데이트하지 못했습니다", "Cập nhật không thành công", "Pembaruan gagal", "No se pudo actualizar", "Não foi possível atualizar", "La mise à jour a échoué", "Update fehlgeschlagen", "Не удалось обновить"];
++pub const BADFILE: T = ["ไฟล์ที่โหลดมาไม่ตรงกับบนเว็บ จึงไม่ได้ติดตั้ง รุ่นเดิมยังใช้ได้", "The download does not match the website, so it was not installed. Your version still works", "下载的文件与网站不符，未安装。原版本仍可使用", "ダウンロードしたファイルがサイトのものと違うため、入れませんでした。今のバージョンはそのまま使えます", "내려받은 파일이 웹사이트와 달라 설치하지 않았습니다. 기존 버전은 그대로 쓸 수 있습니다", "Tệp tải về không khớp với trang web nên không cài. Bản cũ vẫn dùng được", "File unduhan tidak cocok dengan situs, jadi tidak dipasang. Versi lama tetap bisa dipakai", "La descarga no coincide con la del sitio y no se instaló. Tu versión sigue funcionando", "O arquivo não confere com o do site e não foi instalado. Sua versão continua funcionando", "Le fichier ne correspond pas à celui du site et n’a pas été installé. Votre version fonctionne toujours", "Der Download stimmt nicht mit der Website überein und wurde nicht installiert. Ihre Version läuft weiter", "Файл отличается от файла на сайте и не установлен. Текущая версия работает"];
++pub const NOWRITE: T = ["เขียนไฟล์ในโฟลเดอร์ของโปรแกรมไม่ได้ รุ่นเดิมยังใช้ได้ โหลดรุ่นใหม่จากหน้าเว็บแทนได้", "The program’s folder cannot be written to. Your version still works, and you can get the new one from the website", "无法写入程序所在的文件夹。原版本仍可使用，也可从网站下载新版本", "プログラムのフォルダーに書き込めません。今のバージョンは使えます。新しいものはサイトから入手できます", "프로그램 폴더에 쓸 수 없습니다. 기존 버전은 그대로 쓸 수 있고, 새 버전은 웹사이트에서 받을 수 있습니다", "Không ghi được vào thư mục chương trình. Bản cũ vẫn dùng được, có thể tải bản mới từ trang web", "Folder program tidak bisa ditulis. Versi lama tetap bisa dipakai, versi baru ada di situs", "No se puede escribir en la carpeta del programa. Tu versión sigue funcionando y la nueva está en el sitio", "Não dá para gravar na pasta do programa. Sua versão continua funcionando e a nova está no site", "Le dossier du programme est protégé. Votre version fonctionne toujours, la nouvelle est sur le site", "Der Programmordner ist schreibgeschützt. Ihre Version läuft weiter, die neue gibt es auf der Website", "В папку программы нельзя записать. Текущая версия работает, новую можно взять на сайте"];
++pub const RETRY: T = ["ลองใหม่", "Try again", "重试", "再試行", "다시 시도", "Thử lại", "Coba lagi", "Reintentar", "Tentar de novo", "Réessayer", "Erneut versuchen", "Повторить"];
++pub const WEB: T = ["เปิดหน้าเว็บ", "Open website", "打开网站", "サイトを開く", "웹사이트 열기", "Mở trang web", "Buka situs", "Abrir sitio web", "Abrir site", "Ouvrir le site", "Website öffnen", "Открыть сайт"];
++pub const AUTO: T = ["ดูรุ่นใหม่ให้เองวันละครั้ง (ทุกโปรแกรม Aditech)", "Look for new versions once a day (all Aditech programs)", "每天自动检查一次新版本（所有 Aditech 程序）", "1 日 1 回、新しいバージョンを自動で確認（全 Aditech プログラム）", "하루 한 번 새 버전 확인 (모든 Aditech 프로그램)", "Tự xem bản mới mỗi ngày một lần (mọi chương trình Aditech)", "Periksa versi baru sekali sehari (semua program Aditech)", "Buscar versiones nuevas una vez al día (todos los programas Aditech)", "Procurar versões novas uma vez por dia (todos os programas Aditech)", "Chercher une nouvelle version chaque jour (tous les programmes Aditech)", "Täglich nach neuen Versionen suchen (alle Aditech-Programme)", "Проверять обновления раз в день (все программы Aditech)"];
+diff --git a/crates/aditech-update/src/win.rs b/crates/aditech-update/src/win.rs
+new file mode 100644
+index 0000000..d2fbd0d
+--- /dev/null
++++ b/crates/aditech-update/src/win.rs
+@@ -0,0 +1,358 @@
++//! The update window and the work behind it. The window has a thread of its own and is drawn with GDI, so it
++//! does not depend on how the program draws itself.
++use crate::{app, core, core::New, net, text, text::*};
++use std::path::PathBuf;
++use std::ptr::{null, null_mut};
++use std::sync::atomic::{AtomicBool, AtomicIsize, AtomicU64, Ordering::Relaxed};
++use std::sync::Mutex;
++use std::time::{Duration, Instant, SystemTime};
++use windows_sys::Win32::Foundation::*;
++use windows_sys::Win32::Graphics::Gdi::*;
++use windows_sys::Win32::System::LibraryLoader::GetModuleHandleW;
++use windows_sys::Win32::System::Threading::*;
++use windows_sys::Win32::UI::HiDpi::*;
++use windows_sys::Win32::UI::Input::KeyboardAndMouse::{TrackMouseEvent, TME_LEAVE, TRACKMOUSEEVENT, VK_ESCAPE, VK_RETURN};
++use windows_sys::Win32::UI::Shell::*;
++use windows_sys::Win32::UI::WindowsAndMessaging::*;
++
++const WAIT: &str = "ADITECH_UPDATE_WAIT";
++
++static WINDOW: AtomicIsize = AtomicIsize::new(0);
++static STOPPED: AtomicBool = AtomicBool::new(false);
++static HAVE: AtomicU64 = AtomicU64::new(0);
++static ALL: AtomicU64 = AtomicU64::new(0);
++
++#[derive(Clone, PartialEq)]
++enum Step { Asking, Latest, Found(New), Loading(New), Putting, Done(New), NoNet, Failed(&'static str, String) }
++static STEP: Mutex<Step> = Mutex::new(Step::Asking);
++fn step() -> Step { STEP.lock().unwrap_or_else(|e| e.into_inner()).clone() }
++fn set(s: Step) {
++    *STEP.lock().unwrap_or_else(|e| e.into_inner()) = s;
++    let w = WINDOW.load(Relaxed);
++    if w != 0 { unsafe { InvalidateRect(w as HWND, null(), 0); } }
++}
++
++fn notes() -> core::Notes { core::Notes(text::home().unwrap_or_default().join("update.txt")) }
++fn now() -> u64 { SystemTime::now().duration_since(SystemTime::UNIX_EPOCH).map_or(0, |d| d.as_secs()) }
++fn auto() -> bool { notes().get("auto").as_deref() != Some("off") }
++
++pub fn begin() {
++    if let Some(p) = std::env::var(WAIT).ok().and_then(|p| p.parse::<u32>().ok()) {
++        std::env::remove_var(WAIT);
++        // started by the old version: go on when it has closed, or not at all if the user kept it open
++        unsafe {
++            let h = OpenProcess(PROCESS_SYNCHRONIZE, 0, p);
++            if !h.is_null() { let r = WaitForSingleObject(h, 30 * 60_000); CloseHandle(h); if r != WAIT_OBJECT_0 { std::process::exit(0); } }
++        }
++    }
++    let _ = std::thread::Builder::new().name("aditech-update".into()).spawn(|| {
++        std::thread::sleep(Duration::from_secs(4));
++        let n = notes();
++        if let Some(old) = n.get("old") { if !old.is_empty() { n.set("old", &core::sweep(&old)); } }
++        let key = format!("asked.{}", app().id);
++        let asked = n.get(&key).and_then(|x| x.parse().ok()).unwrap_or(0u64);
++        if crate::ASKED.load(Relaxed) || !auto() || now().saturating_sub(asked) < 20 * 3600 { return; }
++        n.set(&key, &now().to_string());
++        let Ok(Some(new)) = ask() else { return };
++        // "later" is taken at its word for a week
++        let said = n.get(&format!("later.{}", app().id)).unwrap_or_default();
++        if said.split_once(' ').is_some_and(|(v, at)| v == new.version && now().saturating_sub(at.parse().unwrap_or(0)) < 7 * 86400) { return; }
++        // not over a game, a film or a talk
++        while busy() { std::thread::sleep(Duration::from_secs(60)); }
++        if WINDOW.load(Relaxed) == 0 { set(Step::Found(new)); open(false); }
++    });
++}
++fn busy() -> bool { let mut s = 0; unsafe { SHQueryUserNotificationState(&mut s) == 0 && matches!(s, QUNS_BUSY | QUNS_RUNNING_D3D_FULL_SCREEN | QUNS_PRESENTATION_MODE) } }
++
++/// Is there something newer?
++fn ask() -> Result<Option<New>, String> {
++    let mut b = vec![];
++    net::get(core::LIST, &mut |x, _| { b.extend_from_slice(x); b.len() < 4 << 20 })?;
++    Ok(core::find(&String::from_utf8_lossy(&b), app().id).filter(|n| core::newer(&n.version, app().version)))
++}
++fn look() {
++    set(Step::Asking);
++    std::thread::spawn(|| set(match ask() { Ok(Some(n)) => Step::Found(n), Ok(None) => { notes().set(&format!("asked.{}", app().id), &now().to_string()); Step::Latest } Err(_) => Step::NoNet }));
++}
++fn fetch(n: New) {
++    STOPPED.store(false, Relaxed); HAVE.store(0, Relaxed); ALL.store(0, Relaxed);
++    set(Step::Loading(n.clone()));
++    std::thread::spawn(move || {
++        let zip = std::env::temp_dir().join(format!("aditech-update-{}-{}.zip", app().id, std::process::id()));
++        let r = work(&n, &zip);
++        let _ = std::fs::remove_file(&zip);
++        set(match r { Ok(()) => Step::Done(n), Err(_) if STOPPED.load(Relaxed) => Step::Found(n), Err(s) => s });
++    });
++}
++fn work(n: &New, zip: &PathBuf) -> Result<(), Step> {
++    use std::io::Write;
++    let disk = |e: std::io::Error| Step::Failed(t(NOWRITE), e.to_string());
++    let exe = std::env::current_exe().map_err(disk)?;
++    // better to know before a long download
++    let probe = exe.with_extension("aditech-new");
++    std::fs::write(&probe, b"").map_err(disk)?;
++    let _ = std::fs::remove_file(&probe);
++    let mut f = std::fs::File::create(zip).map_err(disk)?;
++    let (mut sha, mut full, mut seen) = (net::Sha::new(), None, Instant::now());
++    net::get(&n.zip, &mut |b, all| {
++        if let Err(e) = f.write_all(b) { full = Some(e); return false; }
++        sha.add(b);
++        ALL.store(all, Relaxed); HAVE.fetch_add(b.len() as u64, Relaxed);
++        if seen.elapsed() > Duration::from_millis(80) { seen = Instant::now(); let w = WINDOW.load(Relaxed); if w != 0 { unsafe { InvalidateRect(w as HWND, null(), 0); } } }
++        !STOPPED.load(Relaxed)
++    }).map_err(|_| Step::NoNet)?;
++    if let Some(e) = full { return Err(disk(e)); }
++    drop(f);
++    set(Step::Putting);
++    if sha.end().as_deref() != Some(&n.sha256) { return Err(Step::Failed(t(BADFILE), String::new())); }
++    let old = core::put(zip, &n.exe, &exe).map_err(|e| if e.kind() == std::io::ErrorKind::InvalidData { Step::Failed(t(BADFILE), e.to_string()) } else { disk(e) })?;
++    let l = notes();
++    let mut all: Vec<String> = l.get("old").into_iter().filter(|x| !x.is_empty()).collect();
++    all.extend(old.iter().map(|p| p.to_string_lossy().into_owned()));
++    l.set("old", &all.join("|"));
++    Ok(())
++}
++
++/// Starts the new version, which waits, and asks this one to close as if the user had pressed X.
++fn restart() {
++    std::thread::spawn(|| {
++        let Ok(exe) = std::env::current_exe() else { return };
++        let me = std::process::id();
++        let mut c = std::process::Command::new(&exe);
++        if let Some(d) = exe.parent() { c.current_dir(d); }
++        if c.env(WAIT, me.to_string()).spawn().is_err() { return; }
++        for w in windows() { unsafe { PostMessageW(w, WM_CLOSE, 0, 0); } }
++        // a program that asks "save?" stays until it is answered; one that only hides next to the clock is ended here
++        let mut gone = 0;
++        for _ in 0..30 * 60 * 4 {
++            std::thread::sleep(Duration::from_millis(250));
++            gone = if windows().is_empty() { gone + 1 } else { 0 };
++            if gone > 12 { std::process::exit(0); }
++        }
++    });
++}
++/// The program's own visible windows.
++fn windows() -> Vec<HWND> {
++    unsafe extern "system" fn each(w: HWND, l: LPARAM) -> windows_sys::core::BOOL {
++        let mut p = 0;
++        GetWindowThreadProcessId(w, &mut p);
++        if p == GetCurrentProcessId() && IsWindowVisible(w) != 0 && w as isize != WINDOW.load(Relaxed) { (*(l as *mut Vec<HWND>)).push(w); }
++        1
++    }
++    let mut v: Vec<HWND> = vec![];
++    unsafe { EnumWindows(Some(each), &mut v as *mut _ as LPARAM); }
++    v
++}
++
++// ---- the window
++
++const W: i32 = 460;
++const H: i32 = 216;
++const BACK: u32 = rgb(16, 19, 31);
++const LINE: u32 = rgb(52, 60, 88);
++const INK: u32 = rgb(238, 241, 250);
++const DIM: u32 = rgb(160, 168, 192);
++const PINK: u32 = rgb(255, 46, 99);
++const CYAN: u32 = rgb(8, 217, 214);
++const fn rgb(r: u32, g: u32, b: u32) -> u32 { r | g << 8 | b << 16 }
++
++#[derive(Clone, Copy, PartialEq)]
++enum Do { Update, Later, Close, Stop, Restart, Retry, Web, Auto }
++static HOT: AtomicIsize = AtomicIsize::new(-1);
++
++pub fn open(asked: bool) {
++    let w = WINDOW.load(Relaxed);
++    if w != 0 { unsafe { ShowWindow(w as HWND, SW_SHOW); SetForegroundWindow(w as HWND); } return; }
++    if asked && !matches!(step(), Step::Done(_) | Step::Putting | Step::Loading(_)) { look(); }
++    let _ = std::thread::Builder::new().name("aditech-update-window".into()).spawn(move || unsafe { run(asked) });
++}
++
++unsafe fn run(asked: bool) {
++    SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
++    let class = net::wide("AditechUpdate");
++    let me = GetModuleHandleW(null());
++    let c = WNDCLASSW { style: CS_HREDRAW | CS_VREDRAW | CS_DROPSHADOW, lpfnWndProc: Some(proc), hInstance: me, hCursor: LoadCursorW(null_mut(), IDC_ARROW), lpszClassName: class.as_ptr(), ..std::mem::zeroed() };
++    RegisterClassW(&c);
++    let title = net::wide(&format!("{} - {}", app().name, t(BUTTON)));
++    let front = GetForegroundWindow();
++    let w = CreateWindowExW(WS_EX_TOPMOST | if asked { WS_EX_APPWINDOW } else { WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW }, class.as_ptr(), title.as_ptr(), WS_POPUP, 0, 0, 10, 10, null_mut(), null_mut(), me, null());
++    if w.is_null() { return; }
++    if WINDOW.compare_exchange(0, w as isize, Relaxed, Relaxed).is_err() { SetWindowLongPtrW(w, GWLP_WNDPROC, DefWindowProcW as *const () as isize); DestroyWindow(w); return; }
++    // in the middle of the program when asked for, in the corner when it comes by itself
++    let m = MonitorFromWindow(if front.is_null() { w } else { front }, MONITOR_DEFAULTTOPRIMARY);
++    let mut i: MONITORINFO = std::mem::zeroed();
++    i.cbSize = std::mem::size_of::<MONITORINFO>() as u32;
++    GetMonitorInfoW(m, &mut i);
++    SetWindowPos(w, null_mut(), i.rcWork.left, i.rcWork.top, 10, 10, SWP_NOZORDER | SWP_NOACTIVATE);
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let (cw, ch) = (k(W), k(H));
++    let (x, y) = if asked {
++        let mut r = i.rcWork;
++        if !front.is_null() { let mut p = 0; GetWindowThreadProcessId(front, &mut p); if p == GetCurrentProcessId() { GetWindowRect(front, &mut r); } }
++        ((r.left + r.right - cw) / 2, (r.top + r.bottom - ch) / 2)
++    } else { (i.rcWork.right - cw - k(16), i.rcWork.bottom - ch - k(16)) };
++    let (x, y) = (x.clamp(i.rcWork.left, (i.rcWork.right - cw).max(i.rcWork.left)), y.clamp(i.rcWork.top, (i.rcWork.bottom - ch).max(i.rcWork.top)));
++    SetWindowPos(w, null_mut(), x, y, cw, ch, SWP_NOZORDER | SWP_NOACTIVATE);
++    ShowWindow(w, if asked { SW_SHOW } else { SW_SHOWNOACTIVATE });
++    if asked { SetForegroundWindow(w); }
++    let mut m: MSG = std::mem::zeroed();
++    while GetMessageW(&mut m, null_mut(), 0, 0) > 0 { TranslateMessage(&m); DispatchMessageW(&m); }
++}
++
++fn buttons(s: &Step) -> Vec<(Do, &'static str)> {
++    match s {
++        Step::Asking => vec![(Do::Close, t(CLOSE))],
++        Step::Latest => vec![(Do::Close, t(CLOSE))],
++        Step::Found(_) => vec![(Do::Update, t(DO)), (Do::Later, t(LATER))],
++        Step::Loading(_) => vec![(Do::Stop, t(STOP))],
++        Step::Putting => vec![],
++        Step::Done(_) => vec![(Do::Restart, t(RESTART)), (Do::Close, t(LATER))],
++        Step::NoNet => vec![(Do::Retry, t(RETRY)), (Do::Close, t(CLOSE))],
++        Step::Failed(..) => vec![(Do::Web, t(WEB)), (Do::Close, t(CLOSE))],
++    }
++}
++fn act(w: HWND, d: Do) {
++    match (d, step()) {
++        (Do::Update, Step::Found(n)) => fetch(n),
++        (Do::Later, Step::Found(n)) => { notes().set(&format!("later.{}", app().id), &format!("{} {}", n.version, now())); unsafe { DestroyWindow(w); } }
++        (Do::Stop, _) => STOPPED.store(true, Relaxed),
++        (Do::Restart, _) => { restart(); unsafe { DestroyWindow(w); } }
++        (Do::Retry, _) => look(),
++        (Do::Web, _) => { unsafe { ShellExecuteW(null_mut(), net::wide("open").as_ptr(), net::wide("https://aditech-free.pages.dev/").as_ptr(), null(), null(), SW_SHOWNORMAL); DestroyWindow(w); } }
++        (Do::Auto, _) => { notes().set("auto", if auto() { "off" } else { "on" }); unsafe { InvalidateRect(w, null(), 0); } }
++        (Do::Close, s) if s != Step::Putting => unsafe { DestroyWindow(w); },
++        _ => {}
++    }
++}
++
++/// Places of what can be pressed, right to left with the main button at the right end.
++unsafe fn spots(w: HWND, dc: HDC) -> Vec<(Do, RECT, &'static str)> {
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let (mut x, mut out) = (k(W - 20), vec![]);
++    let f = font(k(15), true);
++    let was = SelectObject(dc, f as _);
++    for (d, s) in buttons(&step()) {
++        let (t, mut z) = (net::wide(s), std::mem::zeroed::<SIZE>());
++        GetTextExtentPoint32W(dc, t.as_ptr(), t.len() as i32 - 1, &mut z);
++        let wide = (z.cx + k(32)).max(k(92));
++        out.push((d, RECT { left: x - wide, top: k(128), right: x, bottom: k(162) }, s));
++        x -= wide + k(10);
++    }
++    SelectObject(dc, was); DeleteObject(f as _);
++    if !crate::ASKED.load(Relaxed) { out.push((Do::Auto, RECT { left: k(20), top: k(178), right: k(W - 20), bottom: k(204) }, t(AUTO))); }
++    out
++}
++unsafe fn font(px: i32, bold: bool) -> HFONT {
++    CreateFontW(-px, 0, 0, 0, if bold { 600 } else { 400 }, 0, 0, 0, DEFAULT_CHARSET as u32, 0, 0, CLEARTYPE_QUALITY as u32, 0, net::wide(if text::thai() { "Leelawadee UI" } else { "Segoe UI" }).as_ptr())
++}
++unsafe fn write(dc: HDC, s: &str, mut r: RECT, px: i32, bold: bool, ink: u32, how: u32) {
++    let f = font(px, bold);
++    let was = SelectObject(dc, f as _);
++    SetTextColor(dc, ink);
++    let t = net::wide(s);
++    DrawTextW(dc, t.as_ptr(), -1, &mut r, how | DT_NOPREFIX | if how & DT_WORDBREAK == 0 { DT_NOCLIP } else { 0 });
++    SelectObject(dc, was); DeleteObject(f as _);
++}
++unsafe fn fill(dc: HDC, r: RECT, c: u32) { let b = CreateSolidBrush(c); FillRect(dc, &r, b); DeleteObject(b as _); }
++unsafe fn round(dc: HDC, r: RECT, c: u32, edge: u32, q: i32) {
++    let (b, p) = (CreateSolidBrush(c), CreatePen(PS_SOLID, 1, edge));
++    let (x, y) = (SelectObject(dc, b as _), SelectObject(dc, p as _));
++    RoundRect(dc, r.left, r.top, r.right, r.bottom, q, q);
++    SelectObject(dc, x); SelectObject(dc, y); DeleteObject(b as _); DeleteObject(p as _);
++}
++
++unsafe fn paint(w: HWND, dc: HDC, all: RECT) {
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let at = |l: i32, t: i32, r: i32, b: i32| RECT { left: k(l), top: k(t), right: k(r), bottom: k(b) };
++    SetBkMode(dc, TRANSPARENT as i32);
++    round(dc, all, BACK, LINE, 0);
++    fill(dc, at(0, 0, W, 3), PINK);
++    let a = app();
++    write(dc, a.name, at(20, 16, W - 50, 36), k(13), false, CYAN, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++    let s = step();
++    let (head, more) = match &s {
++        Step::Asking => (t(ASKING).to_string(), text::f(NOW, a.version)),
++        Step::Latest => (t(LATEST).to_string(), text::f(NOW, a.version)),
++        Step::Found(n) => (text::f(FOUND, &n.version), text::f(YOURS, a.version)),
++        Step::Loading(n) => (text::f(LOADING, &n.version), String::new()),
++        Step::Putting => (t(PUTTING).to_string(), String::new()),
++        Step::Done(n) => (t(DONE).to_string(), text::f(REOPEN, &n.version)),
++        Step::NoNet => (t(NONET).to_string(), t(NETWHY).to_string()),
++        Step::Failed(x, y) => (t(FAILED).to_string(), if y.is_empty() { x.to_string() } else { format!("{x} ({y})") }),
++    };
++    write(dc, &head, at(20, 38, W - 20, 68), k(20), true, INK, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++    write(dc, &more, at(20, 72, W - 20, 124), k(14), false, DIM, DT_WORDBREAK | DT_END_ELLIPSIS);
++    if let Step::Loading(_) | Step::Putting = s {
++        let (have, total) = (HAVE.load(Relaxed), ALL.load(Relaxed));
++        let bar = at(20, 82, W - 20, 90);
++        round(dc, bar, LINE, LINE, k(8));
++        if total > 0 { let full = bar.right - bar.left; let x = (full as u64 * have.min(total) / total) as i32; if x > k(8) { round(dc, RECT { right: bar.left + x, ..bar }, PINK, PINK, k(8)); } }
++        let mb = |x: u64| format!("{:.1}", x as f64 / 1048576.0);
++        if have > 0 { write(dc, &if total > 0 { format!("{} / {} MB", mb(have), mb(total)) } else { format!("{} MB", mb(have)) }, at(20, 96, W - 20, 118), k(13), false, DIM, DT_SINGLELINE | DT_VCENTER); }
++    }
++    for (i, (d, r, s)) in spots(w, dc).into_iter().enumerate() {
++        let hot = HOT.load(Relaxed) == i as isize;
++        if d == Do::Auto {
++            let b = RECT { left: r.left, top: r.top + k(5), right: r.left + k(16), bottom: r.top + k(21) };
++            let on = auto();
++            round(dc, b, if on { CYAN } else { BACK }, if on { CYAN } else { DIM }, k(4));
++            if on {
++                let p = CreatePen(PS_SOLID, k(2), BACK);
++                let was = SelectObject(dc, p as _);
++                MoveToEx(dc, b.left + k(4), b.top + k(8), null_mut()); LineTo(dc, b.left + k(7), b.top + k(11)); LineTo(dc, b.left + k(12), b.top + k(5));
++                SelectObject(dc, was); DeleteObject(p as _);
++            }
++            write(dc, s, RECT { left: r.left + k(24), ..r }, k(12), false, if hot { INK } else { DIM }, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++            continue;
++        }
++        let main = i == 0 && !matches!(d, Do::Close | Do::Stop);
++        round(dc, r, if main { if hot { rgb(255, 84, 128) } else { PINK } } else if hot { rgb(44, 51, 76) } else { rgb(30, 35, 54) }, if main { PINK } else { LINE }, k(8));
++        write(dc, s, r, k(15), true, if main { rgb(255, 255, 255) } else { INK }, DT_SINGLELINE | DT_VCENTER | DT_CENTER);
++    }
++}
++
++unsafe extern "system" fn proc(w: HWND, m: u32, a: WPARAM, l: LPARAM) -> LRESULT {
++    let hit = || {
++        let (x, y) = ((l & 0xffff) as i16 as i32, (l >> 16 & 0xffff) as i16 as i32);
++        let dc = GetDC(w);
++        let v = spots(w, dc);
++        ReleaseDC(w, dc);
++        v.iter().position(|(_, r, _)| x >= r.left && x < r.right && y >= r.top && y < r.bottom).map(|i| (i, v[i].0))
++    };
++    match m {
++        WM_PAINT => {
++            let mut p: PAINTSTRUCT = std::mem::zeroed();
++            let dc = BeginPaint(w, &mut p);
++            let mut r: RECT = std::mem::zeroed();
++            GetClientRect(w, &mut r);
++            let (mem, pic) = (CreateCompatibleDC(dc), CreateCompatibleBitmap(dc, r.right, r.bottom));
++            let was = SelectObject(mem, pic as _);
++            paint(w, mem, r);
++            BitBlt(dc, 0, 0, r.right, r.bottom, mem, 0, 0, SRCCOPY);
++            SelectObject(mem, was); DeleteObject(pic as _); DeleteDC(mem);
++            EndPaint(w, &p);
++            0
++        }
++        WM_ERASEBKGND => 1,
++        WM_MOUSEMOVE => {
++            let h = hit().map_or(-1, |h| h.0 as isize);
++            if HOT.swap(h, Relaxed) != h {
++                InvalidateRect(w, null(), 0);
++                TrackMouseEvent(&mut TRACKMOUSEEVENT { cbSize: std::mem::size_of::<TRACKMOUSEEVENT>() as u32, dwFlags: TME_LEAVE, hwndTrack: w, dwHoverTime: 0 });
++            }
++            SetCursor(LoadCursorW(null_mut(), if h >= 0 { IDC_HAND } else { IDC_ARROW }));
++            0
++        }
++        0x02A3 => { HOT.store(-1, Relaxed); InvalidateRect(w, null(), 0); 0 } // WM_MOUSELEAVE
++        WM_LBUTTONDOWN => { if hit().is_none() { SendMessageW(w, WM_NCLBUTTONDOWN, HTCAPTION as usize, 0); } 0 }
++        WM_LBUTTONUP => { if let Some((_, d)) = hit() { act(w, d); } 0 }
++        WM_KEYDOWN => {
++            let b = buttons(&step());
++            if a == VK_ESCAPE as usize { if !matches!(step(), Step::Loading(_) | Step::Putting) { DestroyWindow(w); } } else if a == VK_RETURN as usize { if let Some(x) = b.first() { act(w, x.0); } }
++            0
++        }
++        WM_CLOSE => { act(w, Do::Close); 0 }
++        WM_DESTROY => { WINDOW.store(0, Relaxed); HOT.store(-1, Relaxed); PostQuitMessage(0); 0 }
++        _ => DefWindowProcW(w, m, a, l),
++    }
++}
 diff --git a/crates/quick/Cargo.toml b/crates/quick/Cargo.toml
 new file mode 100644
 index 0000000..4243ed1

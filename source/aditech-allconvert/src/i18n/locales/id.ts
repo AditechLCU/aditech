@@ -14,6 +14,7 @@ const id: Dict = {
   "nav.history": "Riwayat Konversi",
   "nav.settings": "Pengaturan",
   "nav.soon": "segera",
+  "nav.update": "Perbarui",
   "sub.dashboard": "Letakkan file untuk mulai. Semua diproses di PC ini — tidak ada yang diunggah.",
   "sub.image": "Konversi, ubah ukuran, dan kompres gambar",
   "sub.document": "PDF dan dokumen kantor",

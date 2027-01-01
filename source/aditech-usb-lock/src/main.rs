@@ -454,6 +454,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("usb", "Aditech USB Lock", env!("ADITECH_VERSION"));
     i18n::init();
     if let Some(code) = run_cli() {
         std::process::exit(code);

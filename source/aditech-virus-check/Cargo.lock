@@ -127,9 +127,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "aditech-update"
+version = "1.0.0"
+dependencies = [
+ "miniz_oxide 0.8.9",
+ "serde_json",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "aditech-virus-check"
 version = "2026.12.31"
 dependencies = [
+ "aditech-update",
  "chrono",
  "eframe",
  "egui",

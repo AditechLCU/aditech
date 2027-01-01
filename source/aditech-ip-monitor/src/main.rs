@@ -219,7 +219,7 @@ impl App {
             });
 
             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
-                crate::i18n::picker(ui);
+                crate::i18n::picker_with(ui, 470.0);
                 if ui.add(accent_button(crate::i18n::t("＋  เพิ่มเครื่อง"))).clicked() {
                     self.editor = Some(Editor { id: None, name: String::new(), ip: String::new(), error: None, confirm_delete: false });
                 }
@@ -569,6 +569,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("monitor", "Aditech IP Monitor", env!("ADITECH_VERSION"));
     i18n::init();
     let use_glow = !(std::env::var(RENDERER_ENV).map(|v| v == "wgpu").unwrap_or(false) || std::env::args().any(|a| a == "--dx"));
 

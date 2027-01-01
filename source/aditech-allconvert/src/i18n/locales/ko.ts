@@ -14,6 +14,7 @@ const ko: Dict = {
   "nav.history": "변환 기록",
   "nav.settings": "설정",
   "nav.soon": "곧 제공",
+  "nav.update": "업데이트",
   "sub.dashboard": "파일을 끌어다 놓으면 시작합니다. 모든 작업은 이 PC에서 처리되며 업로드되지 않습니다.",
   "sub.image": "이미지 변환, 크기 조절, 압축",
   "sub.document": "PDF 및 오피스 문서",

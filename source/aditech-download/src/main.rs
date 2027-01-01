@@ -525,6 +525,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("dlm", "Aditech Download", env!("ADITECH_VERSION"));
     i18n::init();
     let second = std::env::var(RENDERER_ENV).is_ok_and(|v| v == "wgpu");
     let args: Vec<String> = std::env::args().skip(1).filter(|a| a != "--dx").collect();

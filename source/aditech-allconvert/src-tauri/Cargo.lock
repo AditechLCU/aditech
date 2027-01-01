@@ -23,6 +23,7 @@ name = "aditech-allconvert"
 version = "2026.12.30"
 dependencies = [
  "ab_glyph",
+ "aditech-update",
  "base64 0.23.1",
  "bcdec_rs",
  "bzip2",
@@ -74,6 +75,15 @@ dependencies = [
  "which",
  "windows-sys 0.101.0",
  "zip",
+]
+
+[[package]]
+name = "aditech-update"
+version = "1.0.0"
+dependencies = [
+ "miniz_oxide 0.8.9",
+ "serde_json",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]

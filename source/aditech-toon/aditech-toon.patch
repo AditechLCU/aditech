@@ -12,23 +12,23 @@ index d054efc..3b9276e 100644
  crates/flamedia L0  Animate's bitmap and sound payloads, shared by xfl and fla
  crates/doc      L1  Document model, easing, timeline evaluation, player, sample scene
 diff --git a/Cargo.lock b/Cargo.lock
-index e1e3b0c..2b927a4 100644
+index e1e3b0c..2c1bad6 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -110,6 +110,37 @@ dependencies = [
+@@ -110,6 +110,46 @@ dependencies = [
   "winit",
  ]
  
 +[[package]]
 +name = "aditech-thai"
-+version = "2026.12.31"
++version = "2027.1.1"
 +dependencies = [
 + "icu_segmenter",
 +]
 +
 +[[package]]
 +name = "aditech-toon-quick"
-+version = "2026.12.31"
++version = "2027.1.1"
 +dependencies = [
 + "anicraft-audio",
 + "anicraft-doc",
@@ -50,10 +50,19 @@ index e1e3b0c..2b927a4 100644
 + "tempfile",
 +]
 +
++[[package]]
++name = "aditech-update"
++version = "1.0.0"
++dependencies = [
++ "miniz_oxide 0.8.9",
++ "serde_json",
++ "windows-sys 0.61.2",
++]
++
  [[package]]
  name = "adler2"
  version = "2.0.1"
-@@ -138,6 +169,15 @@ dependencies = [
+@@ -138,6 +178,15 @@ dependencies = [
   "memchr",
  ]
  
@@ -69,33 +78,34 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "aligned-vec"
  version = "0.6.4"
-@@ -226,8 +266,10 @@ dependencies = [
+@@ -226,8 +275,11 @@ dependencies = [
  
  [[package]]
  name = "anicraft"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
 + "aditech-thai",
 + "aditech-toon-quick",
++ "aditech-update",
   "anicraft-audio",
   "anicraft-cli",
   "anicraft-doc",
-@@ -266,7 +308,7 @@ dependencies = [
+@@ -266,7 +318,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-actions"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "serde",
   "serde_json",
-@@ -274,14 +316,14 @@ dependencies = [
+@@ -274,14 +326,14 @@ dependencies = [
  
  [[package]]
  name = "anicraft-audio"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "craft-audio",
  ]
@@ -103,137 +113,137 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "anicraft-cli"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-engine",
-@@ -302,7 +344,7 @@ dependencies = [
+@@ -302,7 +354,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-doc"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-actions",
   "anicraft-audio",
-@@ -316,7 +358,7 @@ dependencies = [
+@@ -316,7 +368,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-engine"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-fla",
-@@ -348,7 +390,7 @@ dependencies = [
+@@ -348,7 +400,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-fla"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-flamedia",
-@@ -363,7 +405,7 @@ dependencies = [
+@@ -363,7 +415,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-flamedia"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "craft-audio",
   "miniz_oxide 0.8.9",
-@@ -372,7 +414,7 @@ dependencies = [
+@@ -372,7 +424,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-geom"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "i_overlay",
   "serde",
-@@ -381,7 +423,7 @@ dependencies = [
+@@ -381,7 +433,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-gpu"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-geom",
-@@ -397,7 +439,7 @@ dependencies = [
+@@ -397,7 +449,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-guide"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "craft-html",
   "pulldown-cmark",
-@@ -406,7 +448,7 @@ dependencies = [
+@@ -406,7 +458,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-lottie"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-geom",
-@@ -417,7 +459,7 @@ dependencies = [
+@@ -417,7 +469,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-plugins"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "serde",
   "serde_json",
-@@ -428,7 +470,7 @@ dependencies = [
+@@ -428,7 +480,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-render"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-geom",
-@@ -444,7 +486,7 @@ dependencies = [
+@@ -444,7 +496,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-svg"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-geom",
-@@ -456,7 +498,7 @@ dependencies = [
+@@ -456,7 +508,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-text"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-geom",
   "craft-font-catalog",
-@@ -468,7 +510,7 @@ dependencies = [
+@@ -468,7 +520,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-xfl"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "anicraft-doc",
   "anicraft-flamedia",
-@@ -485,7 +527,7 @@ dependencies = [
+@@ -485,7 +537,7 @@ dependencies = [
  
  [[package]]
  name = "anicraft-xml"
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  dependencies = [
   "craft-xfl",
   "craft-xml",
-@@ -552,6 +594,18 @@ dependencies = [
+@@ -552,6 +604,18 @@ dependencies = [
   "windows-sys 0.61.2",
  ]
  
@@ -252,7 +262,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "arboard"
  version = "3.7.0"
-@@ -568,11 +622,22 @@ dependencies = [
+@@ -568,11 +632,22 @@ dependencies = [
   "objc2-foundation 0.3.2",
   "parking_lot",
   "percent-encoding",
@@ -276,7 +286,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "arrayref"
  version = "0.3.9"
-@@ -594,6 +659,15 @@ version = "1.0.1"
+@@ -594,6 +669,15 @@ version = "1.0.1"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "175571dd1d178ced59193a6fc02dde1b972eb0bc56c892cde9beeceac5bf0f6b"
  
@@ -292,7 +302,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "ash"
  version = "0.38.0+1.3.281"
-@@ -783,6 +857,40 @@ version = "1.5.1"
+@@ -783,6 +867,40 @@ version = "1.5.1"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
  
@@ -333,7 +343,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "base64"
  version = "0.22.1"
-@@ -853,6 +961,15 @@ version = "2.13.2"
+@@ -853,6 +971,15 @@ version = "2.13.2"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
  
@@ -349,7 +359,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "block-buffer"
  version = "0.10.4"
-@@ -913,7 +1030,7 @@ dependencies = [
+@@ -913,7 +1040,7 @@ dependencies = [
   "boa_macros",
   "boa_string",
   "indexmap",
@@ -358,7 +368,7 @@ index e1e3b0c..2b927a4 100644
   "rustc-hash 2.1.3",
   "strum",
  ]
-@@ -947,14 +1064,14 @@ dependencies = [
+@@ -947,14 +1074,14 @@ dependencies = [
   "indexmap",
   "intrusive-collections",
   "itertools 0.15.0",
@@ -376,7 +386,7 @@ index e1e3b0c..2b927a4 100644
   "regress",
   "rustc-hash 2.1.3",
   "ryu-js",
-@@ -1024,7 +1141,7 @@ dependencies = [
+@@ -1024,7 +1151,7 @@ dependencies = [
   "boa_macros",
   "fast-float2",
   "icu_properties",
@@ -385,7 +395,7 @@ index e1e3b0c..2b927a4 100644
   "num-traits",
   "regress",
   "rustc-hash 2.1.3",
-@@ -1038,7 +1155,7 @@ checksum = "30bf86c2bcff5bf2547acbfc516c5d3108ca527cb131511d749bf6fbef762c0e"
+@@ -1038,7 +1165,7 @@ checksum = "30bf86c2bcff5bf2547acbfc516c5d3108ca527cb131511d749bf6fbef762c0e"
  dependencies = [
   "fast-float2",
   "itoa",
@@ -394,7 +404,7 @@ index e1e3b0c..2b927a4 100644
   "rustc-hash 2.1.3",
   "ryu-js",
   "static_assertions",
-@@ -1065,6 +1182,12 @@ dependencies = [
+@@ -1065,6 +1192,12 @@ dependencies = [
   "alloc-stdlib",
  ]
  
@@ -407,7 +417,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "bumpalo"
  version = "3.20.3"
-@@ -1211,7 +1334,7 @@ checksum = "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
+@@ -1211,7 +1344,7 @@ checksum = "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
  dependencies = [
   "cfg-if",
   "cpufeatures 0.3.1",
@@ -416,7 +426,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -2248,7 +2371,10 @@ name = "craft-video"
+@@ -2248,7 +2381,10 @@ name = "craft-video"
  version = "0.1.0"
  source = "git+https://github.com/storytold/craft-libs?rev=ab3f6a7693b1012044e97451f6c4ac07919c92d5#ab3f6a7693b1012044e97451f6c4ac07919c92d5"
  dependencies = [
@@ -427,7 +437,7 @@ index e1e3b0c..2b927a4 100644
   "thiserror 2.0.21",
  ]
  
-@@ -2518,7 +2644,7 @@ dependencies = [
+@@ -2518,7 +2654,7 @@ dependencies = [
   "libc",
   "option-ext",
   "redox_users",
@@ -436,7 +446,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -2951,7 +3077,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -2951,7 +3087,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
  dependencies = [
   "libc",
@@ -445,7 +455,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -3372,7 +3498,7 @@ dependencies = [
+@@ -3372,7 +3508,7 @@ dependencies = [
   "js-sys",
   "libc",
   "r-efi 6.0.0",
@@ -454,7 +464,7 @@ index e1e3b0c..2b927a4 100644
   "wasm-bindgen",
  ]
  
-@@ -3967,6 +4093,29 @@ dependencies = [
+@@ -3967,6 +4103,29 @@ dependencies = [
   "zerovec",
  ]
  
@@ -484,7 +494,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "icu_time"
  version = "2.3.0"
-@@ -4014,6 +4163,7 @@ dependencies = [
+@@ -4014,6 +4173,7 @@ dependencies = [
   "byteorder-lite",
   "color_quant",
   "gif",
@@ -492,7 +502,7 @@ index e1e3b0c..2b927a4 100644
   "moxcms",
   "num-traits",
   "png 0.18.1",
-@@ -4069,6 +4219,17 @@ dependencies = [
+@@ -4069,6 +4229,17 @@ dependencies = [
   "libc",
  ]
  
@@ -510,7 +520,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "intrusive-collections"
  version = "0.10.3"
-@@ -4099,6 +4260,15 @@ dependencies = [
+@@ -4099,6 +4270,15 @@ dependencies = [
   "either",
  ]
  
@@ -526,7 +536,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "itertools"
  version = "0.15.0"
-@@ -4283,6 +4453,16 @@ version = "0.2.191"
+@@ -4283,6 +4463,16 @@ version = "0.2.191"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
  
@@ -543,7 +553,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "libloading"
  version = "0.8.9"
-@@ -4432,6 +4612,16 @@ version = "0.6.0"
+@@ -4432,6 +4622,16 @@ version = "0.6.0"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b"
  
@@ -560,7 +570,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "memchr"
  version = "2.8.3"
-@@ -4628,6 +4818,12 @@ dependencies = [
+@@ -4628,6 +4828,12 @@ dependencies = [
   "jni-sys 0.3.1",
  ]
  
@@ -573,7 +583,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "nix"
  version = "0.31.3"
-@@ -4640,6 +4836,15 @@ dependencies = [
+@@ -4640,6 +4846,15 @@ dependencies = [
   "libc",
  ]
  
@@ -589,7 +599,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "nohash-hasher"
  version = "0.2.0"
-@@ -4665,6 +4870,12 @@ dependencies = [
+@@ -4665,6 +4880,12 @@ dependencies = [
   "memchr",
  ]
  
@@ -602,7 +612,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "notify"
  version = "9.0.0"
-@@ -4709,7 +4920,17 @@ version = "0.50.3"
+@@ -4709,7 +4930,17 @@ version = "0.50.3"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
  dependencies = [
@@ -621,7 +631,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -4758,6 +4979,17 @@ dependencies = [
+@@ -4758,6 +4989,17 @@ dependencies = [
   "num-traits",
  ]
  
@@ -639,7 +649,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "num-traits"
  version = "0.2.19"
-@@ -5384,7 +5616,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -5384,7 +5626,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "7d8fae84b431384b68627d0f9b3b1245fcf9f46f6c0e3dc902e9dce64edd1967"
  dependencies = [
   "libc",
@@ -648,7 +658,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -5416,6 +5648,18 @@ dependencies = [
+@@ -5416,6 +5658,18 @@ dependencies = [
   "windows-link",
  ]
  
@@ -667,7 +677,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "pastey"
  version = "0.2.3"
-@@ -5712,6 +5956,15 @@ version = "0.2.1"
+@@ -5712,6 +5966,15 @@ version = "0.2.1"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958"
  
@@ -683,7 +693,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "presser"
  version = "0.3.1"
-@@ -5741,6 +5994,19 @@ name = "profiling"
+@@ -5741,6 +6004,19 @@ name = "profiling"
  version = "1.0.18"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5"
@@ -703,7 +713,7 @@ index e1e3b0c..2b927a4 100644
  
  [[package]]
  name = "pulldown-cmark"
-@@ -5836,6 +6102,16 @@ version = "6.0.0"
+@@ -5836,6 +6112,16 @@ version = "6.0.0"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
  
@@ -720,7 +730,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "rand"
  version = "0.10.4"
-@@ -5844,7 +6120,26 @@ checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+@@ -5844,7 +6130,26 @@ checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
  dependencies = [
   "chacha20",
   "getrandom 0.4.3",
@@ -748,7 +758,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -5859,6 +6154,40 @@ version = "0.1.5"
+@@ -5859,6 +6164,40 @@ version = "0.1.5"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "ca45419789ae5a7899559e9512e58ca889e41f04f1f2445e9f4b290ceccd1d08"
  
@@ -789,7 +799,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "raw-window-handle"
  version = "0.6.2"
-@@ -6141,7 +6470,7 @@ dependencies = [
+@@ -6141,7 +6480,7 @@ dependencies = [
   "errno",
   "libc",
   "linux-raw-sys 0.12.1",
@@ -798,7 +808,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -6198,7 +6527,7 @@ dependencies = [
+@@ -6198,7 +6537,7 @@ dependencies = [
   "security-framework",
   "security-framework-sys",
   "webpki-root-certs",
@@ -807,7 +817,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -6434,6 +6763,12 @@ dependencies = [
+@@ -6434,6 +6773,12 @@ dependencies = [
   "simdutf8",
  ]
  
@@ -820,7 +830,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "simdutf8"
  version = "0.1.5"
-@@ -6954,7 +7289,7 @@ dependencies = [
+@@ -6954,7 +7299,7 @@ dependencies = [
   "getrandom 0.4.3",
   "once_cell",
   "rustix 1.1.6",
@@ -829,7 +839,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -7414,6 +7749,17 @@ dependencies = [
+@@ -7414,6 +7759,17 @@ dependencies = [
   "wasm-bindgen",
  ]
  
@@ -847,7 +857,7 @@ index e1e3b0c..2b927a4 100644
  [[package]]
  name = "vello_common"
  version = "0.2.0"
-@@ -8049,7 +8395,7 @@ version = "0.1.11"
+@@ -8049,7 +8405,7 @@ version = "0.1.11"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
  dependencies = [
@@ -856,7 +866,7 @@ index e1e3b0c..2b927a4 100644
  ]
  
  [[package]]
-@@ -8445,7 +8791,7 @@ dependencies = [
+@@ -8445,7 +8801,7 @@ dependencies = [
   "objc2-foundation 0.3.2",
   "percent-encoding",
   "pipewire",
@@ -865,7 +875,7 @@ index e1e3b0c..2b927a4 100644
   "scopeguard",
   "serde",
   "thiserror 2.0.21",
-@@ -8504,6 +8850,12 @@ version = "0.8.21"
+@@ -8504,6 +8860,12 @@ version = "0.8.21"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5"
  
@@ -879,7 +889,7 @@ index e1e3b0c..2b927a4 100644
  name = "yoke"
  version = "0.8.4"
 diff --git a/Cargo.toml b/Cargo.toml
-index f9182f0..98dd587 100644
+index f9182f0..4dc0f23 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
 @@ -6,7 +6,7 @@ default-members = [".", "crates/*"]
@@ -887,11 +897,19 @@ index f9182f0..98dd587 100644
  # 0.1.0 is the early alpha (release stage in src/app.rs, RELEASE_STAGE); see CHANGELOG.md
  # and docs/release.md.
 -version = "0.4.0"
-+version = "2026.12.31"
++version = "2027.1.1"
  edition = "2024"
  license = "MIT OR Apache-2.0"
  # An application, not a library: not published to crates.io.
-@@ -149,6 +149,8 @@ sys-locale = "0.3"
+@@ -132,6 +132,7 @@ name = "anicraft"
+ path = "src/main.rs"
+ 
+ [dependencies]
++aditech-update = { path = "crates/aditech-update" }
+ anicraft-geom.workspace = true
+ anicraft-doc.workspace = true
+ anicraft-render.workspace = true
+@@ -149,6 +150,8 @@ sys-locale = "0.3"
  [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
  # The user guide, bundled for Help › User Guide (ADR 0069). The web build serves it as pages instead.
  anicraft-guide.workspace = true
@@ -900,7 +918,7 @@ index f9182f0..98dd587 100644
  # The live control port and the tools it serves (ADR 0104): the same dispatcher as the
  # headless MCP server, so live and headless never drift.
  anicraft-cli = { path = "crates/cli" }
-@@ -274,3 +276,9 @@ opt-level = 3
+@@ -274,3 +277,9 @@ opt-level = 3
  # GhostBSD ships a PulseAudio server.
  [target.'cfg(target_os = "freebsd")'.dependencies]
  cpal = { git = "https://github.com/storytold/cpal", rev = "a75dc0d8110096ce65e925647a25bf90e7943047", optional = true, features = ["pulseaudio"] }
@@ -58079,6 +58097,773 @@ index 14e1361..3bc2206 100644
          })
      }
  
+diff --git a/crates/aditech-update/Cargo.toml b/crates/aditech-update/Cargo.toml
+new file mode 100644
+index 0000000..a588fd7
+--- /dev/null
++++ b/crates/aditech-update/Cargo.toml
+@@ -0,0 +1,15 @@
++[package]
++name = "aditech-update"
++version = "1.0.0"
++edition = "2021"
++license = "MIT"
++description = "The update button of Aditech programs"
++publish = false
++
++[dependencies]
++serde_json = "1"
++miniz_oxide = "0.8"
++
++[target.'cfg(windows)'.dependencies.windows-sys]
++version = "0.61"
++features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Networking_WinHttp", "Win32_Security_Cryptography", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_Globalization", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"]
+diff --git a/crates/aditech-update/src/core.rs b/crates/aditech-update/src/core.rs
+new file mode 100644
+index 0000000..e4d2168
+--- /dev/null
++++ b/crates/aditech-update/src/core.rs
+@@ -0,0 +1,210 @@
++//! The parts that need no Windows: reading versions.json and the zip, and changing files.
++use std::fs;
++use std::io::{Read, Seek, SeekFrom};
++use std::path::{Component, Path, PathBuf};
++
++/// Another address can be built in to try updates without the real website.
++pub const LIST: &str = match option_env!("ADITECH_UPDATE_URL") { Some(u) => u, None => "https://aditech-free.pages.dev/versions.json" };
++const HOSTS: [&str; 2] = ["https://aditech-free.pages.dev/", "https://github.com/AditechLCU/aditech/"];
++
++#[derive(Clone, Debug, PartialEq, Default)]
++pub struct New { pub version: String, pub zip: String, pub sha256: String, pub exe: String, pub page: String }
++
++/// The entry of one program; only addresses of the Aditech website and repository count.
++pub fn find(json: &str, id: &str) -> Option<New> {
++    let v: serde_json::Value = serde_json::from_str(json.trim_start_matches('\u{feff}')).ok()?;
++    let a = v.get("apps")?.as_array()?.iter().find(|a| a["id"] == id)?;
++    let g = |k: &str| a[k].as_str().unwrap_or("").to_string();
++    let n = New { version: g("version"), zip: g("zip"), sha256: g("sha256").to_lowercase(), exe: g("exe"), page: g("page") };
++    let test = option_env!("ADITECH_UPDATE_URL").and_then(|u| u.rsplit_once('/')).is_some_and(|b| n.zip.starts_with(b.0));
++    let ok = (test || HOSTS.iter().any(|h| n.zip.starts_with(h))) && n.sha256.len() == 64 && n.exe.to_lowercase().ends_with(".exe") && !n.exe.contains(['/', '\\']);
++    (ok && !n.version.is_empty()).then_some(n)
++}
++
++/// "2026.12.31.2" > "2026.12.31"; parts are numbers, a missing one is 0.
++pub fn newer(a: &str, b: &str) -> bool {
++    let p = |s: &str| { let mut v: Vec<u64> = s.trim().split('.').map(|x| x.parse().unwrap_or(0)).collect(); v.resize(6, 0); v };
++    p(a) > p(b)
++}
++
++struct Entry { name: String, packed: bool, len: u64, size: u64, at: u64, crc: u32 }
++fn bad(s: &str) -> std::io::Error { std::io::Error::new(std::io::ErrorKind::InvalidData, s) }
++fn le(b: &[u8], i: usize, n: usize) -> u64 { b[i..i + n].iter().rev().fold(0, |a, x| a << 8 | *x as u64) }
++
++fn entries(f: &mut fs::File) -> std::io::Result<Vec<Entry>> {
++    let end = f.seek(SeekFrom::End(0))?;
++    let tail = end.min(66_000);
++    f.seek(SeekFrom::Start(end - tail))?;
++    let mut b = vec![0; tail as usize];
++    f.read_exact(&mut b)?;
++    let e = (0..b.len().saturating_sub(21)).rev().find(|i| b[*i..].starts_with(b"PK\x05\x06")).ok_or_else(|| bad("zip"))?;
++    let (n, len, at) = (le(&b, e + 10, 2), le(&b, e + 12, 4), le(&b, e + 16, 4));
++    if at + len > end { return Err(bad("zip")); }
++    f.seek(SeekFrom::Start(at))?;
++    let mut c = vec![0; len as usize];
++    f.read_exact(&mut c)?;
++    let (mut i, mut out) = (0, vec![]);
++    for _ in 0..n {
++        if c.len() < i + 46 || !c[i..].starts_with(b"PK\x01\x02") { return Err(bad("zip")); }
++        let (nl, xl, cl) = (le(&c, i + 28, 2) as usize, le(&c, i + 30, 2) as usize, le(&c, i + 32, 2) as usize);
++        let name = String::from_utf8(c.get(i + 46..i + 46 + nl).ok_or_else(|| bad("zip"))?.to_vec()).map_err(|_| bad("zip name"))?.replace('\\', "/");
++        out.push(Entry { name, packed: le(&c, i + 10, 2) == 8, crc: le(&c, i + 16, 4) as u32, len: le(&c, i + 20, 4), size: le(&c, i + 24, 4), at: le(&c, i + 42, 4) });
++        i += 46 + nl + xl + cl;
++    }
++    Ok(out)
++}
++fn unpack(f: &mut fs::File, e: &Entry) -> std::io::Result<Vec<u8>> {
++    let mut h = [0; 30];
++    f.seek(SeekFrom::Start(e.at))?;
++    f.read_exact(&mut h)?;
++    f.seek(SeekFrom::Current((le(&h, 26, 2) + le(&h, 28, 2)) as i64))?;
++    let mut b = vec![0; e.len as usize];
++    f.read_exact(&mut b)?;
++    if e.packed { b = miniz_oxide::inflate::decompress_to_vec_with_limit(&b, e.size as usize).map_err(|_| bad("zip data"))?; }
++    if b.len() as u64 != e.size || crc(&b) != e.crc { return Err(bad("zip data")); }
++    Ok(b)
++}
++fn crc(b: &[u8]) -> u32 {
++    static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
++    let t = T.get_or_init(|| std::array::from_fn(|i| (0..8).fold(i as u32, |c, _| if c & 1 == 1 { 0xEDB8_8320 ^ (c >> 1) } else { c >> 1 })));
++    !b.iter().fold(!0, |c, x| t[(c as u8 ^ x) as usize] ^ (c >> 8))
++}
++
++pub const OLD: &str = "aditech-old";
++const FRESH: &str = "aditech-new";
++fn with(p: &Path, end: &str) -> PathBuf { let mut s = p.as_os_str().to_owned(); s.push("."); s.push(end); s.into() }
++
++/// Puts the files of the package next to the running program. The program's own file keeps the name the user
++/// gave it. If the exe was taken out of its folder, only the exe and its libraries are written, so nothing
++/// is strewn over the desktop. Returns the old files, which can go once the program has ended.
++pub fn put(zip: &Path, exe_in_zip: &str, exe: &Path) -> std::io::Result<Vec<PathBuf>> {
++    let dir = exe.parent().ok_or_else(|| bad("folder"))?;
++    let mut f = fs::File::open(zip)?;
++    let all = entries(&mut f)?;
++    let whole = fs::read(dir.join("README.md")).is_ok_and(|b| String::from_utf8_lossy(&b).contains("Aditech"));
++    let mut todo = vec![];
++    for e in &all {
++        if e.name.ends_with('/') { continue; }
++        let rel = Path::new(&e.name);
++        if e.name.contains(':') || !rel.components().all(|c| matches!(c, Component::Normal(_))) { return Err(bad("zip name")); }
++        if e.name.eq_ignore_ascii_case(exe_in_zip) { todo.push((e, exe.to_path_buf())); }
++        else if whole || e.name.to_lowercase().ends_with(".dll") { todo.push((e, dir.join(rel))); }
++    }
++    if !todo.iter().any(|t| t.1 == exe) { return Err(bad("no program in the package")); }
++    // write everything first, then change names, so a full disk or a broken package changes nothing
++    let mut fresh = vec![];
++    let wrote = (|| {
++        for (e, to) in &todo {
++            let b = unpack(&mut f, e)?;
++            if to != exe && fs::read(to).is_ok_and(|x| x == b) { continue; }
++            if let Some(p) = to.parent() { fs::create_dir_all(p)?; }
++            let n = with(to, FRESH);
++            fresh.push((n.clone(), to.clone()));
++            fs::write(&n, b)?;
++        }
++        Ok::<_, std::io::Error>(())
++    })();
++    let mut moved: Vec<(PathBuf, Option<PathBuf>)> = vec![];
++    let done = wrote.and_then(|_| {
++        for (n, to) in &fresh {
++            let old = if to.exists() { let o = free(to); fs::rename(to, &o)?; Some(o) } else { None };
++            moved.push((to.clone(), old));
++            fs::rename(n, to)?;
++        }
++        Ok(())
++    });
++    if let Err(e) = done {
++        for (n, _) in &fresh { let _ = fs::remove_file(n); }
++        for (to, old) in moved.iter().rev() {
++            let _ = fs::remove_file(to);
++            if let Some(o) = old { let _ = fs::rename(o, to); }
++        }
++        return Err(e);
++    }
++    Ok(moved.into_iter().filter_map(|m| m.1).collect())
++}
++/// A name for the old file; one from an earlier update may still be in use.
++fn free(p: &Path) -> PathBuf {
++    let first = with(p, OLD);
++    if !first.exists() || fs::remove_file(&first).is_ok() { return first; }
++    (2..).map(|i| with(p, &format!("{i}.{OLD}"))).find(|x| !x.exists()).unwrap()
++}
++
++/// `key=value` lines shared by all Aditech programs.
++pub struct Notes(pub PathBuf);
++impl Notes {
++    pub fn get(&self, k: &str) -> Option<String> { fs::read_to_string(&self.0).ok()?.lines().find_map(|l| Some(l.strip_prefix(k)?.strip_prefix('=')?.to_string())) }
++    pub fn set(&self, k: &str, v: &str) {
++        let mut s: String = fs::read_to_string(&self.0).unwrap_or_default().lines().filter(|l| !l.strip_prefix(k).is_some_and(|r| r.starts_with('='))).map(|l| format!("{l}\n")).collect();
++        s += &format!("{k}={v}\n");
++        if let Some(p) = self.0.parent() { let _ = fs::create_dir_all(p); }
++        let _ = fs::write(&self.0, s);
++    }
++}
++/// Deletes what is left of earlier updates and returns what could not go yet.
++pub fn sweep(list: &str) -> String { list.split('|').filter(|p| p.ends_with(OLD) && Path::new(p).exists() && fs::remove_file(p).is_err()).collect::<Vec<_>>().join("|") }
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use std::process::Command;
++    fn pack(d: &Path, files: &[(&str, &str)]) -> PathBuf {
++        let s = d.join("src"); let _ = fs::remove_dir_all(&s); fs::create_dir_all(&s).unwrap();
++        for (n, b) in files { let p = s.join(n); fs::create_dir_all(p.parent().unwrap()).unwrap(); fs::write(p, b.repeat(50)).unwrap(); }
++        let z = d.join("p.zip"); let _ = fs::remove_file(&z);
++        assert!(Command::new("zip").args(["-qr", z.to_str().unwrap(), "."]).current_dir(&s).status().unwrap().success());
++        z
++    }
++    fn room(n: &str) -> PathBuf { let d = std::env::temp_dir().join(format!("aditech-update-{n}-{}", std::process::id())); let _ = fs::remove_dir_all(&d); fs::create_dir_all(d.join("app")).unwrap(); d }
++    #[test]
++    fn versions() {
++        assert!(newer("2026.12.31.2", "2026.12.31") && newer("2027.1.1", "2026.12.31") && !newer("2026.12.31", "2026.12.31") && !newer("2026.9.9", "2026.10.1"));
++        let j = |zip: &str| format!(r#"{{"apps":[{{"id":"x","version":"1.2","zip":"{zip}","sha256":"{}","exe":"A.exe","page":"p"}}]}}"#, "A".repeat(64));
++        assert_eq!(find(&j("https://aditech-free.pages.dev/downloads/a.zip"), "x").unwrap().version, "1.2");
++        assert!(find(&j("https://aditech-free.pages.dev.evil.com/a.zip"), "x").is_none() && find(&j("http://aditech-free.pages.dev/a.zip"), "x").is_none());
++        assert!(find(&j("https://aditech-free.pages.dev/a.zip"), "y").is_none() && find("<html>", "x").is_none());
++    }
++    #[test]
++    fn whole_folder() {
++        let d = room("whole"); let a = d.join("app");
++        for (n, b) in [("ชื่อใหม่.exe", "old"), ("README.md", "Aditech old"), ("mine.txt", "mine"), ("x.dll", "old")] { fs::write(a.join(n), b).unwrap(); }
++        let z = pack(&d, &[("A.exe", "new"), ("README.md", "Aditech new"), ("x.dll", "new"), ("fonts/ก.ttf", "f")]);
++        let old = put(&z, "A.exe", &a.join("ชื่อใหม่.exe")).unwrap();
++        assert_eq!(fs::read_to_string(a.join("ชื่อใหม่.exe")).unwrap(), "new".repeat(50));
++        assert!(!a.join("A.exe").exists() && a.join("fonts/ก.ttf").exists() && fs::read_to_string(a.join("mine.txt")).unwrap() == "mine");
++        assert_eq!(old.len(), 3);
++        assert_eq!(sweep(&old.iter().map(|p| p.to_string_lossy().into_owned()).collect::<Vec<_>>().join("|")), "");
++        assert_eq!(fs::read_dir(&a).unwrap().count(), 5);
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn exe_alone_on_the_desktop() {
++        let d = room("alone"); let a = d.join("app");
++        fs::write(a.join("A.exe"), "old").unwrap(); fs::write(a.join("README.md"), "someone else's").unwrap();
++        put(&pack(&d, &[("A.exe", "new"), ("README.md", "Aditech"), ("fonts/f.ttf", "f")]), "A.exe", &a.join("A.exe")).unwrap();
++        assert!(!a.join("fonts").exists() && fs::read_to_string(a.join("README.md")).unwrap() == "someone else's");
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn nothing_changes_when_it_fails() {
++        let d = room("fail"); let a = d.join("app");
++        for (n, b) in [("A.exe", "old"), ("README.md", "Aditech old")] { fs::write(a.join(n), b).unwrap(); }
++        // a folder where a file has to go: the last step cannot be done
++        let z = pack(&d, &[("A.exe", "new"), ("README.md", "Aditech new"), ("z.dll", "new")]);
++        fs::create_dir(a.join(format!("z.dll.{FRESH}"))).unwrap();
++        assert!(put(&z, "A.exe", &a.join("A.exe")).is_err());
++        assert_eq!((fs::read_to_string(a.join("A.exe")).unwrap(), fs::read_to_string(a.join("README.md")).unwrap()), ("old".into(), "Aditech old".into()));
++        fs::remove_dir(a.join(format!("z.dll.{FRESH}"))).unwrap();
++        assert_eq!(fs::read_dir(&a).unwrap().count(), 2);
++        let mut b = fs::read(&z).unwrap(); let n = b.windows(5).position(|x| x == b"A.exe").unwrap() + 5 + le(&b, b.windows(5).position(|x| x == b"A.exe").unwrap() - 2, 2) as usize; b[n + 3] ^= 255; fs::write(&z, b).unwrap();
++        assert!(put(&z, "A.exe", &a.join("A.exe")).is_err() && fs::read_to_string(a.join("A.exe")).unwrap() == "old");
++        fs::remove_dir_all(d).unwrap();
++    }
++    #[test]
++    fn notes() {
++        let d = room("notes"); let n = Notes(d.join("a/update.txt"));
++        n.set("auto", "off"); n.set("last.x", "1"); n.set("auto", "on"); n.set("last.xy", "2");
++        assert_eq!((n.get("auto").as_deref(), n.get("last.x").as_deref(), n.get("last")), (Some("on"), Some("1"), None));
++        fs::remove_dir_all(d).unwrap();
++    }
++}
+diff --git a/crates/aditech-update/src/lib.rs b/crates/aditech-update/src/lib.rs
+new file mode 100644
+index 0000000..03975e3
+--- /dev/null
++++ b/crates/aditech-update/src/lib.rs
+@@ -0,0 +1,48 @@
++//! The update button of Aditech programs.
++//!
++//! `start` goes first in `main`: it finishes an update that was just made and, once a day, looks for a
++//! newer version without a word unless there is one. `open` is the button. Everything else happens in a
++//! small window of its own, so it works the same in every program: download, check the SHA-256 against
++//! versions.json, put the new files in place (the old ones come back if anything fails) and start again.
++//! The only thing sent is the request for versions.json and for the zip itself.
++
++pub mod core;
++mod text;
++#[cfg(windows)]
++mod net;
++#[cfg(windows)]
++mod win;
++
++#[derive(Clone, Copy, Debug)]
++pub struct App {
++    /// as in versions.json
++    pub id: &'static str,
++    pub name: &'static str,
++    pub version: &'static str,
++}
++static APP: std::sync::OnceLock<App> = std::sync::OnceLock::new();
++
++/// For programs that promise never to go online by themselves: call before `start`, and only the button looks for new versions.
++pub fn only_when_asked() { ASKED.store(true, std::sync::atomic::Ordering::Relaxed); }
++pub(crate) static ASKED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
++
++/// Call first thing in `main`.
++pub fn start(id: &'static str, name: &'static str, version: &'static str) {
++    if APP.set(App { id, name, version }).is_err() { return; }
++    #[cfg(windows)]
++    win::begin();
++}
++
++/// The update button was pressed.
++pub fn open() {
++    #[cfg(windows)]
++    win::open(true);
++}
++
++/// For programs with a language choice of their own: "th", "en", "zh-CN", ...
++pub fn language(code: &str) { text::fix(code); }
++
++/// Text for the button, in the language chosen in Aditech programs.
++pub fn label() -> &'static str { text::t(text::BUTTON) }
++#[cfg(windows)]
++pub(crate) fn app() -> App { *APP.get().unwrap_or(&App { id: "", name: "Aditech", version: "0" }) }
+diff --git a/crates/aditech-update/src/net.rs b/crates/aditech-update/src/net.rs
+new file mode 100644
+index 0000000..15e18c3
+--- /dev/null
++++ b/crates/aditech-update/src/net.rs
+@@ -0,0 +1,51 @@
++//! GET over HTTPS with WinHTTP (the proxy and certificates of Windows), and SHA-256.
++use std::ffi::c_void;
++use std::ptr::{null, null_mut};
++use windows_sys::Win32::Networking::WinHttp::*;
++use windows_sys::Win32::Security::Cryptography::*;
++
++struct H(*mut c_void);
++impl Drop for H { fn drop(&mut self) { if !self.0.is_null() { unsafe { WinHttpCloseHandle(self.0); } } } }
++pub fn wide(s: &str) -> Vec<u16> { s.encode_utf16().chain([0]).collect() }
++
++/// Hands the body over in pieces: `each(piece, total or 0)`; false stops.
++pub fn get(url: &str, each: &mut dyn FnMut(&[u8], u64) -> bool) -> Result<(), String> {
++    let (tls, rest) = if let Some(r) = url.strip_prefix("https://") { (true, r) } else { (false, url.strip_prefix("http://").ok_or("url")?) };
++    let (host, path) = rest.split_once('/').ok_or("url")?;
++    let (host, port) = match host.split_once(':') { Some((h, p)) => (h, p.parse().map_err(|_| "url")?), None => (host, if tls { 443 } else { 80 }) };
++    let e = |w: &str| format!("{w} {}", std::io::Error::last_os_error().raw_os_error().unwrap_or(0));
++    // SAFETY: every text ends with 0 and lives through its call; handles are closed by H in the right order
++    unsafe {
++        let mut s = H(WinHttpOpen(wide("Aditech-Update/1").as_ptr(), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, null(), null(), 0));
++        if s.0.is_null() { s = H(WinHttpOpen(wide("Aditech-Update/1").as_ptr(), WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, null(), null(), 0)); }
++        if s.0.is_null() { return Err(e("open")); }
++        WinHttpSetTimeouts(s.0, 15_000, 15_000, 30_000, 30_000);
++        let c = H(WinHttpConnect(s.0, wide(host).as_ptr(), port, 0));
++        if c.0.is_null() { return Err(e("connect")); }
++        let r = H(WinHttpOpenRequest(c.0, wide("GET").as_ptr(), wide(&format!("/{path}")).as_ptr(), null(), null(), null(), WINHTTP_FLAG_REFRESH | if tls { WINHTTP_FLAG_SECURE } else { 0 }));
++        if r.0.is_null() || WinHttpSendRequest(r.0, null(), 0, null(), 0, 0, 0) == 0 || WinHttpReceiveResponse(r.0, null_mut()) == 0 { return Err(e("send")); }
++        let num = |q: u32| { let (mut v, mut n) = (0u32, 4u32); if WinHttpQueryHeaders(r.0, q | WINHTTP_QUERY_FLAG_NUMBER, null(), &mut v as *mut u32 as _, &mut n, null_mut()) == 0 { 0 } else { v as u64 } };
++        let code = num(WINHTTP_QUERY_STATUS_CODE);
++        if code != 200 { return Err(format!("HTTP {code}")); }
++        let total = num(WINHTTP_QUERY_CONTENT_LENGTH);
++        let (mut b, mut have) = (vec![0u8; 1 << 16], 0u64);
++        loop {
++            let mut n = 0;
++            if WinHttpReadData(r.0, b.as_mut_ptr() as _, b.len() as u32, &mut n) == 0 { return Err(e("read")); }
++            if n == 0 { break; }
++            have += n as u64;
++            if !each(&b[..n as usize], total) { return Err("stopped".into()); }
++        }
++        if total > 0 && have != total { return Err("connection closed".into()); }
++    }
++    Ok(())
++}
++
++/// SHA-256 of what is fed, by Windows itself.
++pub struct Sha(BCRYPT_HASH_HANDLE, bool);
++impl Sha {
++    pub fn new() -> Sha { let mut h: BCRYPT_HASH_HANDLE = null_mut(); let ok = unsafe { BCryptCreateHash(BCRYPT_SHA256_ALG_HANDLE, &mut h, null_mut(), 0, null(), 0, 0) } == 0; Sha(h, ok) }
++    pub fn add(&mut self, b: &[u8]) { self.1 &= unsafe { BCryptHashData(self.0, b.as_ptr(), b.len() as u32, 0) } == 0; }
++    pub fn end(mut self) -> Option<String> { let mut o = [0u8; 32]; self.1 &= unsafe { BCryptFinishHash(self.0, o.as_mut_ptr(), 32, 0) } == 0; self.1.then(|| o.iter().map(|x| format!("{x:02x}")).collect()) }
++}
++impl Drop for Sha { fn drop(&mut self) { if !self.0.is_null() { unsafe { BCryptDestroyHash(self.0); } } } }
+diff --git a/crates/aditech-update/src/text.rs b/crates/aditech-update/src/text.rs
+new file mode 100644
+index 0000000..fdf82d1
+--- /dev/null
++++ b/crates/aditech-update/src/text.rs
+@@ -0,0 +1,49 @@
++//! Texts in 12 languages: th en zh ja ko vi id es pt fr de ru.
++use std::sync::atomic::{AtomicUsize, Ordering::Relaxed};
++pub type T = [&'static str; 12];
++const CODES: [&str; 12] = ["th", "en", "zh", "ja", "ko", "vi", "id", "es", "pt", "fr", "de", "ru"];
++static FIXED: AtomicUsize = AtomicUsize::new(99);
++
++/// For programs with a language menu of their own ("th", "en-US", ...).
++pub fn fix(code: &str) { if let Some(i) = CODES.iter().position(|c| code.to_lowercase().starts_with(c)) { FIXED.store(i, Relaxed); } }
++pub fn t(x: T) -> &'static str { x[now()] }
++pub fn f(x: T, a: &str) -> String { t(x).replace("{0}", a) }
++pub fn thai() -> bool { now() == 0 }
++fn now() -> usize {
++    let i = FIXED.load(Relaxed);
++    if i < 12 { return i; }
++    let of = |c: String| CODES.iter().position(|x| *x == c.trim());
++    std::env::var("ADITECH_LANG").ok().and_then(of).or_else(|| chosen().and_then(of)).unwrap_or_else(system)
++}
++fn chosen() -> Option<String> { std::fs::read_to_string(crate::text::home()?.join("language.txt")).ok() }
++pub fn home() -> Option<std::path::PathBuf> { Some(std::path::PathBuf::from(std::env::var_os("APPDATA").or_else(|| std::env::var_os("XDG_CONFIG_HOME"))?).join("Aditech")) }
++#[cfg(windows)]
++fn system() -> usize {
++    match unsafe { windows_sys::Win32::Globalization::GetUserDefaultUILanguage() } & 0x3ff { 0x1e => 0, 0x04 => 2, 0x11 => 3, 0x12 => 4, 0x2a => 5, 0x21 | 0x3e => 6, 0x0a => 7, 0x16 => 8, 0x0c => 9, 0x07 => 10, 0x19 | 0x22 | 0x23 => 11, _ => 1 }
++}
++#[cfg(not(windows))]
++fn system() -> usize { 1 }
++
++pub const BUTTON: T = ["อัปเดต", "Update", "更新", "更新", "업데이트", "Cập nhật", "Perbarui", "Actualizar", "Atualizar", "Mettre à jour", "Aktualisieren", "Обновить"];
++pub const ASKING: T = ["กำลังดูว่ามีรุ่นใหม่ไหม", "Looking for a new version", "正在检查新版本", "新しいバージョンを確認中", "새 버전을 확인하는 중", "Đang xem có bản mới không", "Memeriksa versi baru", "Buscando una versión nueva", "Procurando uma versão nova", "Recherche d’une nouvelle version", "Suche nach einer neuen Version", "Проверяем, есть ли новая версия"];
++pub const LATEST: T = ["เป็นรุ่นล่าสุดแล้ว", "You have the latest version", "已是最新版本", "最新バージョンです", "최신 버전입니다", "Đang dùng bản mới nhất", "Sudah versi terbaru", "Tienes la última versión", "Você tem a versão mais recente", "Vous avez la dernière version", "Sie haben die neueste Version", "У вас последняя версия"];
++pub const FOUND: T = ["มีรุ่นใหม่ {0}", "Version {0} is available", "有新版本 {0}", "新しいバージョン {0} があります", "새 버전 {0}이(가) 있습니다", "Có bản mới {0}", "Ada versi baru {0}", "Hay una versión nueva: {0}", "Há uma versão nova: {0}", "La version {0} est disponible", "Version {0} ist verfügbar", "Доступна версия {0}"];
++pub const YOURS: T = ["ที่ใช้อยู่คือรุ่น {0} งานและการตั้งค่ายังอยู่ครบ", "You are using {0}. Your work and settings stay", "当前版本 {0}，您的文件和设置都会保留", "現在は {0} です。ファイルと設定はそのまま残ります", "현재 버전은 {0}입니다. 작업과 설정은 그대로 남습니다", "Bạn đang dùng {0}. Tệp và cài đặt vẫn giữ nguyên", "Anda memakai {0}. Pekerjaan dan pengaturan tetap ada", "Usas la {0}. Tu trabajo y tus ajustes se conservan", "Você usa a {0}. Seu trabalho e as configurações ficam", "Vous utilisez la {0}. Vos fichiers et réglages sont conservés", "Sie nutzen {0}. Ihre Arbeit und Einstellungen bleiben", "У вас {0}. Файлы и настройки сохранятся"];
++pub const NOW: T = ["รุ่น {0}", "Version {0}", "版本 {0}", "バージョン {0}", "버전 {0}", "Phiên bản {0}", "Versi {0}", "Versión {0}", "Versão {0}", "Version {0}", "Version {0}", "Версия {0}"];
++pub const DO: T = ["อัปเดตเลย", "Update now", "立即更新", "今すぐ更新", "지금 업데이트", "Cập nhật ngay", "Perbarui sekarang", "Actualizar ahora", "Atualizar agora", "Mettre à jour", "Jetzt aktualisieren", "Обновить"];
++pub const LATER: T = ["ไว้ทีหลัง", "Later", "以后再说", "あとで", "나중에", "Để sau", "Nanti", "Más tarde", "Depois", "Plus tard", "Später", "Позже"];
++pub const CLOSE: T = ["ปิด", "Close", "关闭", "閉じる", "닫기", "Đóng", "Tutup", "Cerrar", "Fechar", "Fermer", "Schließen", "Закрыть"];
++pub const STOP: T = ["ยกเลิก", "Cancel", "取消", "キャンセル", "취소", "Hủy", "Batal", "Cancelar", "Cancelar", "Annuler", "Abbrechen", "Отмена"];
++pub const LOADING: T = ["กำลังดาวน์โหลดรุ่น {0}", "Downloading version {0}", "正在下载版本 {0}", "バージョン {0} をダウンロード中", "버전 {0} 내려받는 중", "Đang tải bản {0}", "Mengunduh versi {0}", "Descargando la versión {0}", "Baixando a versão {0}", "Téléchargement de la version {0}", "Version {0} wird geladen", "Загружается версия {0}"];
++pub const PUTTING: T = ["กำลังตรวจไฟล์และเปลี่ยนเป็นรุ่นใหม่", "Checking the files and putting them in place", "正在核对并替换文件", "ファイルを確認して入れ替えています", "파일을 확인하고 바꾸는 중", "Đang kiểm tra và thay tệp", "Memeriksa dan mengganti file", "Comprobando y cambiando los archivos", "Conferindo e trocando os arquivos", "Vérification et remplacement des fichiers", "Dateien werden geprüft und ersetzt", "Проверяем и заменяем файлы"];
++pub const DONE: T = ["อัปเดตเสร็จแล้ว", "Updated", "更新完成", "更新しました", "업데이트했습니다", "Đã cập nhật", "Selesai diperbarui", "Actualizado", "Atualizado", "Mise à jour terminée", "Aktualisiert", "Обновлено"];
++pub const REOPEN: T = ["เปิดโปรแกรมใหม่เพื่อใช้รุ่น {0} ถ้ามีงานค้างอยู่ ให้บันทึกก่อน", "Restart the program to use version {0}. Save your work first if you have any open", "重新启动程序即可使用版本 {0}。如有未完成的工作，请先保存", "再起動するとバージョン {0} になります。作業中のものは先に保存してください", "프로그램을 다시 열면 버전 {0}을(를) 씁니다. 작업 중이면 먼저 저장하세요", "Mở lại chương trình để dùng bản {0}. Hãy lưu việc đang làm trước", "Buka ulang program untuk memakai versi {0}. Simpan dulu pekerjaan Anda", "Reinicia el programa para usar la versión {0}. Guarda antes tu trabajo", "Reabra o programa para usar a versão {0}. Salve seu trabalho antes", "Redémarrez le programme pour utiliser la version {0}. Enregistrez d’abord votre travail", "Starten Sie das Programm neu, um Version {0} zu nutzen. Offene Arbeit bitte vorher speichern", "Перезапустите программу, чтобы работать в версии {0}. Сначала сохраните работу"];
++pub const RESTART: T = ["เปิดใหม่ตอนนี้", "Restart now", "立即重启", "今すぐ再起動", "지금 다시 열기", "Mở lại ngay", "Buka ulang", "Reiniciar ahora", "Reabrir agora", "Redémarrer", "Jetzt neu starten", "Перезапустить"];
++pub const NONET: T = ["ต่อเว็บ Aditech ไม่ได้", "Could not reach the Aditech website", "无法连接 Aditech 网站", "Aditech のサイトに接続できません", "Aditech 웹사이트에 연결할 수 없습니다", "Không kết nối được trang Aditech", "Situs Aditech tidak bisa dihubungi", "No se pudo conectar con el sitio de Aditech", "Não foi possível acessar o site da Aditech", "Site Aditech injoignable", "Aditech-Website nicht erreichbar", "Не удалось связаться с сайтом Aditech"];
++pub const NETWHY: T = ["ตรวจอินเทอร์เน็ตแล้วลองใหม่", "Check the internet connection and try again", "请检查网络后重试", "インターネット接続を確認して、もう一度お試しください", "인터넷 연결을 확인하고 다시 시도하세요", "Kiểm tra mạng rồi thử lại", "Periksa internet lalu coba lagi", "Revisa la conexión e inténtalo de nuevo", "Verifique a internet e tente de novo", "Vérifiez la connexion et réessayez", "Internetverbindung prüfen und erneut versuchen", "Проверьте интернет и попробуйте снова"];
++pub const FAILED: T = ["อัปเดตไม่สำเร็จ", "The update did not work", "更新失败", "更新できませんでした", "업데이트하지 못했습니다", "Cập nhật không thành công", "Pembaruan gagal", "No se pudo actualizar", "Não foi possível atualizar", "La mise à jour a échoué", "Update fehlgeschlagen", "Не удалось обновить"];
++pub const BADFILE: T = ["ไฟล์ที่โหลดมาไม่ตรงกับบนเว็บ จึงไม่ได้ติดตั้ง รุ่นเดิมยังใช้ได้", "The download does not match the website, so it was not installed. Your version still works", "下载的文件与网站不符，未安装。原版本仍可使用", "ダウンロードしたファイルがサイトのものと違うため、入れませんでした。今のバージョンはそのまま使えます", "내려받은 파일이 웹사이트와 달라 설치하지 않았습니다. 기존 버전은 그대로 쓸 수 있습니다", "Tệp tải về không khớp với trang web nên không cài. Bản cũ vẫn dùng được", "File unduhan tidak cocok dengan situs, jadi tidak dipasang. Versi lama tetap bisa dipakai", "La descarga no coincide con la del sitio y no se instaló. Tu versión sigue funcionando", "O arquivo não confere com o do site e não foi instalado. Sua versão continua funcionando", "Le fichier ne correspond pas à celui du site et n’a pas été installé. Votre version fonctionne toujours", "Der Download stimmt nicht mit der Website überein und wurde nicht installiert. Ihre Version läuft weiter", "Файл отличается от файла на сайте и не установлен. Текущая версия работает"];
++pub const NOWRITE: T = ["เขียนไฟล์ในโฟลเดอร์ของโปรแกรมไม่ได้ รุ่นเดิมยังใช้ได้ โหลดรุ่นใหม่จากหน้าเว็บแทนได้", "The program’s folder cannot be written to. Your version still works, and you can get the new one from the website", "无法写入程序所在的文件夹。原版本仍可使用，也可从网站下载新版本", "プログラムのフォルダーに書き込めません。今のバージョンは使えます。新しいものはサイトから入手できます", "프로그램 폴더에 쓸 수 없습니다. 기존 버전은 그대로 쓸 수 있고, 새 버전은 웹사이트에서 받을 수 있습니다", "Không ghi được vào thư mục chương trình. Bản cũ vẫn dùng được, có thể tải bản mới từ trang web", "Folder program tidak bisa ditulis. Versi lama tetap bisa dipakai, versi baru ada di situs", "No se puede escribir en la carpeta del programa. Tu versión sigue funcionando y la nueva está en el sitio", "Não dá para gravar na pasta do programa. Sua versão continua funcionando e a nova está no site", "Le dossier du programme est protégé. Votre version fonctionne toujours, la nouvelle est sur le site", "Der Programmordner ist schreibgeschützt. Ihre Version läuft weiter, die neue gibt es auf der Website", "В папку программы нельзя записать. Текущая версия работает, новую можно взять на сайте"];
++pub const RETRY: T = ["ลองใหม่", "Try again", "重试", "再試行", "다시 시도", "Thử lại", "Coba lagi", "Reintentar", "Tentar de novo", "Réessayer", "Erneut versuchen", "Повторить"];
++pub const WEB: T = ["เปิดหน้าเว็บ", "Open website", "打开网站", "サイトを開く", "웹사이트 열기", "Mở trang web", "Buka situs", "Abrir sitio web", "Abrir site", "Ouvrir le site", "Website öffnen", "Открыть сайт"];
++pub const AUTO: T = ["ดูรุ่นใหม่ให้เองวันละครั้ง (ทุกโปรแกรม Aditech)", "Look for new versions once a day (all Aditech programs)", "每天自动检查一次新版本（所有 Aditech 程序）", "1 日 1 回、新しいバージョンを自動で確認（全 Aditech プログラム）", "하루 한 번 새 버전 확인 (모든 Aditech 프로그램)", "Tự xem bản mới mỗi ngày một lần (mọi chương trình Aditech)", "Periksa versi baru sekali sehari (semua program Aditech)", "Buscar versiones nuevas una vez al día (todos los programas Aditech)", "Procurar versões novas uma vez por dia (todos os programas Aditech)", "Chercher une nouvelle version chaque jour (tous les programmes Aditech)", "Täglich nach neuen Versionen suchen (alle Aditech-Programme)", "Проверять обновления раз в день (все программы Aditech)"];
+diff --git a/crates/aditech-update/src/win.rs b/crates/aditech-update/src/win.rs
+new file mode 100644
+index 0000000..d2fbd0d
+--- /dev/null
++++ b/crates/aditech-update/src/win.rs
+@@ -0,0 +1,358 @@
++//! The update window and the work behind it. The window has a thread of its own and is drawn with GDI, so it
++//! does not depend on how the program draws itself.
++use crate::{app, core, core::New, net, text, text::*};
++use std::path::PathBuf;
++use std::ptr::{null, null_mut};
++use std::sync::atomic::{AtomicBool, AtomicIsize, AtomicU64, Ordering::Relaxed};
++use std::sync::Mutex;
++use std::time::{Duration, Instant, SystemTime};
++use windows_sys::Win32::Foundation::*;
++use windows_sys::Win32::Graphics::Gdi::*;
++use windows_sys::Win32::System::LibraryLoader::GetModuleHandleW;
++use windows_sys::Win32::System::Threading::*;
++use windows_sys::Win32::UI::HiDpi::*;
++use windows_sys::Win32::UI::Input::KeyboardAndMouse::{TrackMouseEvent, TME_LEAVE, TRACKMOUSEEVENT, VK_ESCAPE, VK_RETURN};
++use windows_sys::Win32::UI::Shell::*;
++use windows_sys::Win32::UI::WindowsAndMessaging::*;
++
++const WAIT: &str = "ADITECH_UPDATE_WAIT";
++
++static WINDOW: AtomicIsize = AtomicIsize::new(0);
++static STOPPED: AtomicBool = AtomicBool::new(false);
++static HAVE: AtomicU64 = AtomicU64::new(0);
++static ALL: AtomicU64 = AtomicU64::new(0);
++
++#[derive(Clone, PartialEq)]
++enum Step { Asking, Latest, Found(New), Loading(New), Putting, Done(New), NoNet, Failed(&'static str, String) }
++static STEP: Mutex<Step> = Mutex::new(Step::Asking);
++fn step() -> Step { STEP.lock().unwrap_or_else(|e| e.into_inner()).clone() }
++fn set(s: Step) {
++    *STEP.lock().unwrap_or_else(|e| e.into_inner()) = s;
++    let w = WINDOW.load(Relaxed);
++    if w != 0 { unsafe { InvalidateRect(w as HWND, null(), 0); } }
++}
++
++fn notes() -> core::Notes { core::Notes(text::home().unwrap_or_default().join("update.txt")) }
++fn now() -> u64 { SystemTime::now().duration_since(SystemTime::UNIX_EPOCH).map_or(0, |d| d.as_secs()) }
++fn auto() -> bool { notes().get("auto").as_deref() != Some("off") }
++
++pub fn begin() {
++    if let Some(p) = std::env::var(WAIT).ok().and_then(|p| p.parse::<u32>().ok()) {
++        std::env::remove_var(WAIT);
++        // started by the old version: go on when it has closed, or not at all if the user kept it open
++        unsafe {
++            let h = OpenProcess(PROCESS_SYNCHRONIZE, 0, p);
++            if !h.is_null() { let r = WaitForSingleObject(h, 30 * 60_000); CloseHandle(h); if r != WAIT_OBJECT_0 { std::process::exit(0); } }
++        }
++    }
++    let _ = std::thread::Builder::new().name("aditech-update".into()).spawn(|| {
++        std::thread::sleep(Duration::from_secs(4));
++        let n = notes();
++        if let Some(old) = n.get("old") { if !old.is_empty() { n.set("old", &core::sweep(&old)); } }
++        let key = format!("asked.{}", app().id);
++        let asked = n.get(&key).and_then(|x| x.parse().ok()).unwrap_or(0u64);
++        if crate::ASKED.load(Relaxed) || !auto() || now().saturating_sub(asked) < 20 * 3600 { return; }
++        n.set(&key, &now().to_string());
++        let Ok(Some(new)) = ask() else { return };
++        // "later" is taken at its word for a week
++        let said = n.get(&format!("later.{}", app().id)).unwrap_or_default();
++        if said.split_once(' ').is_some_and(|(v, at)| v == new.version && now().saturating_sub(at.parse().unwrap_or(0)) < 7 * 86400) { return; }
++        // not over a game, a film or a talk
++        while busy() { std::thread::sleep(Duration::from_secs(60)); }
++        if WINDOW.load(Relaxed) == 0 { set(Step::Found(new)); open(false); }
++    });
++}
++fn busy() -> bool { let mut s = 0; unsafe { SHQueryUserNotificationState(&mut s) == 0 && matches!(s, QUNS_BUSY | QUNS_RUNNING_D3D_FULL_SCREEN | QUNS_PRESENTATION_MODE) } }
++
++/// Is there something newer?
++fn ask() -> Result<Option<New>, String> {
++    let mut b = vec![];
++    net::get(core::LIST, &mut |x, _| { b.extend_from_slice(x); b.len() < 4 << 20 })?;
++    Ok(core::find(&String::from_utf8_lossy(&b), app().id).filter(|n| core::newer(&n.version, app().version)))
++}
++fn look() {
++    set(Step::Asking);
++    std::thread::spawn(|| set(match ask() { Ok(Some(n)) => Step::Found(n), Ok(None) => { notes().set(&format!("asked.{}", app().id), &now().to_string()); Step::Latest } Err(_) => Step::NoNet }));
++}
++fn fetch(n: New) {
++    STOPPED.store(false, Relaxed); HAVE.store(0, Relaxed); ALL.store(0, Relaxed);
++    set(Step::Loading(n.clone()));
++    std::thread::spawn(move || {
++        let zip = std::env::temp_dir().join(format!("aditech-update-{}-{}.zip", app().id, std::process::id()));
++        let r = work(&n, &zip);
++        let _ = std::fs::remove_file(&zip);
++        set(match r { Ok(()) => Step::Done(n), Err(_) if STOPPED.load(Relaxed) => Step::Found(n), Err(s) => s });
++    });
++}
++fn work(n: &New, zip: &PathBuf) -> Result<(), Step> {
++    use std::io::Write;
++    let disk = |e: std::io::Error| Step::Failed(t(NOWRITE), e.to_string());
++    let exe = std::env::current_exe().map_err(disk)?;
++    // better to know before a long download
++    let probe = exe.with_extension("aditech-new");
++    std::fs::write(&probe, b"").map_err(disk)?;
++    let _ = std::fs::remove_file(&probe);
++    let mut f = std::fs::File::create(zip).map_err(disk)?;
++    let (mut sha, mut full, mut seen) = (net::Sha::new(), None, Instant::now());
++    net::get(&n.zip, &mut |b, all| {
++        if let Err(e) = f.write_all(b) { full = Some(e); return false; }
++        sha.add(b);
++        ALL.store(all, Relaxed); HAVE.fetch_add(b.len() as u64, Relaxed);
++        if seen.elapsed() > Duration::from_millis(80) { seen = Instant::now(); let w = WINDOW.load(Relaxed); if w != 0 { unsafe { InvalidateRect(w as HWND, null(), 0); } } }
++        !STOPPED.load(Relaxed)
++    }).map_err(|_| Step::NoNet)?;
++    if let Some(e) = full { return Err(disk(e)); }
++    drop(f);
++    set(Step::Putting);
++    if sha.end().as_deref() != Some(&n.sha256) { return Err(Step::Failed(t(BADFILE), String::new())); }
++    let old = core::put(zip, &n.exe, &exe).map_err(|e| if e.kind() == std::io::ErrorKind::InvalidData { Step::Failed(t(BADFILE), e.to_string()) } else { disk(e) })?;
++    let l = notes();
++    let mut all: Vec<String> = l.get("old").into_iter().filter(|x| !x.is_empty()).collect();
++    all.extend(old.iter().map(|p| p.to_string_lossy().into_owned()));
++    l.set("old", &all.join("|"));
++    Ok(())
++}
++
++/// Starts the new version, which waits, and asks this one to close as if the user had pressed X.
++fn restart() {
++    std::thread::spawn(|| {
++        let Ok(exe) = std::env::current_exe() else { return };
++        let me = std::process::id();
++        let mut c = std::process::Command::new(&exe);
++        if let Some(d) = exe.parent() { c.current_dir(d); }
++        if c.env(WAIT, me.to_string()).spawn().is_err() { return; }
++        for w in windows() { unsafe { PostMessageW(w, WM_CLOSE, 0, 0); } }
++        // a program that asks "save?" stays until it is answered; one that only hides next to the clock is ended here
++        let mut gone = 0;
++        for _ in 0..30 * 60 * 4 {
++            std::thread::sleep(Duration::from_millis(250));
++            gone = if windows().is_empty() { gone + 1 } else { 0 };
++            if gone > 12 { std::process::exit(0); }
++        }
++    });
++}
++/// The program's own visible windows.
++fn windows() -> Vec<HWND> {
++    unsafe extern "system" fn each(w: HWND, l: LPARAM) -> windows_sys::core::BOOL {
++        let mut p = 0;
++        GetWindowThreadProcessId(w, &mut p);
++        if p == GetCurrentProcessId() && IsWindowVisible(w) != 0 && w as isize != WINDOW.load(Relaxed) { (*(l as *mut Vec<HWND>)).push(w); }
++        1
++    }
++    let mut v: Vec<HWND> = vec![];
++    unsafe { EnumWindows(Some(each), &mut v as *mut _ as LPARAM); }
++    v
++}
++
++// ---- the window
++
++const W: i32 = 460;
++const H: i32 = 216;
++const BACK: u32 = rgb(16, 19, 31);
++const LINE: u32 = rgb(52, 60, 88);
++const INK: u32 = rgb(238, 241, 250);
++const DIM: u32 = rgb(160, 168, 192);
++const PINK: u32 = rgb(255, 46, 99);
++const CYAN: u32 = rgb(8, 217, 214);
++const fn rgb(r: u32, g: u32, b: u32) -> u32 { r | g << 8 | b << 16 }
++
++#[derive(Clone, Copy, PartialEq)]
++enum Do { Update, Later, Close, Stop, Restart, Retry, Web, Auto }
++static HOT: AtomicIsize = AtomicIsize::new(-1);
++
++pub fn open(asked: bool) {
++    let w = WINDOW.load(Relaxed);
++    if w != 0 { unsafe { ShowWindow(w as HWND, SW_SHOW); SetForegroundWindow(w as HWND); } return; }
++    if asked && !matches!(step(), Step::Done(_) | Step::Putting | Step::Loading(_)) { look(); }
++    let _ = std::thread::Builder::new().name("aditech-update-window".into()).spawn(move || unsafe { run(asked) });
++}
++
++unsafe fn run(asked: bool) {
++    SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
++    let class = net::wide("AditechUpdate");
++    let me = GetModuleHandleW(null());
++    let c = WNDCLASSW { style: CS_HREDRAW | CS_VREDRAW | CS_DROPSHADOW, lpfnWndProc: Some(proc), hInstance: me, hCursor: LoadCursorW(null_mut(), IDC_ARROW), lpszClassName: class.as_ptr(), ..std::mem::zeroed() };
++    RegisterClassW(&c);
++    let title = net::wide(&format!("{} - {}", app().name, t(BUTTON)));
++    let front = GetForegroundWindow();
++    let w = CreateWindowExW(WS_EX_TOPMOST | if asked { WS_EX_APPWINDOW } else { WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW }, class.as_ptr(), title.as_ptr(), WS_POPUP, 0, 0, 10, 10, null_mut(), null_mut(), me, null());
++    if w.is_null() { return; }
++    if WINDOW.compare_exchange(0, w as isize, Relaxed, Relaxed).is_err() { SetWindowLongPtrW(w, GWLP_WNDPROC, DefWindowProcW as *const () as isize); DestroyWindow(w); return; }
++    // in the middle of the program when asked for, in the corner when it comes by itself
++    let m = MonitorFromWindow(if front.is_null() { w } else { front }, MONITOR_DEFAULTTOPRIMARY);
++    let mut i: MONITORINFO = std::mem::zeroed();
++    i.cbSize = std::mem::size_of::<MONITORINFO>() as u32;
++    GetMonitorInfoW(m, &mut i);
++    SetWindowPos(w, null_mut(), i.rcWork.left, i.rcWork.top, 10, 10, SWP_NOZORDER | SWP_NOACTIVATE);
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let (cw, ch) = (k(W), k(H));
++    let (x, y) = if asked {
++        let mut r = i.rcWork;
++        if !front.is_null() { let mut p = 0; GetWindowThreadProcessId(front, &mut p); if p == GetCurrentProcessId() { GetWindowRect(front, &mut r); } }
++        ((r.left + r.right - cw) / 2, (r.top + r.bottom - ch) / 2)
++    } else { (i.rcWork.right - cw - k(16), i.rcWork.bottom - ch - k(16)) };
++    let (x, y) = (x.clamp(i.rcWork.left, (i.rcWork.right - cw).max(i.rcWork.left)), y.clamp(i.rcWork.top, (i.rcWork.bottom - ch).max(i.rcWork.top)));
++    SetWindowPos(w, null_mut(), x, y, cw, ch, SWP_NOZORDER | SWP_NOACTIVATE);
++    ShowWindow(w, if asked { SW_SHOW } else { SW_SHOWNOACTIVATE });
++    if asked { SetForegroundWindow(w); }
++    let mut m: MSG = std::mem::zeroed();
++    while GetMessageW(&mut m, null_mut(), 0, 0) > 0 { TranslateMessage(&m); DispatchMessageW(&m); }
++}
++
++fn buttons(s: &Step) -> Vec<(Do, &'static str)> {
++    match s {
++        Step::Asking => vec![(Do::Close, t(CLOSE))],
++        Step::Latest => vec![(Do::Close, t(CLOSE))],
++        Step::Found(_) => vec![(Do::Update, t(DO)), (Do::Later, t(LATER))],
++        Step::Loading(_) => vec![(Do::Stop, t(STOP))],
++        Step::Putting => vec![],
++        Step::Done(_) => vec![(Do::Restart, t(RESTART)), (Do::Close, t(LATER))],
++        Step::NoNet => vec![(Do::Retry, t(RETRY)), (Do::Close, t(CLOSE))],
++        Step::Failed(..) => vec![(Do::Web, t(WEB)), (Do::Close, t(CLOSE))],
++    }
++}
++fn act(w: HWND, d: Do) {
++    match (d, step()) {
++        (Do::Update, Step::Found(n)) => fetch(n),
++        (Do::Later, Step::Found(n)) => { notes().set(&format!("later.{}", app().id), &format!("{} {}", n.version, now())); unsafe { DestroyWindow(w); } }
++        (Do::Stop, _) => STOPPED.store(true, Relaxed),
++        (Do::Restart, _) => { restart(); unsafe { DestroyWindow(w); } }
++        (Do::Retry, _) => look(),
++        (Do::Web, _) => { unsafe { ShellExecuteW(null_mut(), net::wide("open").as_ptr(), net::wide("https://aditech-free.pages.dev/").as_ptr(), null(), null(), SW_SHOWNORMAL); DestroyWindow(w); } }
++        (Do::Auto, _) => { notes().set("auto", if auto() { "off" } else { "on" }); unsafe { InvalidateRect(w, null(), 0); } }
++        (Do::Close, s) if s != Step::Putting => unsafe { DestroyWindow(w); },
++        _ => {}
++    }
++}
++
++/// Places of what can be pressed, right to left with the main button at the right end.
++unsafe fn spots(w: HWND, dc: HDC) -> Vec<(Do, RECT, &'static str)> {
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let (mut x, mut out) = (k(W - 20), vec![]);
++    let f = font(k(15), true);
++    let was = SelectObject(dc, f as _);
++    for (d, s) in buttons(&step()) {
++        let (t, mut z) = (net::wide(s), std::mem::zeroed::<SIZE>());
++        GetTextExtentPoint32W(dc, t.as_ptr(), t.len() as i32 - 1, &mut z);
++        let wide = (z.cx + k(32)).max(k(92));
++        out.push((d, RECT { left: x - wide, top: k(128), right: x, bottom: k(162) }, s));
++        x -= wide + k(10);
++    }
++    SelectObject(dc, was); DeleteObject(f as _);
++    if !crate::ASKED.load(Relaxed) { out.push((Do::Auto, RECT { left: k(20), top: k(178), right: k(W - 20), bottom: k(204) }, t(AUTO))); }
++    out
++}
++unsafe fn font(px: i32, bold: bool) -> HFONT {
++    CreateFontW(-px, 0, 0, 0, if bold { 600 } else { 400 }, 0, 0, 0, DEFAULT_CHARSET as u32, 0, 0, CLEARTYPE_QUALITY as u32, 0, net::wide(if text::thai() { "Leelawadee UI" } else { "Segoe UI" }).as_ptr())
++}
++unsafe fn write(dc: HDC, s: &str, mut r: RECT, px: i32, bold: bool, ink: u32, how: u32) {
++    let f = font(px, bold);
++    let was = SelectObject(dc, f as _);
++    SetTextColor(dc, ink);
++    let t = net::wide(s);
++    DrawTextW(dc, t.as_ptr(), -1, &mut r, how | DT_NOPREFIX | if how & DT_WORDBREAK == 0 { DT_NOCLIP } else { 0 });
++    SelectObject(dc, was); DeleteObject(f as _);
++}
++unsafe fn fill(dc: HDC, r: RECT, c: u32) { let b = CreateSolidBrush(c); FillRect(dc, &r, b); DeleteObject(b as _); }
++unsafe fn round(dc: HDC, r: RECT, c: u32, edge: u32, q: i32) {
++    let (b, p) = (CreateSolidBrush(c), CreatePen(PS_SOLID, 1, edge));
++    let (x, y) = (SelectObject(dc, b as _), SelectObject(dc, p as _));
++    RoundRect(dc, r.left, r.top, r.right, r.bottom, q, q);
++    SelectObject(dc, x); SelectObject(dc, y); DeleteObject(b as _); DeleteObject(p as _);
++}
++
++unsafe fn paint(w: HWND, dc: HDC, all: RECT) {
++    let k = |v: i32| v * GetDpiForWindow(w).max(96) as i32 / 96;
++    let at = |l: i32, t: i32, r: i32, b: i32| RECT { left: k(l), top: k(t), right: k(r), bottom: k(b) };
++    SetBkMode(dc, TRANSPARENT as i32);
++    round(dc, all, BACK, LINE, 0);
++    fill(dc, at(0, 0, W, 3), PINK);
++    let a = app();
++    write(dc, a.name, at(20, 16, W - 50, 36), k(13), false, CYAN, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++    let s = step();
++    let (head, more) = match &s {
++        Step::Asking => (t(ASKING).to_string(), text::f(NOW, a.version)),
++        Step::Latest => (t(LATEST).to_string(), text::f(NOW, a.version)),
++        Step::Found(n) => (text::f(FOUND, &n.version), text::f(YOURS, a.version)),
++        Step::Loading(n) => (text::f(LOADING, &n.version), String::new()),
++        Step::Putting => (t(PUTTING).to_string(), String::new()),
++        Step::Done(n) => (t(DONE).to_string(), text::f(REOPEN, &n.version)),
++        Step::NoNet => (t(NONET).to_string(), t(NETWHY).to_string()),
++        Step::Failed(x, y) => (t(FAILED).to_string(), if y.is_empty() { x.to_string() } else { format!("{x} ({y})") }),
++    };
++    write(dc, &head, at(20, 38, W - 20, 68), k(20), true, INK, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++    write(dc, &more, at(20, 72, W - 20, 124), k(14), false, DIM, DT_WORDBREAK | DT_END_ELLIPSIS);
++    if let Step::Loading(_) | Step::Putting = s {
++        let (have, total) = (HAVE.load(Relaxed), ALL.load(Relaxed));
++        let bar = at(20, 82, W - 20, 90);
++        round(dc, bar, LINE, LINE, k(8));
++        if total > 0 { let full = bar.right - bar.left; let x = (full as u64 * have.min(total) / total) as i32; if x > k(8) { round(dc, RECT { right: bar.left + x, ..bar }, PINK, PINK, k(8)); } }
++        let mb = |x: u64| format!("{:.1}", x as f64 / 1048576.0);
++        if have > 0 { write(dc, &if total > 0 { format!("{} / {} MB", mb(have), mb(total)) } else { format!("{} MB", mb(have)) }, at(20, 96, W - 20, 118), k(13), false, DIM, DT_SINGLELINE | DT_VCENTER); }
++    }
++    for (i, (d, r, s)) in spots(w, dc).into_iter().enumerate() {
++        let hot = HOT.load(Relaxed) == i as isize;
++        if d == Do::Auto {
++            let b = RECT { left: r.left, top: r.top + k(5), right: r.left + k(16), bottom: r.top + k(21) };
++            let on = auto();
++            round(dc, b, if on { CYAN } else { BACK }, if on { CYAN } else { DIM }, k(4));
++            if on {
++                let p = CreatePen(PS_SOLID, k(2), BACK);
++                let was = SelectObject(dc, p as _);
++                MoveToEx(dc, b.left + k(4), b.top + k(8), null_mut()); LineTo(dc, b.left + k(7), b.top + k(11)); LineTo(dc, b.left + k(12), b.top + k(5));
++                SelectObject(dc, was); DeleteObject(p as _);
++            }
++            write(dc, s, RECT { left: r.left + k(24), ..r }, k(12), false, if hot { INK } else { DIM }, DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS);
++            continue;
++        }
++        let main = i == 0 && !matches!(d, Do::Close | Do::Stop);
++        round(dc, r, if main { if hot { rgb(255, 84, 128) } else { PINK } } else if hot { rgb(44, 51, 76) } else { rgb(30, 35, 54) }, if main { PINK } else { LINE }, k(8));
++        write(dc, s, r, k(15), true, if main { rgb(255, 255, 255) } else { INK }, DT_SINGLELINE | DT_VCENTER | DT_CENTER);
++    }
++}
++
++unsafe extern "system" fn proc(w: HWND, m: u32, a: WPARAM, l: LPARAM) -> LRESULT {
++    let hit = || {
++        let (x, y) = ((l & 0xffff) as i16 as i32, (l >> 16 & 0xffff) as i16 as i32);
++        let dc = GetDC(w);
++        let v = spots(w, dc);
++        ReleaseDC(w, dc);
++        v.iter().position(|(_, r, _)| x >= r.left && x < r.right && y >= r.top && y < r.bottom).map(|i| (i, v[i].0))
++    };
++    match m {
++        WM_PAINT => {
++            let mut p: PAINTSTRUCT = std::mem::zeroed();
++            let dc = BeginPaint(w, &mut p);
++            let mut r: RECT = std::mem::zeroed();
++            GetClientRect(w, &mut r);
++            let (mem, pic) = (CreateCompatibleDC(dc), CreateCompatibleBitmap(dc, r.right, r.bottom));
++            let was = SelectObject(mem, pic as _);
++            paint(w, mem, r);
++            BitBlt(dc, 0, 0, r.right, r.bottom, mem, 0, 0, SRCCOPY);
++            SelectObject(mem, was); DeleteObject(pic as _); DeleteDC(mem);
++            EndPaint(w, &p);
++            0
++        }
++        WM_ERASEBKGND => 1,
++        WM_MOUSEMOVE => {
++            let h = hit().map_or(-1, |h| h.0 as isize);
++            if HOT.swap(h, Relaxed) != h {
++                InvalidateRect(w, null(), 0);
++                TrackMouseEvent(&mut TRACKMOUSEEVENT { cbSize: std::mem::size_of::<TRACKMOUSEEVENT>() as u32, dwFlags: TME_LEAVE, hwndTrack: w, dwHoverTime: 0 });
++            }
++            SetCursor(LoadCursorW(null_mut(), if h >= 0 { IDC_HAND } else { IDC_ARROW }));
++            0
++        }
++        0x02A3 => { HOT.store(-1, Relaxed); InvalidateRect(w, null(), 0); 0 } // WM_MOUSELEAVE
++        WM_LBUTTONDOWN => { if hit().is_none() { SendMessageW(w, WM_NCLBUTTONDOWN, HTCAPTION as usize, 0); } 0 }
++        WM_LBUTTONUP => { if let Some((_, d)) = hit() { act(w, d); } 0 }
++        WM_KEYDOWN => {
++            let b = buttons(&step());
++            if a == VK_ESCAPE as usize { if !matches!(step(), Step::Loading(_) | Step::Putting) { DestroyWindow(w); } } else if a == VK_RETURN as usize { if let Some(x) = b.first() { act(w, x.0); } }
++            0
++        }
++        WM_CLOSE => { act(w, Do::Close); 0 }
++        WM_DESTROY => { WINDOW.store(0, Relaxed); HOT.store(-1, Relaxed); PostQuitMessage(0); 0 }
++        _ => DefWindowProcW(w, m, a, l),
++    }
++}
 diff --git a/crates/cli/src/agents.rs b/crates/cli/src/agents.rs
 index 2d2d1d2..2305db9 100644
 --- a/crates/cli/src/agents.rs
@@ -82260,7 +83045,7 @@ index 60dba3c..7c9c662 100644
      assert!(!is_file_path("Import/Export…"));
      assert!(!is_file_path("Open an .fla or .xfl"));
 diff --git a/src/main.rs b/src/main.rs
-index f15b850..08b5075 100644
+index f15b850..4afdd93 100644
 --- a/src/main.rs
 +++ b/src/main.rs
 @@ -91,6 +91,8 @@
@@ -82354,7 +83139,7 @@ index f15b850..08b5075 100644
          return None;
      }
      let identity = if early.profile.is_nightly() { platform::LaunchIdentity::NightlyV1 } else { platform::LaunchIdentity::Stable };
-@@ -542,13 +543,13 @@ fn main() -> eframe::Result {
+@@ -542,13 +543,14 @@ fn main() -> eframe::Result {
      // Wait before even probing the launch profile: the original still owns its profile,
      // logs and recovery copies. Check the individual locks once the profile is known.
      let failed_backend = startup::wait_for_failed_window().map_err(|error| {
@@ -82363,6 +83148,7 @@ index f15b850..08b5075 100644
          eframe::Error::AppCreation(error.into())
      })?;
      let Some(arguments) = prepare_launch() else { return Ok(()) };
++    aditech_update::start("toon", "Aditech Toon", env!("CARGO_PKG_VERSION"));
      if failed_backend.is_some() {
          startup::wait_for_recovery_copies(startup::HANDOFF_TIMEOUT).map_err(|error| {
 -            eprintln!("AniCraft could not resume graphics recovery: {error}"); // i18n-exempt: console diagnostic
@@ -82370,7 +83156,7 @@ index f15b850..08b5075 100644
              eframe::Error::AppCreation(error.into())
          })?;
      }
-@@ -573,11 +574,11 @@ fn main() -> eframe::Result {
+@@ -573,11 +575,11 @@ fn main() -> eframe::Result {
                  words.push(word);
              }
              // After `--` every word is a file: one that is not Unicode is said and skipped.
@@ -82384,7 +83170,7 @@ index f15b850..08b5075 100644
                  std::process::exit(2);
              }
          }
-@@ -591,7 +592,7 @@ fn main() -> eframe::Result {
+@@ -591,7 +593,7 @@ fn main() -> eframe::Result {
      };
      match args.print {
          Some(Print::Version) => {
@@ -82393,7 +83179,7 @@ index f15b850..08b5075 100644
              return Ok(());
          }
          Some(Print::Help) => {
-@@ -603,7 +604,7 @@ fn main() -> eframe::Result {
+@@ -603,7 +605,7 @@ fn main() -> eframe::Result {
              // used, 1 with the reason when it is refused.
              match theme_file::read(&file) {
                  Ok(t) => {
@@ -82403,7 +83189,7 @@ index f15b850..08b5075 100644
                          println!("  low contrast, not refused: {} is {:.2}:1 (3:1 or more reads better)", n.pair, n.ratio); // i18n-exempt: a console message
                      }
 diff --git a/src/menus.rs b/src/menus.rs
-index e7fa782..ab6b6f3 100644
+index e7fa782..9817881 100644
 --- a/src/menus.rs
 +++ b/src/menus.rs
 @@ -24,9 +24,9 @@ pub fn bar(app: &mut App, ui: &mut egui::Ui) {
@@ -82441,13 +83227,15 @@ index e7fa782..ab6b6f3 100644
      for spec in cmds.iter().filter(|c| c.menu == top) {
          item(app, ui, spec);
          if spec.id == "file.open" {
-@@ -854,25 +861,19 @@ pub(crate) fn menu_contents(app: &mut App, ui: &mut egui::Ui, top: &str, cmds: &
+@@ -854,25 +861,22 @@ pub(crate) fn menu_contents(app: &mut App, ui: &mut egui::Ui, top: &str, cmds: &
                  app.open_guide_search();
              }
              ui.separator();
 -            #[cfg(not(target_arch = "wasm32"))]
--            if ui_item(ui, tr!("Check for Updates…"), "", None) {
+             if ui_item(ui, tr!("Check for Updates…"), "", None) {
 -                app.updates.check(ui.ctx());
++                aditech_update::open();
++            }
 +            if ui_item(ui, tr!("Program Page"), "", None) {
 +                ui.ctx().open_url(egui::OpenUrl::new_tab("https://aditech-free.pages.dev/aditech-toon"));
              }

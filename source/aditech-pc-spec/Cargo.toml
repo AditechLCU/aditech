@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech PC Spec - detailed hardware and system information for Windows"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
 sysinfo = "0.40"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }

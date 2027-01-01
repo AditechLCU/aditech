@@ -10,6 +10,7 @@ name = "AditechECUStudio"
 path = "src/main.rs"
 
 [dependencies]
+aditech-update = { path = "../../../aditech-update" }
 ecu-core.workspace = true
 ecu-maps.workspace = true
 ecu-datalog.workspace = true

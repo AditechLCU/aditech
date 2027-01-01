@@ -18,6 +18,7 @@ pub fn data_dir() -> std::path::PathBuf {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    aditech_update::start("allconvert", "Aditech AllConvert", env!("ADITECH_VERSION"));
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_opener::init())
@@ -80,6 +81,7 @@ pub fn run() {
         })
         .invoke_handler(tauri::generate_handler![
             commands::app_info,
+            commands::open_update,
             commands::get_settings,
             commands::set_setting,
             commands::analyze_files,

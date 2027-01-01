@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech IP Scanner - free LAN IP scanner"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 tokio = { version = "1", features = ["full"] }
 futures = "0.3"
 if-addrs = "0.16"

@@ -13,6 +13,7 @@ const en = {
   "nav.history": "Conversion History",
   "nav.settings": "Settings",
   "nav.soon": "soon",
+  "nav.update": "Update",
 
   "sub.dashboard": "Drop files to start. Everything runs on this PC — nothing is uploaded.",
   "sub.image": "Convert, resize and compress images",

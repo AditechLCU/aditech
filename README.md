@@ -1,13 +1,13 @@
 # Aditech
 
-โปรแกรมฟรีสำหรับ Windows 10/11 จาก Aditech รวม 34 โปรแกรม ไม่มีโฆษณา ไม่ต้องสมัครสมาชิก
-Free Windows 10/11 programs by Aditech (34 programs): source code.
+โปรแกรมฟรีสำหรับ Windows 10/11 จาก Aditech รวม 35 โปรแกรม ไม่มีโฆษณา ไม่ต้องสมัครสมาชิก
+Free Windows 10/11 programs by Aditech (35 programs): source code.
 
 - ดาวน์โหลดโปรแกรมพร้อมใช้ (ready-to-run downloads): https://aditech-free.pages.dev
 - รายชื่อ รุ่น และค่า SHA-256 ของไฟล์ดาวน์โหลด (versions and checksums): [versions.json](versions.json)
 - ซอร์สโค้ดของแต่ละโปรแกรม (source code): [source/](source)
 
-ข้อมูล ณ 2026-12-31
+ข้อมูล ณ 2027-01-01
 
 ## สัญญาอนุญาต (licences)
 
@@ -16,29 +16,32 @@ Each program has its own licence. The licence files inside its folder apply, not
 
 - Aditech Download: GPL-3.0-or-later
 - โปรแกรมที่ต่อยอดจากทีม ArtCraft 19 ตัว: MIT OR Apache-2.0
-- โปรแกรมอื่น 14 ตัว: MIT
+- โปรแกรมอื่น 15 ตัว: MIT
 
-## โปรแกรมที่มีซอร์สเต็ม (full source) 15 ตัว
+## โปรแกรมที่มีซอร์สเต็ม (full source) 16 ตัว
 
 วิธี build อยู่ใน README ของแต่ละโฟลเดอร์
 
 | โปรแกรม | โฟลเดอร์ | รุ่น | สัญญา | รายละเอียด |
 |---|---|---|---|---|
-| [Aditech Download](https://aditech-free.pages.dev/download-manager.html) | [aditech-download](source/aditech-download) | 2026.12.31 | **GPL-3.0-or-later** | ช่วยดาวน์โหลดไฟล์ใหญ่ หยุดแล้วโหลดต่อได้ รับไฟล์จากเบราว์เซอร์ ตั้งเวลา และเลือกโหลดเฉพาะบางไฟล์ใน ZIP |
-| [Aditech Archiver](https://aditech-free.pages.dev/archiver.html) | [aditech-archiver](source/aditech-archiver) | 2026.12.31 | MIT | เปิด แตก และบีบไฟล์ 7z, ZIP, RAR, TAR, ISO ชื่อไฟล์ไทยไม่เพี้ยน แบ่งไฟล์ให้พอดีอีเมล เตือนไฟล์อันตราย และกู้ ZIP ที่เสีย |
-| [Aditech ECU Studio](https://aditech-free.pages.dev/ecu-studio.html) | [aditech-ecu-studio](source/aditech-ecu-studio) | 2026.12.30 | MIT | เครื่องมือวิเคราะห์ยานยนต์ฟรี: เปิด เทียบ แก้ไฟล์กล่อง ECU ดูแมปแบบ 2D/3D คลังไฟล์ต้นฉบับไว้จูนกลับ อธิบายรหัสปัญหาเป็นภาษาไทย อ่านรถผ่าน ELM327 และวิเคราะห์ Datalog/Dyno |
-| [Aditech BootMaker](https://aditech-free.pages.dev/bootmaker.html) | [aditech-bootmaker](source/aditech-bootmaker) | 2026.12.22.2 | MIT | PC เครื่องเดียว ทำแฟลชไดรฟ์บูตให้ได้ทุกอุปกรณ์: Windows, Linux, Mac, Raspberry Pi, Steam Deck, Chromebook ข้าม TPM ใส่ไดรเวอร์ หลาย ISO ในลูกเดียว ตรวจแฟลชไดรฟ์ปลอม และเขียนแผ่น CD/DVD |
-| [Aditech Cipher](https://aditech-free.pages.dev/cipher.html) | [aditech-cipher](source/aditech-cipher) | 2026.12.22 | MIT | ล็อกข้อความและไฟล์ด้วยรหัสผ่านแบบเข้ารหัสจริง เล่นรหัสสนุก ๆ อย่างมอร์สไทย ทำ QR ซ่อนข้อความในรูป และกด Ctrl+Alt+E เข้ารหัสได้ในทุกโปรแกรม |
-| [Aditech AllConvert](https://aditech-free.pages.dev/allconvert.html) | [aditech-allconvert](source/aditech-allconvert) | 2026.12.30 | MIT | แปลงไฟล์ได้แทบทุกอย่างในโปรแกรมเดียว รูปภาพ PDF เอกสาร เสียง วิดีโอ ไฟล์บีบอัด โมเดล 3D พร้อมเครื่องมือนักพัฒนาและจัดการไฟล์ ทำในเครื่อง ไม่อัปโหลด |
-| [Aditech IP Scanner](https://aditech-free.pages.dev/ip-scanner.html) | [aditech-ip-scanner](source/aditech-ip-scanner) | 2026.12.31 | MIT | สแกนวงแลนในไม่กี่วินาที ดูว่าเครื่องไหนออนไลน์ ชื่ออะไร และ IP ไหนยังว่าง |
-| [Aditech IP Monitor](https://aditech-free.pages.dev/ip-monitor.html) | [aditech-ip-monitor](source/aditech-ip-monitor) | 2026.12.22 | MIT | เฝ้าดูเครื่องที่ต้องเปิดตลอดเวลา เช่น จอแสดงผล เครื่องขายตั๋ว เซิร์ฟเวอร์ หลุดเมื่อไรเตือนทันที |
-| [Aditech PC Spec](https://aditech-free.pages.dev/pc-spec.html) | [aditech-pc-spec](source/aditech-pc-spec) | 2026.12.22 | MIT | ดูสเปกเครื่องแบบละเอียดทุกชิ้น ซีพียู แรมทีละแผง การ์ดจอ สุขภาพ SSD แบตเตอรี่ และเช็คความพร้อม Windows 11 |
-| [Aditech Net Test](https://aditech-free.pages.dev/net-test.html) | [aditech-net-test](source/aditech-net-test) | 2026.12.22 | MIT | วัดความเร็วเน็ต Download Upload และ ping ตอนใช้งานหนัก พร้อม ping แบบสด และบอกว่าปัญหาอยู่ในบ้านหรือที่ผู้ให้บริการ |
-| [Aditech Auto Clicker](https://aditech-free.pages.dev/auto-clicker.html) | [aditech-auto-clicker](source/aditech-auto-clicker) | 2026.12.22 | MIT | คลิกเมาส์หรือกดคีย์ซ้ำอัตโนมัติ คลิกหลายจุดตามลำดับ และอัดมาโครแล้วเล่นซ้ำ สั่งเริ่ม/หยุดด้วยปุ่ม F6 จากที่ไหนก็ได้ |
-| [Aditech FPS Overlay](https://aditech-free.pages.dev/fps-overlay.html) | [aditech-fps-overlay](source/aditech-fps-overlay) | 2026.12.22 | MIT | แสดง FPS, CPU, RAM, GPU ลอยทับบนเกม เลือกได้ว่าจะโชว์แค่ FPS หรือละเอียดทุกค่า คลิกทะลุได้ กด F10 ซ่อน/แสดง |
-| [Aditech USB Lock](https://aditech-free.pages.dev/usb-lock.html) | [aditech-usb-lock](source/aditech-usb-lock) | 2026.12.22 | MIT | ล็อกแฟลชไดรฟ์ SD Card แผ่น CD/DVD และมือถือ กันข้อมูลรั่วออกจากคอมองค์กร ใช้ได้กับเครื่องออฟไลน์ กดครั้งเดียวจบ |
-| [Aditech Cleaner](https://aditech-free.pages.dev/cleaner.html) | [aditech-cleaner](source/aditech-cleaner) | 2026.12.22 | MIT | ล้างขยะแบบจัดเต็ม Temp แคชเบราว์เซอร์ อัปเดต Windows crash dump แคชเกม WinSxS แต่ไม่แตะไฟล์ระบบและไฟล์งานของคุณ |
-| [Aditech Software Update All](https://aditech-free.pages.dev/software-update-all.html) | [aditech-software-update-all](source/aditech-software-update-all) | 2026.12.22.2 | MIT | อัปเดตทุกอย่างในเครื่องที่เดียว แอป ไดรเวอร์ เมาส์ ปริ้นเตอร์ BIOS Windows และโปรแกรม Aditech เอง จากแหล่งทางการเท่านั้น |
+| [Aditech Virus Check](https://aditech-free.pages.dev/virus-check.html) | [aditech-virus-check](source/aditech-virus-check) | 2026.12.31.2 | MIT | ตรวจไวรัสในแฟลชไดรฟ์และไฟล์ด้วยเครื่องสแกน ClamAV กักไฟล์แล้วกู้คืนได้ |
+| [Aditech Download](https://aditech-free.pages.dev/download-manager.html) | [aditech-download](source/aditech-download) | 2026.12.31.2 | **GPL-3.0-or-later** | ช่วยดาวน์โหลดไฟล์ใหญ่ หยุดแล้วโหลดต่อได้ รับไฟล์จากเบราว์เซอร์ ตั้งเวลา และเลือกโหลดเฉพาะบางไฟล์ใน ZIP |
+| [Aditech Archiver](https://aditech-free.pages.dev/archiver.html) | [aditech-archiver](source/aditech-archiver) | 2026.12.31.2 | MIT | เปิด แตก และบีบไฟล์ 7z, ZIP, RAR, TAR, ISO ชื่อไฟล์ไทยไม่เพี้ยน แบ่งไฟล์ให้พอดีอีเมล เตือนไฟล์อันตราย และกู้ ZIP ที่เสีย |
+| [Aditech ECU Studio](https://aditech-free.pages.dev/ecu-studio.html) | [aditech-ecu-studio](source/aditech-ecu-studio) | 2026.12.31 | MIT | เครื่องมือวิเคราะห์ยานยนต์ฟรี: เปิด เทียบ แก้ไฟล์กล่อง ECU ดูแมปแบบ 2D/3D คลังไฟล์ต้นฉบับไว้จูนกลับ อธิบายรหัสปัญหาเป็นภาษาไทย อ่านรถผ่าน ELM327 และวิเคราะห์ Datalog/Dyno |
+| [Aditech BootMaker](https://aditech-free.pages.dev/bootmaker.html) | [aditech-bootmaker](source/aditech-bootmaker) | 2026.12.31 | MIT | PC เครื่องเดียว ทำแฟลชไดรฟ์บูตให้ได้ทุกอุปกรณ์: Windows, Linux, Mac, Raspberry Pi, Steam Deck, Chromebook ข้าม TPM ใส่ไดรเวอร์ หลาย ISO ในลูกเดียว ตรวจแฟลชไดรฟ์ปลอม และเขียนแผ่น CD/DVD |
+| [Aditech Cipher](https://aditech-free.pages.dev/cipher.html) | [aditech-cipher](source/aditech-cipher) | 2026.12.31 | MIT | ล็อกข้อความและไฟล์ด้วยรหัสผ่านแบบเข้ารหัสจริง เล่นรหัสสนุก ๆ อย่างมอร์สไทย ทำ QR ซ่อนข้อความในรูป และกด Ctrl+Alt+E เข้ารหัสได้ในทุกโปรแกรม |
+| [Aditech AllConvert](https://aditech-free.pages.dev/allconvert.html) | [aditech-allconvert](source/aditech-allconvert) | 2026.12.31 | MIT | แปลงไฟล์ได้แทบทุกอย่างในโปรแกรมเดียว รูปภาพ PDF เอกสาร เสียง วิดีโอ ไฟล์บีบอัด โมเดล 3D พร้อมเครื่องมือนักพัฒนาและจัดการไฟล์ ทำในเครื่อง ไม่อัปโหลด |
+| [Aditech IP Scanner](https://aditech-free.pages.dev/ip-scanner.html) | [aditech-ip-scanner](source/aditech-ip-scanner) | 2026.12.31.2 | MIT | สแกนวงแลนในไม่กี่วินาที ดูว่าเครื่องไหนออนไลน์ ชื่ออะไร และ IP ไหนยังว่าง |
+| [Aditech IP Monitor](https://aditech-free.pages.dev/ip-monitor.html) | [aditech-ip-monitor](source/aditech-ip-monitor) | 2026.12.31 | MIT | เฝ้าดูเครื่องที่ต้องเปิดตลอดเวลา เช่น จอแสดงผล เครื่องขายตั๋ว เซิร์ฟเวอร์ หลุดเมื่อไรเตือนทันที |
+| [Aditech PC Spec](https://aditech-free.pages.dev/pc-spec.html) | [aditech-pc-spec](source/aditech-pc-spec) | 2026.12.31 | MIT | ดูสเปกเครื่องแบบละเอียดทุกชิ้น ซีพียู แรมทีละแผง การ์ดจอ สุขภาพ SSD แบตเตอรี่ และเช็คความพร้อม Windows 11 |
+| [Aditech Net Test](https://aditech-free.pages.dev/net-test.html) | [aditech-net-test](source/aditech-net-test) | 2026.12.31 | MIT | วัดความเร็วเน็ต Download Upload และ ping ตอนใช้งานหนัก พร้อม ping แบบสด และบอกว่าปัญหาอยู่ในบ้านหรือที่ผู้ให้บริการ |
+| [Aditech Auto Clicker](https://aditech-free.pages.dev/auto-clicker.html) | [aditech-auto-clicker](source/aditech-auto-clicker) | 2026.12.31 | MIT | คลิกเมาส์หรือกดคีย์ซ้ำอัตโนมัติ คลิกหลายจุดตามลำดับ และอัดมาโครแล้วเล่นซ้ำ สั่งเริ่ม/หยุดด้วยปุ่ม F6 จากที่ไหนก็ได้ |
+| [Aditech FPS Overlay](https://aditech-free.pages.dev/fps-overlay.html) | [aditech-fps-overlay](source/aditech-fps-overlay) | 2026.12.31 | MIT | แสดง FPS, CPU, RAM, GPU ลอยทับบนเกม เลือกได้ว่าจะโชว์แค่ FPS หรือละเอียดทุกค่า คลิกทะลุได้ กด F10 ซ่อน/แสดง |
+| [Aditech USB Lock](https://aditech-free.pages.dev/usb-lock.html) | [aditech-usb-lock](source/aditech-usb-lock) | 2026.12.31 | MIT | ล็อกแฟลชไดรฟ์ SD Card แผ่น CD/DVD และมือถือ กันข้อมูลรั่วออกจากคอมองค์กร ใช้ได้กับเครื่องออฟไลน์ กดครั้งเดียวจบ |
+| [Aditech Cleaner](https://aditech-free.pages.dev/cleaner.html) | [aditech-cleaner](source/aditech-cleaner) | 2026.12.31 | MIT | ล้างขยะแบบจัดเต็ม Temp แคชเบราว์เซอร์ อัปเดต Windows crash dump แคชเกม WinSxS แต่ไม่แตะไฟล์ระบบและไฟล์งานของคุณ |
+| [Aditech Software Update All](https://aditech-free.pages.dev/software-update-all.html) | [aditech-software-update-all](source/aditech-software-update-all) | 2026.12.31 | MIT | อัปเดตทุกอย่างในเครื่องที่เดียว แอป ไดรเวอร์ เมาส์ ปริ้นเตอร์ BIOS Windows และโปรแกรม Aditech เอง จากแหล่งทางการเท่านั้น |
+
+ส่วนกลางที่ทุกโปรแกรมใช้ร่วมกัน: [aditech-update](source/aditech-update) ปุ่มอัปเดต (MIT)
 
 ## โปรแกรมที่ต่อยอดจาก ArtCraft (patches) 19 ตัว
 

@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech Cipher - lock text and files with a password, fun codes, QR codes and hidden messages in pictures"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 argon2 = "0.6"

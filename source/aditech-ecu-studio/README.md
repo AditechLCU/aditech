@@ -1,4 +1,4 @@
-# Aditech ECU Studio 2026.12.30
+# Aditech ECU Studio 2026.12.31
 
 โปรแกรมวิเคราะห์ไฟล์กล่อง ECU อ่านรหัสปัญหา และดู Datalog ฟรี จากแบรนด์ Aditech
 "Aditech โปรแกรมฟรีเพื่อมวลมนุษย์"

@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech Archiver - open, unpack and pack 7z, ZIP, RAR, TAR, CAB and ISO files"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
 # icons drawn with fonts inside the program, not with those of the PC
 egui = { version = "0.38.0", features = ["monochrome_emoji_fonts"] }

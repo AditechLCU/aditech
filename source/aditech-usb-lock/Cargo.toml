@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech USB Lock - block USB flash drives, SD cards, CD/DVD and phones to stop data leaving the PC"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 

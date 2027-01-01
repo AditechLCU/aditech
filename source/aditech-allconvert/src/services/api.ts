@@ -5,6 +5,7 @@ import type { ArchiveEntry, CleanItem, Comparison, DeleteResult, Formats, MediaI
 
 export const api = {
   appInfo: () => invoke<AppInfo>("app_info"),
+  openUpdate: (lang: string) => invoke<void>("open_update", { lang }),
   getSettings: () => invoke<Settings>("get_settings"),
   setSetting: (key: string, value: string) => invoke<void>("set_setting", { key, value }),
   analyzeFiles: (paths: string[]) => invoke<Queued[]>("analyze_files", { paths }),

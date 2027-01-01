@@ -482,7 +482,7 @@ impl App {
                 ui.label(RichText::new(crate::i18n::t("ล้างขยะแบบจัดเต็ม แต่ไม่แตะไฟล์ระบบและไฟล์งานของคุณ")).size(13.0).color(MUTED));
             });
             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
-                crate::i18n::picker(ui);
+                crate::i18n::picker_with(ui, 260.0);
                 if let Some((free, total)) = self.disk {
                     ui.vertical(|ui| {
                         ui.set_width(250.0);
@@ -902,6 +902,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("cleaner", "Aditech Cleaner", env!("ADITECH_VERSION"));
     i18n::init();
     let use_glow = !(std::env::var(RENDERER_ENV).map(|v| v == "wgpu").unwrap_or(false) || std::env::args().any(|a| a == "--dx"));
     std::panic::set_hook(Box::new(move |info| {

@@ -14,6 +14,7 @@ const vi: Dict = {
   "nav.history": "Lịch sử chuyển đổi",
   "nav.settings": "Cài đặt",
   "nav.soon": "sắp có",
+  "nav.update": "Cập nhật",
   "sub.dashboard": "Thả tệp vào để bắt đầu. Mọi thứ chạy trên máy này — không tải lên đâu cả.",
   "sub.image": "Chuyển đổi, đổi kích thước và nén ảnh",
   "sub.document": "PDF và tài liệu văn phòng",

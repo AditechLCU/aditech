@@ -14,6 +14,7 @@ const zh: Dict = {
   "nav.history": "转换记录",
   "nav.settings": "设置",
   "nav.soon": "即将推出",
+  "nav.update": "更新",
   "sub.dashboard": "拖入文件即可开始。所有处理都在本机完成，不会上传任何内容。",
   "sub.image": "转换、缩放和压缩图片",
   "sub.document": "PDF 与办公文档",

@@ -14,6 +14,7 @@ const de: Dict = {
   "nav.history": "Verlauf",
   "nav.settings": "Einstellungen",
   "nav.soon": "bald",
+  "nav.update": "Aktualisieren",
   "sub.dashboard": "Dateien hineinziehen und loslegen. Alles läuft auf diesem PC — nichts wird hochgeladen.",
   "sub.image": "Bilder umwandeln, skalieren und komprimieren",
   "sub.document": "PDF und Office-Dokumente",

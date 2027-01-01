@@ -6,6 +6,7 @@ license = "MIT"
 description = "Aditech Software Update All - update apps, drivers, BIOS and Windows from one place"
 
 [dependencies]
+aditech-update = { path = "../aditech-update" }
 eframe = { version = "0.38.0", features = ["wgpu", "glow"] }
 serde_json = "1"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }

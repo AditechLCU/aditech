@@ -786,6 +786,7 @@ fn relaunch_with_fallback() -> bool {
 }
 
 fn main() {
+    aditech_update::start("fps", "Aditech FPS Overlay", env!("ADITECH_VERSION"));
     i18n::init();
     let use_glow = !(std::env::var(RENDERER_ENV).map(|v| v == "wgpu").unwrap_or(false) || std::env::args().any(|a| a == "--dx"));
     std::panic::set_hook(Box::new(move |info| {

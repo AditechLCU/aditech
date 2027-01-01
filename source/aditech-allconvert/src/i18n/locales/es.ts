@@ -14,6 +14,7 @@ const es: Dict = {
   "nav.history": "Historial",
   "nav.settings": "Ajustes",
   "nav.soon": "pronto",
+  "nav.update": "Actualizar",
   "sub.dashboard": "Suelta archivos para empezar. Todo se procesa en este PC: no se sube nada.",
   "sub.image": "Convierte, redimensiona y comprime imágenes",
   "sub.document": "PDF y documentos de oficina",
